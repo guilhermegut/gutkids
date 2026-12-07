@@ -1,0 +1,59 @@
+name: Gravar narração (ElevenLabs)
+
+# Rode à mão: Actions → Gravar narração → Run workflow.
+# Usa o segredo ELEVENLABS_API_KEY e grava só as falas que ainda não existem na voz do Guilherme.
+on:
+  workflow_dispatch:
+    inputs:
+      filtro:
+        description: 'Só atividades que começam com (ex.: log). Vazio = todas'
+        required: false
+        default: ''
+      limite:
+        description: 'Máximo de falas nesta rodada (vazio = todas)'
+        required: false
+        default: ''
+      estimar:
+        description: 'Só estimar, sem gastar créditos'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: narrar
+  cancel-in-progress: false
+
+jobs:
+  narrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Gravar as falas que faltam
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FILTRO: ${{ inputs.filtro }}
+          LIMITE: ${{ inputs.limite }}
+          ESTIMAR: ${{ inputs.estimar && '1' || '' }}
+        run: npm run narrar
+      - name: Guardar os clipes no repositório
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add narracao
+          git diff --cached --quiet || git commit -m "Narração: falas gravadas na voz do Guilherme"
+          git push
+      - name: Publicar o site com a narração nova
+        if: success()
+        run: gh workflow run pages.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
