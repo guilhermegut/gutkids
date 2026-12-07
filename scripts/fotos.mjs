@@ -58,7 +58,9 @@ async function ficha(arquivo) {
   return { url: ii.thumburl || ii.url, fonte: ii.descriptionurl, licenca, autor: semHtml(m.Artist?.value) || semHtml(m.Credit?.value) || 'autor não informado' };
 }
 
-async function recortar(bytes, modo) {
+const POSICOES = { esquerda: 'left', direita: 'right', cima: 'top', baixo: 'bottom', centro: 'centre' };
+
+async function recortar(bytes, modo, posicao) {
   let img = sharp(bytes).rotate();
   if (modo === 'disco') {
     // tira o fundo preto em volta do astro e devolve um quadrado com o astro encostado nas bordas
@@ -67,7 +69,7 @@ async function recortar(bytes, modo) {
     img = sharp(cortada.data).resize(lado, lado, { fit: 'contain', background: '#000000' });
     return img.resize(512, 512).webp({ quality: 84 }).toBuffer();
   }
-  return img.resize(512, 512, { fit: 'cover', position: 'attention' }).webp({ quality: 82 }).toBuffer();
+  return img.resize(512, 512, { fit: 'cover', position: POSICOES[posicao] || 'attention' }).webp({ quality: 82 }).toBuffer();
 }
 
 const fontes = JSON.parse(await readFile(join(RAIZ, 'fotos/fontes.json'), 'utf8')).fotos;
@@ -78,14 +80,17 @@ const falhas = [];
 let novas = 0;
 for (const item of fontes) {
   const nome = nomeArq(item.chave) + '.webp';
-  if (creditos[item.chave] && existsSync(join(RAIZ, 'public/fotos', nome)) && !process.env.REFAZER) continue;
+  // refaz só o que mudou em fontes.json (arquivo fixado ou lado do recorte), o que falta, ou tudo com REFAZER
+  const antes = creditos[item.chave];
+  const igual = antes && (antes.posicao || '') === (item.posicao || '') && (!item.arquivo || antes.original === item.arquivo.replace(/^File:/i, ''));
+  if (igual && existsSync(join(RAIZ, 'public/fotos', nome)) && !process.env.REFAZER) continue;
   try {
     const arquivo = await acharArquivo(item);
     const f = await ficha(arquivo);
     const r = await fetch(f.url, { headers: { 'User-Agent': AGENTE } });
     if (!r.ok) throw new Error(`${r.status} ao baixar ${f.url}`);
-    await writeFile(join(RAIZ, 'public/fotos', nome), await recortar(Buffer.from(await r.arrayBuffer()), item.recorte || 'quadro'));
-    creditos[item.chave] = { arquivo: nome, titulo: item.titulo, autor: f.autor.slice(0, 160), licenca: f.licenca, fonte: f.fonte, original: arquivo, recorte: item.recorte || 'quadro' };
+    await writeFile(join(RAIZ, 'public/fotos', nome), await recortar(Buffer.from(await r.arrayBuffer()), item.recorte || 'quadro', item.posicao));
+    creditos[item.chave] = { arquivo: nome, titulo: item.titulo, autor: f.autor.slice(0, 160), licenca: f.licenca, fonte: f.fonte, original: arquivo, recorte: item.recorte || 'quadro', ...(item.posicao ? { posicao: item.posicao } : {}) };
     novas++;
     console.log(`ok   ${item.chave}  <-  ${arquivo}  (${f.licenca})`);
   } catch (e) {
