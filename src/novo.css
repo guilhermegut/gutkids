@@ -1,0 +1,35 @@
+/* =====================================================================
+   GUTKIDS 2 — ajustes de apresentação sobre o tema original
+   ===================================================================== */
+@import '@fontsource-variable/nunito/wght.css';
+:root{ --fonte-nova: ui-rounded, 'SF Pro Rounded', 'Nunito Variable', system-ui, -apple-system, sans-serif; }
+body, button, input, select{ font-family: var(--fonte-nova); }
+
+/* Figuras de raciocínio precisam de mais espaço que um emoji */
+.estimulo .el[data-tipo="matriz"]{width:clamp(170px,34vmin,330px);height:clamp(170px,34vmin,330px)}
+.estimulo .el[data-tipo="blocos"]{width:clamp(150px,30vmin,290px);height:clamp(150px,30vmin,290px)}
+.estimulo .el[data-tipo="monstro"]{width:clamp(110px,20vmin,210px);height:clamp(110px,20vmin,210px)}
+.estimulo .el.largo[data-tipo="balanca"]{height:clamp(150px,32vmin,310px)}
+.estimulo .el.largo[data-tipo="mundo"],.estimulo .el.largo[data-tipo="regioes"]{height:clamp(150px,34vmin,340px)}
+.opcao .el[data-tipo="peca"],.opcao .el[data-tipo="sombra"],.opcao .el[data-tipo="metade"],.opcao .el[data-tipo="monstro"],.opcao .el[data-tipo="astro"]{width:84%;height:84%}
+.opcao.largo .el[data-tipo="balanca"]{height:calc(var(--opc)*.86)}
+/* Estímulo com mais de uma figura desenhada: cada figura mantém o seu quadrado */
+.estimulo.largo .el[data-tipo="peca"],.estimulo.largo .el[data-tipo="sombra"],.estimulo.largo .el[data-tipo="metade"],.estimulo.largo .el[data-tipo="monstro"],
+.estimulo.largo .el[data-tipo="dado"],.estimulo.largo .el[data-tipo="astro"],.estimulo.largo .el[data-tipo="forma"]{width:clamp(88px,15vmin,176px);flex:0 0 auto}
+.estimulo.largo{gap:clamp(10px,2vmin,22px)}
+
+/* ---------- Animações Remotion ---------- */
+.gk-fig > svg,.gk-leo > svg{width:100%!important;height:100%!important;display:block}
+.gk-fig .el-emoji{font-size:inherit}
+.abertura-anim{display:grid;place-items:center}
+.abertura-anim.viva{width:min(92vw,calc(46vh*1.73),720px);aspect-ratio:900/520;margin:-2vh 0 -1vh}
+.folha{position:relative}
+.festa-anim{position:absolute;left:50%;top:50%;width:150%;aspect-ratio:1;transform:translate(-50%,-56%);pointer-events:none;z-index:0}
+.folha > *:not(.festa-anim){position:relative;z-index:1}
+.aula{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(8px,1.8vmin,18px);width:100%;height:100%}
+.aula-topo{display:flex;align-items:center;gap:12px}
+.aula-topo > :first-child{width:clamp(48px,9vmin,84px);height:clamp(48px,9vmin,84px);flex:0 0 auto}
+.aula-topo > :first-child svg{width:100%;height:100%}
+.aula-topo p{margin:0;font-weight:800;font-size:clamp(18px,3.2vmin,30px);color:var(--tinta)}
+.aula-anim{width:min(94%,calc((100vh - 290px)*1.6),880px);aspect-ratio:960/600;border-radius:clamp(18px,3vmin,32px);overflow:hidden;background:#fff;box-shadow:var(--sombra-2)}
+.aula-pular{flex:0 0 auto}
