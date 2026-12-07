@@ -1,0 +1,33 @@
+{
+  "name": "gutkids",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "conferir": "node scripts/conferir.mjs",
+    "roteiro": "node scripts/roteiro.mjs",
+    "narrar": "node scripts/narrar.mjs",
+    "fotos": "node scripts/fotos.mjs",
+    "teste": "node scripts/teste-navegador.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/nunito": "^5.2.5",
+    "@remotion/player": "^4.0.541",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.541"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^6.2.1",
+    "playwright-core": "^1.56.0",
+    "sharp": "^0.34.4",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.6"
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GutKids</title>
+<meta name="claude:search" content="GutKids é um jogo educativo em português para crianças de 4 a 8 anos, com o coelho Léo. A criança escolhe uma categoria, como Lógica, Matemática ou Astronomia, e joga atividades de tocar, arrastar, ligar e programar o caminho, ganhando figurinhas. Telas claras, cartões brancos e figuras coloridas.">
+<meta name="description" content="GutKids: jogo educativo para crianças de 4 a 8 anos, com o coelho Léo.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GutKids">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#F2F2F7">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" href="./icone-192.png">
+<link rel="apple-touch-icon" href="./icone-180.png">
+<link rel="stylesheet" href="./src/estilo.css">
+<link rel="stylesheet" href="./src/novo.css">
+</head>
+<body>
+<div id="app" aria-live="polite"></div>
+<!-- Conteúdo (conteudo/*.json) e índice da narração: montados no build por scripts/dados.mjs -->
+<!--GUTKIDS:DADOS-->
+<script>window.GUTKIDS_PWA = true; window.GUTKIDS_AUDIO = '%GUTKIDS_AUDIO%';</script>
+<script src="./motor.js?v=%GUTKIDS_VERSAO%"></script>
+<script src="./geo.js?v=%GUTKIDS_VERSAO%"></script>
+<script src="./figuras.js?v=%GUTKIDS_VERSAO%"></script>
+<script type="module" src="./src/anim/main.tsx"></script>
+</body>
+</html>
