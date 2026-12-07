@@ -1,0 +1,565 @@
+[
+ {
+  "id": "log-45-01",
+  "categoria": "logica",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Qual é a diferente?",
+  "figura": "peca:estrela:amarelo",
+  "figuraNome": "da estrela amarela",
+  "instrucao": "Uma peça é diferente das outras. Toque nela.",
+  "dica": "Olhe a cor, a forma e o tamanho de cada peça.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Olhe bem: duas luas são azuis e uma é vermelha. A vermelha é a diferente!", "exemplo": {"opcoes": ["peca:lua:azul", "peca:lua:vermelho", "peca:lua:azul"], "certa": 1}},
+  "rodadas": [
+   {"opcoes": ["peca:estrela:amarelo", "peca:estrela:amarelo", "peca:estrela:azul"], "certa": 2, "reforco": "Isso! Essa estrela é azul."},
+   {"opcoes": ["peca:circulo:verde", "peca:quadrado:verde", "peca:circulo:verde"], "certa": 1, "reforco": "Isso! O quadrado tem outra forma."},
+   {"opcoes": ["peca:coracao:rosa", "peca:coracao:rosa", "peca:coracao:rosa:p"], "certa": 2, "reforco": "Isso! Esse coração é pequeno."},
+   {"opcoes": ["peca:seta:laranja", "peca:seta:laranja", "peca:seta:laranja", "peca:seta:laranja:r180"], "certa": 3, "reforco": "Isso! Essa seta aponta para o outro lado."},
+   {"opcoes": ["peca:hexagono:verde:bolinhas", "peca:hexagono:verde:bolinhas", "peca:hexagono:verde:listras", "peca:hexagono:verde:bolinhas"], "certa": 2, "reforco": "Isso! Essa tem listras. As outras têm bolinhas."}
+  ]
+ },
+ {
+  "id": "log-45-02",
+  "categoria": "logica",
+  "perfil": "4-5",
+  "mecanica": "classificar",
+  "titulo": "Arrume de três jeitos",
+  "figura": "peca:coracao:rosa",
+  "figuraNome": "do coração rosa",
+  "instrucao": "Arraste cada peça para a caixa certa.",
+  "dica": "Olhe uma coisa de cada vez: a cor, a forma ou o tamanho.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Cada peça vai para a caixa da sua cor. A estrela vermelha vai para a caixa vermelha!", "exemplo": {"grupos": [{"v": "peca:circulo:vermelho", "nome": "vermelho"}, {"v": "peca:circulo:azul", "nome": "azul"}], "itens": [{"v": "peca:estrela:vermelho", "g": 0}, {"v": "peca:lua:azul", "g": 1}]}},
+  "rodadas": [
+   {"fala": "Separe pela cor. Arraste cada peça para a caixa da mesma cor.", "grupos": [{"v": "peca:circulo:vermelho", "nome": "vermelho"}, {"v": "peca:circulo:azul", "nome": "azul"}], "itens": [{"v": "peca:estrela:vermelho", "nome": "estrela", "g": 0}, {"v": "peca:estrela:azul", "nome": "estrela", "g": 1}, {"v": "peca:coracao:vermelho", "nome": "coração", "g": 0}, {"v": "peca:coracao:azul", "nome": "coração", "g": 1}, {"v": "peca:triangulo:vermelho", "nome": "triângulo", "g": 0}, {"v": "peca:triangulo:azul", "nome": "triângulo", "g": 1}], "reforco": "Muito bem! Vermelhas de um lado, azuis do outro."},
+   {"fala": "Agora separe pela forma. A cor não importa.", "grupos": [{"v": "peca:estrela:preto:vazado", "nome": "estrelas"}, {"v": "peca:coracao:preto:vazado", "nome": "corações"}], "itens": [{"v": "peca:estrela:vermelho", "nome": "estrela", "g": 0}, {"v": "peca:coracao:vermelho", "nome": "coração", "g": 1}, {"v": "peca:estrela:azul", "nome": "estrela", "g": 0}, {"v": "peca:coracao:azul", "nome": "coração", "g": 1}, {"v": "peca:estrela:amarelo", "nome": "estrela", "g": 0}, {"v": "peca:coracao:amarelo", "nome": "coração", "g": 1}], "reforco": "Muito bem! As mesmas peças, arrumadas de outro jeito."},
+   {"fala": "Agora pelo tamanho: grandes de um lado, pequenas do outro.", "grupos": [{"v": "peca:circulo:preto:vazado", "nome": "grandes"}, {"v": "peca:circulo:preto:vazado,p", "nome": "pequenas"}], "itens": [{"v": "peca:estrela:amarelo", "nome": "estrela", "g": 0}, {"v": "peca:estrela:amarelo:p", "nome": "estrela", "g": 1}, {"v": "peca:coracao:rosa", "nome": "coração", "g": 0}, {"v": "peca:coracao:rosa:p", "nome": "coração", "g": 1}, {"v": "peca:triangulo:verde", "nome": "triângulo", "g": 0}, {"v": "peca:triangulo:verde:p", "nome": "triângulo", "g": 1}], "reforco": "Muito bem! Você arrumou as peças de três jeitos diferentes."}
+  ]
+ },
+ {
+  "id": "log-45-03",
+  "categoria": "logica",
+  "perfil": "4-5",
+  "mecanica": "sequencia",
+  "titulo": "O que vem depois?",
+  "figura": "peca:circulo:vermelho",
+  "figuraNome": "da bola vermelha",
+  "instrucao": "Olhe a fila. Toque na peça que vem depois.",
+  "dica": "Fale a fila em voz alta: um, outro, um, outro...",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Olha a fila: verde, amarelo, verde, amarelo. O padrão se repete! Depois do amarelo vem o verde.", "exemplo": {"itens": ["peca:circulo:verde", "peca:circulo:amarelo", "peca:circulo:verde", "peca:circulo:amarelo", "?"], "opcoes": ["peca:circulo:amarelo", "peca:circulo:verde", "peca:circulo:roxo"], "certa": 1}},
+  "rodadas": [
+   {"itens": ["peca:circulo:vermelho", "peca:circulo:azul", "peca:circulo:vermelho", "peca:circulo:azul", "?"], "opcoes": ["peca:circulo:vermelho", "peca:circulo:azul", "peca:circulo:verde"], "certa": 0, "reforco": "Isso! Vermelho, azul, vermelho, azul, vermelho!"},
+   {"itens": ["peca:estrela:amarelo", "peca:coracao:rosa", "peca:estrela:amarelo", "peca:coracao:rosa", "?"], "opcoes": ["peca:coracao:rosa", "peca:estrela:amarelo", "peca:triangulo:verde"], "certa": 1, "reforco": "Isso! Estrela, coração, estrela, coração, estrela!"},
+   {"itens": ["peca:quadrado:azul", "peca:quadrado:azul:p", "peca:quadrado:azul", "peca:quadrado:azul:p", "?"], "opcoes": ["peca:quadrado:azul:p", "peca:quadrado:azul", "peca:quadrado:vermelho"], "certa": 1, "reforco": "Isso! Grande, pequeno, grande, pequeno, grande!"},
+   {"fala": "Agora a peça que falta está no meio da fila. Qual é?", "itens": [{"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🐱", "nome": "gato"}, "?", {"v": "emoji:🐱", "nome": "gato"}, {"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🐱", "nome": "gato"}], "opcoes": [{"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🐱", "nome": "gato"}, {"v": "emoji:🐰", "nome": "coelho"}], "certa": 0, "reforco": "Isso! Cachorro, gato, cachorro, gato, cachorro, gato!"}
+  ]
+ },
+ {
+  "id": "log-45-04",
+  "categoria": "logica",
+  "perfil": "4-5",
+  "mecanica": "sequencia",
+  "titulo": "Trenzinho de padrões",
+  "figura": "emoji:🚂",
+  "figuraNome": "do trenzinho",
+  "instrucao": "O trenzinho repete um padrão. Toque no vagão que vem depois.",
+  "dica": "Descubra o pedaço que se repete e fale em voz alta.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Neste trenzinho, o pedaço que se repete tem três vagões: azul, azul, rosa. Depois de dois azuis vem o rosa!", "exemplo": {"itens": ["peca:quadrado:azul", "peca:quadrado:azul", "peca:quadrado:rosa", "peca:quadrado:azul", "peca:quadrado:azul", "?"], "opcoes": ["peca:quadrado:azul", "peca:quadrado:rosa", "peca:quadrado:verde"], "certa": 1}},
+  "rodadas": [
+   {"itens": ["peca:circulo:amarelo", "peca:circulo:amarelo", "peca:quadrado:roxo", "peca:circulo:amarelo", "peca:circulo:amarelo", "?"], "opcoes": ["peca:quadrado:roxo", "peca:circulo:amarelo", "peca:triangulo:verde"], "certa": 0, "reforco": "Isso! Dois amarelos e um roxo, dois amarelos e um roxo!"},
+   {"itens": ["peca:estrela:laranja", "peca:coracao:azul", "peca:coracao:azul", "peca:estrela:laranja", "peca:coracao:azul", "?"], "opcoes": ["peca:estrela:laranja", "peca:coracao:azul", "peca:lua:azul"], "certa": 1, "reforco": "Isso! Uma estrela e dois corações!"},
+   {"itens": ["peca:triangulo:vermelho", "peca:circulo:azul", "peca:quadrado:verde", "peca:triangulo:vermelho", "peca:circulo:azul", "?"], "opcoes": ["peca:quadrado:verde", "peca:triangulo:vermelho", "peca:circulo:azul"], "certa": 0, "reforco": "Isso! Triângulo, círculo, quadrado!"},
+   {"itens": [{"v": "emoji:🍎", "nome": "maçã"}, {"v": "emoji:🍌", "nome": "banana"}, {"v": "emoji:🍇", "nome": "uva"}, {"v": "emoji:🍎", "nome": "maçã"}, {"v": "emoji:🍌", "nome": "banana"}, "?"], "opcoes": [{"v": "emoji:🍎", "nome": "maçã"}, {"v": "emoji:🍇", "nome": "uva"}, {"v": "emoji:🍌", "nome": "banana"}], "certa": 1, "reforco": "Isso! Maçã, banana, uva!"}
+  ]
+ },
+ {
+  "id": "log-45-05",
+  "categoria": "logica",
+  "perfil": "4-5",
+  "mecanica": "ligar",
+  "titulo": "Cada peça com sua sombra",
+  "figura": "peca:casa:verde",
+  "figuraNome": "da casinha verde",
+  "instrucao": "Ligue cada peça à sua sombra. Arraste o dedo da peça até a sombra.",
+  "dica": "Olhe o contorno: a sombra tem a mesma forma da peça.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "A sombra tem o mesmo contorno da peça. Olha: a estrela se liga à sombra da estrela!", "exemplo": {"pares": [["peca:estrela:amarelo", {"v": "sombra:estrela", "nome": "sombra"}], ["peca:lua:azul", {"v": "sombra:lua", "nome": "sombra"}]]}},
+  "rodadas": [
+   {"pares": [[{"v": "peca:estrela:amarelo", "nome": "estrela"}, {"v": "sombra:estrela", "nome": "sombra"}], [{"v": "peca:coracao:rosa", "nome": "coração"}, {"v": "sombra:coracao", "nome": "sombra"}], [{"v": "peca:casa:verde", "nome": "casinha"}, {"v": "sombra:casa", "nome": "sombra"}]], "reforco": "Muito bem! Cada peça com a sua sombra!"},
+   {"pares": [[{"v": "peca:lua:azul", "nome": "lua"}, {"v": "sombra:lua", "nome": "sombra"}], [{"v": "peca:gota:azul", "nome": "gota"}, {"v": "sombra:gota", "nome": "sombra"}], [{"v": "peca:raio:amarelo", "nome": "raio"}, {"v": "sombra:raio", "nome": "sombra"}], [{"v": "peca:cruz:vermelho", "nome": "cruz"}, {"v": "sombra:cruz", "nome": "sombra"}]], "reforco": "Muito bem! Você olhou o contorno com atenção."},
+   {"fala": "Agora as sombras estão viradas. Ligue cada peça à sua sombra.", "pares": [[{"v": "peca:seta:laranja", "nome": "seta"}, {"v": "sombra:seta:r90", "nome": "sombra"}], [{"v": "peca:ele:azul", "nome": "peça azul"}, {"v": "sombra:ele:r90", "nome": "sombra"}], [{"v": "peca:triangulo:verde", "nome": "triângulo"}, {"v": "sombra:triangulo:r180", "nome": "sombra"}]], "reforco": "Muito bem! Mesmo virada, a sombra tem a mesma forma."}
+  ]
+ },
+ {
+  "id": "log-45-06",
+  "categoria": "logica",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "A metade que falta",
+  "figura": "peca:gota:azul",
+  "figuraNome": "da gota azul",
+  "instrucao": "Falta a outra metade. Toque na metade que completa a figura.",
+  "dica": "As duas metades têm a mesma forma e a mesma cor, uma de cada lado.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Esta é só a metade de um círculo. Para ficar inteiro, falta a outra metade, do outro lado!", "exemplo": {"estimulo": ["metade:circulo:laranja:e"], "opcoes": ["metade:quadrado:laranja:d", "metade:circulo:laranja:d", "metade:circulo:verde:d"], "certa": 1}},
+  "rodadas": [
+   {"estimulo": ["metade:coracao:rosa:e"], "opcoes": ["metade:coracao:rosa:d", "metade:estrela:amarelo:d", "metade:circulo:rosa:d"], "certa": 0, "reforco": "Isso! As duas metades formam o coração!"},
+   {"estimulo": ["metade:estrela:amarelo:e"], "opcoes": ["metade:estrela:amarelo:d", "metade:estrela:azul:d", "metade:losango:amarelo:d"], "certa": 0, "reforco": "Isso! Mesma forma e mesma cor: a estrela ficou inteira!"},
+   {"estimulo": ["metade:casa:verde:d"], "opcoes": ["metade:casa:verde:e", "metade:quadrado:verde:e", "metade:casa:verde:d"], "certa": 0, "reforco": "Isso! Uma metade de cada lado e a casinha fica inteira!"},
+   {"estimulo": ["metade:gota:azul:e"], "opcoes": ["metade:gota:azul:d", "metade:coracao:azul:d", "metade:circulo:azul:d"], "certa": 0, "reforco": "Isso! A gota ficou completa!"}
+  ]
+ },
+ {
+  "id": "log-45-07",
+  "categoria": "logica",
+  "perfil": "4-5",
+  "mecanica": "sequencia",
+  "titulo": "Do pequeno ao grande",
+  "figura": "peca:circulo:azul:t0.6",
+  "figuraNome": "da bolinha azul",
+  "instrucao": "As peças estão crescendo ou diminuindo. Toque na que vem depois.",
+  "dica": "Veja se cada peça é maior ou menor que a anterior.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Pequeno, médio, grande. As peças vão crescendo! A próxima é a maior de todas.", "exemplo": {"itens": ["peca:triangulo:verde:t0.4", "peca:triangulo:verde:t0.65", "?"], "opcoes": ["peca:triangulo:verde:t0.3", "peca:triangulo:verde:t1"], "certa": 1}},
+  "rodadas": [
+   {"itens": ["peca:circulo:azul:t0.35", "peca:circulo:azul:t0.55", "peca:circulo:azul:t0.75", "?"], "opcoes": ["peca:circulo:azul:t1", "peca:circulo:azul:t0.3", "peca:circulo:azul:t0.55"], "certa": 0, "reforco": "Isso! Cada vez maior!"},
+   {"itens": ["peca:estrela:amarelo:t1", "peca:estrela:amarelo:t0.8", "peca:estrela:amarelo:t0.6", "?"], "opcoes": ["peca:estrela:amarelo:t0.4", "peca:estrela:amarelo:t1", "peca:estrela:amarelo:t0.7"], "certa": 0, "reforco": "Isso! Cada vez menor!"},
+   {"fala": "Agora falta uma peça no meio. Qual é o tamanho dela?", "itens": ["peca:coracao:rosa:t0.4", "peca:coracao:rosa:t0.6", "?", "peca:coracao:rosa:t1"], "opcoes": ["peca:coracao:rosa:t0.8", "peca:coracao:rosa:t0.3", "peca:coracao:rosa:t1"], "certa": 0, "reforco": "Isso! Ela é maior que a segunda e menor que a última."}
+  ]
+ },
+ {
+  "id": "log-45-08",
+  "categoria": "logica",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Complete o quadro",
+  "figura": "peca:quadrado:vermelho",
+  "figuraNome": "do quadrado vermelho",
+  "instrucao": "Falta uma peça no quadro. Toque na peça que completa.",
+  "dica": "Em cada linha a forma é a mesma. Em cada coluna a cor é a mesma.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Neste quadro, a linha de cima só tem estrelas e a de baixo só tem luas. Este lado é azul. Então falta a lua azul!", "exemplo": {"estimulo": ["matriz:2|peca:estrela:amarelo|peca:estrela:azul|peca:lua:amarelo|?"], "opcoes": ["peca:lua:amarelo", "peca:lua:azul", "peca:estrela:azul"], "certa": 1}},
+  "rodadas": [
+   {"estimulo": ["matriz:2|peca:quadrado:azul|peca:quadrado:vermelho|peca:circulo:azul|?"], "opcoes": ["peca:circulo:vermelho", "peca:circulo:azul", "peca:quadrado:vermelho"], "certa": 0, "reforco": "Isso! Em cima, quadrados. Embaixo, círculos. E desse lado tudo é vermelho."},
+   {"estimulo": ["matriz:2|peca:estrela:amarelo|peca:estrela:verde|peca:coracao:amarelo|?"], "opcoes": ["peca:coracao:verde", "peca:estrela:verde", "peca:coracao:amarelo"], "certa": 0, "reforco": "Isso! Um coração verde!"},
+   {"estimulo": ["matriz:2|peca:triangulo:roxo|peca:triangulo:roxo:p|peca:circulo:roxo|?"], "opcoes": ["peca:circulo:roxo:p", "peca:circulo:roxo", "peca:triangulo:roxo:p"], "certa": 0, "reforco": "Isso! Desse lado as peças são pequenas."},
+   {"estimulo": ["matriz:2|peca:hexagono:laranja|?|peca:gota:laranja|peca:gota:azul"], "opcoes": ["peca:hexagono:azul", "peca:gota:azul", "peca:hexagono:laranja"], "certa": 0, "reforco": "Isso! Mesma forma da linha, mesma cor da coluna."}
+  ]
+ },
+ {
+  "id": "log-45-09",
+  "categoria": "logica",
+  "perfil": "4-5",
+  "mecanica": "programar",
+  "titulo": "O caminho do coelho",
+  "figura": "emoji:🥕",
+  "figuraNome": "da cenoura",
+  "instrucao": "Monte o caminho com as setas para o coelho chegar à cenoura. Depois toque no botão verde.",
+  "dica": "Siga o caminho com o dedo e conte os passos antes de escolher as setas.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Cada seta é um passo do coelho. Duas setas para a direita: um passo, dois passos. Chegou!", "exemplo": {"grade": [3, 1], "inicio": [0, 0], "objetivo": [2, 0], "personagem": "emoji:🐰", "alvo": "emoji:🥕", "max": 2}},
+  "rodadas": [
+   {"grade": [4, 2], "inicio": [0, 1], "objetivo": [3, 1], "personagem": "emoji:🐰", "alvo": "emoji:🥕", "max": 4, "reforco": "Isso! Três passos para a direita!"},
+   {"grade": [3, 3], "inicio": [0, 2], "objetivo": [2, 0], "personagem": "emoji:🐰", "alvo": "emoji:🥕", "max": 5, "reforco": "Isso! O coelho subiu e achou a cenoura!"},
+   {"grade": [4, 3], "inicio": [0, 0], "objetivo": [3, 2], "obstaculos": [[1, 0], [2, 2]], "personagem": "emoji:🐰", "alvo": "emoji:🥕", "obstaculo": "emoji:🪨", "max": 6, "reforco": "Isso! O coelho desviou das pedras!"}
+  ]
+ },
+ {
+  "id": "log-45-10",
+  "categoria": "logica",
+  "perfil": "4-5",
+  "mecanica": "memoria",
+  "titulo": "Memória das peças",
+  "figura": "peca:lua:azul",
+  "figuraNome": "da lua azul",
+  "instrucao": "Vire duas cartas. Encontre as duas peças iguais.",
+  "dica": "Lembre onde estava cada peça.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Vire duas cartas. Se as peças forem iguais, você achou um par!", "exemplo": {"pares": [["peca:estrela:amarelo", "peca:estrela:amarelo"], ["peca:lua:azul", "peca:lua:azul"]]}},
+  "rodadas": [
+   {"pares": [[{"v": "peca:estrela:amarelo", "nome": "estrela amarela"}, {"v": "peca:estrela:amarelo", "nome": "estrela amarela"}], [{"v": "peca:coracao:rosa", "nome": "coração rosa"}, {"v": "peca:coracao:rosa", "nome": "coração rosa"}], [{"v": "peca:lua:azul", "nome": "lua azul"}, {"v": "peca:lua:azul", "nome": "lua azul"}]], "reforco": "Você achou todos os pares!"},
+   {"fala": "Agora preste atenção na cor: só valem peças iguais na forma e na cor.", "pares": [[{"v": "peca:estrela:amarelo", "nome": "estrela amarela"}, {"v": "peca:estrela:amarelo", "nome": "estrela amarela"}], [{"v": "peca:estrela:azul", "nome": "estrela azul"}, {"v": "peca:estrela:azul", "nome": "estrela azul"}], [{"v": "peca:coracao:rosa", "nome": "coração rosa"}, {"v": "peca:coracao:rosa", "nome": "coração rosa"}], [{"v": "peca:coracao:verde", "nome": "coração verde"}, {"v": "peca:coracao:verde", "nome": "coração verde"}]], "reforco": "Você achou todos os pares! Que memória!"}
+  ]
+ },
+ {
+  "id": "log-67-01",
+  "categoria": "logica",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "O intruso",
+  "figura": "monstro:laranja:2",
+  "figuraNome": "do monstrinho laranja",
+  "instrucao": "Três figuras combinam e uma não. Toque no intruso.",
+  "dica": "Descubra o que três delas têm em comum.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Três destes monstrinhos têm antenas. Um não tem. Ele é o intruso!", "exemplo": {"opcoes": ["monstro:verde:2:antenas", "monstro:azul:2", "monstro:roxo:2:antenas", "monstro:rosa:2:antenas"], "certa": 1}},
+  "rodadas": [
+   {"opcoes": [{"v": "emoji:🍎", "nome": "maçã"}, {"v": "emoji:🍌", "nome": "banana"}, {"v": "emoji:🍇", "nome": "uva"}, {"v": "emoji:🥕", "nome": "cenoura"}], "certa": 3, "reforco": "Isso! Maçã, banana e uva são frutas. A cenoura é um legume!"},
+   {"opcoes": ["peca:triangulo:vermelho", "peca:triangulo:azul", "peca:triangulo:verde", "peca:quadrado:amarelo"], "certa": 3, "reforco": "Isso! As outras são triângulos: têm três lados."},
+   {"opcoes": ["monstro:verde:2:chifres", "monstro:roxo:1:chifres", "monstro:azul:3:chifres", "monstro:laranja:2"], "certa": 3, "reforco": "Isso! Só ele não tem chifres."},
+   {"opcoes": [{"v": "emoji:🚗", "nome": "carro"}, {"v": "emoji:🏠", "nome": "casa"}, {"v": "emoji:🚌", "nome": "ônibus"}, {"v": "emoji:🚲", "nome": "bicicleta"}], "certa": 1, "reforco": "Isso! A casa não é um meio de transporte!"},
+   {"opcoes": [{"v": "emoji:🐟", "nome": "peixe"}, {"v": "emoji:🐳", "nome": "baleia"}, {"v": "emoji:🐙", "nome": "polvo"}, {"v": "emoji:🐦", "nome": "pássaro"}], "certa": 3, "reforco": "Isso! O pássaro não vive na água."}
+  ]
+ },
+ {
+  "id": "log-67-02",
+  "categoria": "logica",
+  "perfil": "6-7",
+  "mecanica": "classificar",
+  "titulo": "Monstrinhos na fila",
+  "figura": "monstro:verde:2:chifres",
+  "figuraNome": "do monstrinho de chifres",
+  "instrucao": "Arraste cada monstrinho para o lugar certo.",
+  "dica": "Olhe uma coisa de cada vez: primeiro os chifres, depois os olhos.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Este monstrinho tem chifres, então vai para o lado dos chifres. Este não tem: vai para o outro lado.", "exemplo": {"grupos": ["monstro:#B4BAC6:2:chifres", "monstro:#B4BAC6:2"], "itens": [{"v": "monstro:verde:2:chifres", "g": 0}, {"v": "monstro:roxo:3", "g": 1}]}},
+  "rodadas": [
+   {"fala": "Separe os monstrinhos: os que têm chifres de um lado e os que não têm do outro.", "grupos": [{"v": "monstro:#B4BAC6:2:chifres", "nome": "com chifres"}, {"v": "monstro:#B4BAC6:2", "nome": "sem chifres"}], "itens": [{"v": "monstro:verde:2:chifres", "g": 0}, {"v": "monstro:roxo:3", "g": 1}, {"v": "monstro:azul:1:chifres", "g": 0}, {"v": "monstro:laranja:2", "g": 1}, {"v": "monstro:rosa:3:chifres", "g": 0}, {"v": "monstro:amarelo:1", "g": 1}], "reforco": "Muito bem! Você olhou só para os chifres."},
+   {"fala": "Agora separe pelo número de olhos: um, dois ou três.", "grupos": [{"v": "monstro:#B4BAC6:1", "nome": "um olho"}, {"v": "monstro:#B4BAC6:2", "nome": "dois olhos"}, {"v": "monstro:#B4BAC6:3", "nome": "três olhos"}], "itens": [{"v": "monstro:verde:2:chifres", "g": 1}, {"v": "monstro:roxo:3", "g": 2}, {"v": "monstro:azul:1:chifres", "g": 0}, {"v": "monstro:laranja:2", "g": 1}, {"v": "monstro:rosa:3:chifres", "g": 2}, {"v": "monstro:amarelo:1", "g": 0}], "reforco": "Muito bem! Os mesmos monstrinhos, arrumados de outro jeito."},
+   {"fala": "Agora preste atenção em duas coisas. De um lado, só os verdes com chifres. Do outro, todos os outros.", "grupos": [{"v": "monstro:verde:2:chifres", "nome": "verdes com chifres"}, {"v": "emoji:📦", "nome": "os outros"}], "itens": [{"v": "monstro:verde:1:chifres", "g": 0}, {"v": "monstro:verde:3:chifres,dentes", "g": 0}, {"v": "monstro:verde:2", "g": 1}, {"v": "monstro:roxo:2:chifres", "g": 1}, {"v": "monstro:azul:3", "g": 1}, {"v": "monstro:verde:2:chifres,pintas", "g": 0}], "reforco": "Muito bem! Verde e com chifres: as duas coisas ao mesmo tempo."}
+  ]
+ },
+ {
+  "id": "log-67-03",
+  "categoria": "logica",
+  "perfil": "6-7",
+  "mecanica": "sequencia",
+  "titulo": "A peça que gira",
+  "figura": "peca:seta:laranja:r-90",
+  "figuraNome": "da seta laranja",
+  "instrucao": "A peça muda um pouco a cada passo. Descubra a regra e toque na que vem depois.",
+  "dica": "Veja o que muda de uma peça para a próxima: ela gira, cresce ou muda de cor?",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "A seta aponta para cima, depois para o lado, depois para baixo. Ela está girando! A próxima aponta para o outro lado.", "exemplo": {"itens": ["peca:seta:verde:r-90", "peca:seta:verde", "peca:seta:verde:r90", "?"], "opcoes": ["peca:seta:verde:r-90", "peca:seta:verde:r180"], "certa": 1}},
+  "rodadas": [
+   {"itens": ["peca:seta:laranja:r-90", "peca:seta:laranja", "peca:seta:laranja:r90", "peca:seta:laranja:r180", "peca:seta:laranja:r-90", "?"], "opcoes": ["peca:seta:laranja", "peca:seta:laranja:r90", "peca:seta:laranja:r180"], "certa": 0, "reforco": "Isso! A seta gira sempre para o mesmo lado."},
+   {"itens": ["peca:ele:azul", "peca:ele:azul:r90", "peca:ele:azul:r180", "?"], "opcoes": ["peca:ele:azul:r270", "peca:ele:azul", "peca:ele:azul:x"], "certa": 0, "reforco": "Isso! A peça dá um quarto de volta de cada vez."},
+   {"itens": ["peca:circulo:vermelho:t0.4", "peca:circulo:azul:t0.55", "peca:circulo:vermelho:t0.7", "peca:circulo:azul:t0.85", "?"], "opcoes": ["peca:circulo:vermelho:t1", "peca:circulo:azul:t1", "peca:circulo:vermelho:t0.4"], "certa": 0, "reforco": "Isso! A cor alterna e o tamanho cresce: duas regras de uma vez!"},
+   {"itens": ["peca:efe:roxo", "peca:efe:roxo:r90", "peca:efe:roxo:r180", "?"], "opcoes": ["peca:efe:roxo:r270", "peca:efe:roxo:x", "peca:efe:roxo:r90"], "certa": 0, "reforco": "Isso! Mais um quarto de volta."}
+  ]
+ },
+ {
+  "id": "log-67-04",
+  "categoria": "logica",
+  "perfil": "6-7",
+  "mecanica": "sequencia",
+  "titulo": "Sequências de números",
+  "figura": "dado:5",
+  "figuraNome": "do dado",
+  "instrucao": "Descubra a regra da sequência e toque no número que falta.",
+  "dica": "Veja quanto muda de um número para o próximo.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Dois, quatro, seis. De um número para o outro, somamos dois. Então depois do seis vem o oito!", "exemplo": {"itens": ["num:2", "num:4", "num:6", "?"], "opcoes": ["num:7", "num:8", "num:10"], "certa": 1}},
+  "rodadas": [
+   {"fala": "Um, três, cinco, sete... qual vem agora?", "itens": ["num:1", "num:3", "num:5", "num:7", "?"], "opcoes": ["num:9", "num:8", "num:10", "num:11"], "certa": 0, "reforco": "Isso! De dois em dois: nove!"},
+   {"fala": "Agora falta um número no meio. Qual é?", "itens": ["num:2", "num:4", "num:6", "?", "num:10"], "opcoes": ["num:8", "num:7", "num:9", "num:12"], "certa": 0, "reforco": "Isso! De dois em dois: oito!"},
+   {"fala": "Dez, nove, oito, sete... qual vem agora?", "itens": ["num:10", "num:9", "num:8", "num:7", "?"], "opcoes": ["num:6", "num:5", "num:8", "num:4"], "certa": 0, "reforco": "Isso! Contando para trás: seis!"},
+   {"fala": "Cinco, dez, quinze, vinte... qual vem agora?", "itens": ["num:5", "num:10", "num:15", "num:20", "?"], "opcoes": ["num:25", "num:21", "num:30", "num:22"], "certa": 0, "reforco": "Isso! De cinco em cinco: vinte e cinco!"},
+   {"fala": "Cada grupo tem mais estrelas que o anterior. Qual grupo vem depois?", "itens": ["grupo:⭐:1", "grupo:⭐:3", "grupo:⭐:5", "?"], "opcoes": [{"v": "grupo:⭐:6", "nome": "6"}, {"v": "grupo:⭐:7", "nome": "7"}, {"v": "grupo:⭐:8", "nome": "8"}], "certa": 1, "reforco": "Isso! Um, três, cinco, sete: de dois em dois!"}
+  ]
+ },
+ {
+  "id": "log-67-05",
+  "categoria": "logica",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "No espelho",
+  "figura": "emoji:🪞",
+  "figuraNome": "do espelho",
+  "instrucao": "Como esta peça aparece no espelho? Toque na resposta.",
+  "dica": "No espelho, o que está de um lado vai para o outro, mas nada fica de cabeça para baixo.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "O espelho troca os lados. O pezinho desta peça aponta para a direita. No espelho, ele aponta para a esquerda!", "exemplo": {"estimulo": ["peca:ele:verde", {"v": "emoji:🪞", "nome": "espelho"}], "opcoes": ["peca:ele:verde:r90", "peca:ele:verde:x"], "certa": 1}},
+  "rodadas": [
+   {"estimulo": ["peca:ele:azul", {"v": "emoji:🪞", "nome": "espelho"}], "opcoes": ["peca:ele:azul:x", "peca:ele:azul:r90", "peca:ele:azul:r180"], "certa": 0, "reforco": "Isso! No espelho, o pezinho da peça vai para o outro lado."},
+   {"estimulo": ["peca:efe:roxo", {"v": "emoji:🪞", "nome": "espelho"}], "opcoes": ["peca:efe:roxo:x", "peca:efe:roxo:r180", "peca:efe:roxo:r90"], "certa": 0, "reforco": "Isso! Os bracinhos agora apontam para o outro lado."},
+   {"estimulo": ["peca:raio:amarelo", {"v": "emoji:🪞", "nome": "espelho"}], "opcoes": ["peca:raio:amarelo:x", "peca:raio:amarelo:r90", "peca:raio:amarelo:r180"], "certa": 0, "reforco": "Isso! É o raio, virado como no espelho."},
+   {"estimulo": ["peca:ele:laranja:listras", {"v": "emoji:🪞", "nome": "espelho"}], "opcoes": ["peca:ele:laranja:x,listras", "peca:ele:laranja:r180,listras", "peca:ele:laranja:listras"], "certa": 0, "reforco": "Isso! Até as listras mudam de lado no espelho."}
+  ]
+ },
+ {
+  "id": "log-67-06",
+  "categoria": "logica",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Girou!",
+  "figura": "peca:efe:roxo",
+  "figuraNome": "da peça roxa",
+  "instrucao": "A peça de cima foi girada. Toque na peça que é ela, só que virada.",
+  "dica": "Gire a peça na sua cabeça, devagar. Se precisar virar do avesso, não é ela.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Vamos girar esta peça devagar. Ela continua sendo a mesma peça, só que deitada!", "exemplo": {"estimulo": ["peca:ele:verde"], "opcoes": ["peca:ele:verde:x", "peca:ele:verde:r90"], "certa": 1}},
+  "rodadas": [
+   {"estimulo": ["peca:ele:azul"], "opcoes": ["peca:ele:azul:r90", "peca:ele:azul:x", "peca:ele:azul:x,r90"], "certa": 0, "reforco": "Isso! É a mesma peça, deitada."},
+   {"estimulo": ["peca:efe:roxo"], "opcoes": ["peca:efe:roxo:r180", "peca:efe:roxo:x", "peca:efe:roxo:x,r180"], "certa": 0, "reforco": "Isso! É a mesma peça, de cabeça para baixo."},
+   {"estimulo": ["peca:raio:amarelo"], "opcoes": ["peca:raio:amarelo:r-90", "peca:raio:amarelo:x", "peca:raio:amarelo:x,r90"], "certa": 0, "reforco": "Isso! O raio só girou."},
+   {"estimulo": ["peca:ele:laranja:bolinhas"], "opcoes": ["peca:ele:laranja:r180,bolinhas", "peca:ele:laranja:x,r180,bolinhas", "peca:ele:laranja:x,bolinhas"], "certa": 0, "reforco": "Isso! Você girou a peça na cabeça."}
+  ]
+ },
+ {
+  "id": "log-67-07",
+  "categoria": "logica",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Complete o quadro",
+  "figura": "peca:hexagono:verde:bolinhas",
+  "figuraNome": "do hexágono de bolinhas",
+  "instrucao": "Falta uma peça no quadro. Descubra as regras e toque na peça que completa.",
+  "dica": "Olhe uma linha inteira e depois uma coluna inteira. O que se repete?",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Aqui há duas regras. Nas linhas, a forma se repete. Nas colunas, a cor se repete. A peça que falta é um círculo verde!", "exemplo": {"estimulo": ["matriz:2|peca:quadrado:roxo|peca:quadrado:verde|peca:circulo:roxo|?"], "opcoes": ["peca:circulo:roxo", "peca:circulo:verde", "peca:quadrado:verde"], "certa": 1}},
+  "rodadas": [
+   {"estimulo": ["matriz:2|peca:estrela:amarelo|peca:estrela:amarelo:listras|peca:coracao:rosa|?"], "opcoes": ["peca:coracao:rosa:listras", "peca:coracao:rosa", "peca:estrela:amarelo:listras", "peca:coracao:rosa:bolinhas"], "certa": 0, "reforco": "Isso! Desse lado as peças têm listras."},
+   {"estimulo": ["matriz:3|peca:quadrado:vermelho|peca:quadrado:azul|peca:quadrado:verde|peca:circulo:vermelho|peca:circulo:azul|peca:circulo:verde|peca:triangulo:vermelho|peca:triangulo:azul|?"], "opcoes": ["peca:triangulo:verde", "peca:triangulo:azul", "peca:circulo:verde", "peca:quadrado:verde"], "certa": 0, "reforco": "Isso! Linha dos triângulos, coluna do verde."},
+   {"estimulo": ["matriz:3|dado:1|dado:2|dado:3|dado:2|dado:3|dado:4|dado:3|dado:4|?"], "opcoes": ["dado:5", "dado:4", "dado:6", "dado:3"], "certa": 0, "reforco": "Isso! Em cada linha, um ponto a mais de cada vez: três, quatro, cinco."},
+   {"estimulo": ["matriz:3|peca:estrela:azul:t0.5|peca:estrela:azul:t0.75|peca:estrela:azul|peca:lua:azul:t0.5|?|peca:lua:azul|peca:gota:azul:t0.5|peca:gota:azul:t0.75|peca:gota:azul"], "opcoes": ["peca:lua:azul:t0.75", "peca:lua:azul", "peca:estrela:azul:t0.75", "peca:gota:azul:t0.75"], "certa": 0, "reforco": "Isso! A lua do meio, de tamanho médio."}
+  ]
+ },
+ {
+  "id": "log-67-08",
+  "categoria": "logica",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Quem pesa mais?",
+  "figura": "emoji:⚖️",
+  "figuraNome": "da balança",
+  "instrucao": "Olhe a balança. O lado mais pesado desce. Toque na resposta.",
+  "dica": "O prato que desce tem a peça mais pesada.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Na balança, o lado mais pesado desce e o mais leve sobe. O coração desceu. Então o coração é mais pesado!", "exemplo": {"estimulo": ["balanca:peca:coracao:rosa|peca:estrela:amarelo|e"], "opcoes": ["peca:estrela:amarelo", "peca:coracao:rosa"], "certa": 1}},
+  "rodadas": [
+   {"fala": "Qual é mais pesado: o quadrado ou o círculo?", "estimulo": ["balanca:peca:quadrado:azul|peca:circulo:verde|e"], "opcoes": [{"v": "peca:quadrado:azul", "nome": "quadrado"}, {"v": "peca:circulo:verde", "nome": "círculo"}], "certa": 0, "reforco": "Isso! O lado do quadrado desceu, então ele é mais pesado."},
+   {"fala": "E agora, qual é mais pesada?", "estimulo": ["balanca:peca:estrela:amarelo|peca:coracao:rosa|d"], "opcoes": [{"v": "peca:estrela:amarelo", "nome": "estrela"}, {"v": "peca:coracao:rosa", "nome": "coração"}], "certa": 1, "reforco": "Isso! O coração desceu: ele pesa mais que a estrela."},
+   {"fala": "Olhe as duas balanças. Qual é a peça mais pesada de todas?", "estimulo": ["balanca:peca:quadrado:azul|peca:circulo:verde|e", "balanca:peca:circulo:verde|peca:triangulo:vermelho|e"], "opcoes": [{"v": "peca:quadrado:azul", "nome": "quadrado"}, {"v": "peca:circulo:verde", "nome": "círculo"}, {"v": "peca:triangulo:vermelho", "nome": "triângulo"}], "certa": 0, "reforco": "Isso! O quadrado pesa mais que o círculo, e o círculo pesa mais que o triângulo."},
+   {"fala": "Olhe as duas balanças. Qual é a peça mais leve de todas?", "estimulo": ["balanca:peca:estrela:amarelo|peca:lua:roxo|e", "balanca:peca:lua:roxo|peca:gota:azul|e"], "opcoes": [{"v": "peca:estrela:amarelo", "nome": "estrela"}, {"v": "peca:lua:roxo", "nome": "lua"}, {"v": "peca:gota:azul", "nome": "gota"}], "certa": 2, "reforco": "Isso! A gota é mais leve que a lua, e a lua é mais leve que a estrela."},
+   {"fala": "A balança está equilibrada. Quantos círculos pesam o mesmo que um quadrado?", "estimulo": ["balanca:peca:quadrado:azul|peca:circulo:verde;peca:circulo:verde|="], "opcoes": ["num:1", "num:2", "num:3"], "certa": 1, "reforco": "Isso! Um quadrado pesa o mesmo que dois círculos."}
+  ]
+ },
+ {
+  "id": "log-67-09",
+  "categoria": "logica",
+  "perfil": "6-7",
+  "mecanica": "programar",
+  "titulo": "Labirinto do ratinho",
+  "figura": "emoji:🧀",
+  "figuraNome": "do queijo",
+  "instrucao": "Monte o caminho com as setas para o ratinho chegar ao queijo, sem passar pelas paredes. Depois toque no botão verde.",
+  "dica": "Siga o caminho com o dedo antes de escolher as setas.",
+  "revisar": "",
+  "aula": {"fala": "Cada seta é um passo. O ratinho anda para a direita e depois para baixo. Achou o queijo!", "exemplo": {"grade": [3, 2], "inicio": [0, 0], "objetivo": [2, 1], "personagem": "emoji:🐭", "alvo": "emoji:🧀", "max": 3}},
+  "rodadas": [
+   {"grade": [4, 3], "inicio": [0, 0], "objetivo": [3, 2], "obstaculos": [[1, 0], [1, 2], [3, 0]], "personagem": "emoji:🐭", "alvo": "emoji:🧀", "obstaculo": "emoji:🧱", "max": 5, "reforco": "Isso! O ratinho achou o queijo!"},
+   {"grade": [4, 3], "inicio": [0, 2], "objetivo": [3, 0], "obstaculos": [[1, 1], [2, 1]], "personagem": "emoji:🐭", "alvo": "emoji:🧀", "obstaculo": "emoji:🧱", "max": 5, "reforco": "Isso! Saiu do labirinto!"},
+   {"grade": [4, 3], "inicio": [0, 1], "objetivo": [3, 1], "obstaculos": [[1, 1], [2, 1]], "personagem": "emoji:🐭", "alvo": "emoji:🧀", "obstaculo": "emoji:🧱", "max": 5, "reforco": "Isso! Você deu a volta na parede!"}
+  ]
+ },
+ {
+  "id": "log-67-10",
+  "categoria": "logica",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Detetive de monstrinhos",
+  "figura": "monstro:azul:1:oculos,chapeu",
+  "figuraNome": "do monstrinho detetive",
+  "instrucao": "Ouça as pistas e toque no monstrinho certo.",
+  "dica": "Use uma pista de cada vez e tire os monstrinhos que não servem.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Vamos procurar com pistas. Pista um: ele tem chifres. Pista dois: ele é azul. Só um monstrinho tem as duas coisas!", "exemplo": {"opcoes": ["monstro:verde:2:chifres", "monstro:azul:2:chifres", "monstro:azul:2"], "certa": 1}},
+  "rodadas": [
+   {"fala": "O monstrinho que eu procuro tem dois olhos e tem chifres.", "opcoes": ["monstro:verde:2:chifres", "monstro:roxo:2", "monstro:azul:3:chifres", "monstro:laranja:1:chifres"], "certa": 0, "reforco": "Isso! Dois olhos e chifres: só ele tem as duas coisas."},
+   {"fala": "O monstrinho que eu procuro é roxo e não tem antenas.", "opcoes": ["monstro:roxo:2:dentes", "monstro:roxo:2:antenas", "monstro:verde:2:dentes", "monstro:azul:1:antenas"], "certa": 0, "reforco": "Isso! Ele é roxo e não tem antenas."},
+   {"fala": "O monstrinho que eu procuro tem três olhos, usa chapéu e não mostra os dentes.", "opcoes": ["monstro:laranja:3:chapeu", "monstro:laranja:3:chapeu,dentes", "monstro:verde:2:chapeu", "monstro:roxo:3:pintas"], "certa": 0, "reforco": "Isso! Três pistas, um só monstrinho."},
+   {"fala": "O monstrinho que eu procuro não é verde, não tem um olho só e tem pintas.", "opcoes": ["monstro:azul:2:pintas", "monstro:verde:2:pintas", "monstro:azul:1:pintas", "monstro:rosa:3"], "certa": 0, "reforco": "Isso! Você usou as três pistas como um detetive."}
+  ]
+ },
+ {
+  "id": "log-8-01",
+  "categoria": "logica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Quadro de duas regras",
+  "figura": "peca:estrela:amarelo:bolinhas",
+  "figuraNome": "da estrela de bolinhas",
+  "instrucao": "Descubra as regras do quadro e toque na peça que falta.",
+  "dica": "Uma regra vale para as linhas e outra para as colunas.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Um quadro pode ter duas regras ao mesmo tempo. Aqui, cada linha tem uma forma e cada coluna tem um desenho: lisa, com listras, com bolinhas.", "exemplo": {"estimulo": ["matriz:2|peca:circulo:azul|peca:circulo:azul:listras|peca:quadrado:azul|?"], "opcoes": ["peca:quadrado:azul", "peca:quadrado:azul:listras", "peca:circulo:azul:listras"], "certa": 1}},
+  "rodadas": [
+   {"estimulo": ["matriz:3|peca:hexagono:verde|peca:hexagono:verde:listras|peca:hexagono:verde:bolinhas|peca:coracao:rosa|peca:coracao:rosa:listras|peca:coracao:rosa:bolinhas|peca:estrela:amarelo|peca:estrela:amarelo:listras|?"], "opcoes": ["peca:estrela:amarelo:bolinhas", "peca:estrela:amarelo:listras", "peca:coracao:rosa:bolinhas", "peca:estrela:amarelo"], "certa": 0, "reforco": "Isso! Linha das estrelas, coluna das bolinhas."},
+   {"estimulo": ["matriz:3|peca:ele:azul|peca:ele:azul:r90|peca:ele:azul:r180|peca:ele:laranja|peca:ele:laranja:r90|?|peca:ele:roxo|peca:ele:roxo:r90|peca:ele:roxo:r180"], "opcoes": ["peca:ele:laranja:r180", "peca:ele:laranja:r90", "peca:ele:roxo:r180", "peca:ele:laranja:x"], "certa": 0, "reforco": "Isso! Na linha, a cor laranja. Na coluna, a peça de cabeça para baixo."},
+   {"estimulo": ["matriz:3|num:1|num:2|num:3|num:2|num:4|num:6|num:3|num:6|?"], "opcoes": ["num:9", "num:8", "num:12", "num:7"], "certa": 0, "reforco": "Isso! Na última linha os números vão de três em três: três, seis, nove."},
+   {"estimulo": ["matriz:3|peca:estrela:amarelo|peca:lua:azul|peca:gota:verde|peca:lua:azul|peca:gota:verde|peca:estrela:amarelo|peca:gota:verde|?|peca:lua:azul"], "opcoes": ["peca:estrela:amarelo", "peca:lua:azul", "peca:gota:verde"], "certa": 0, "reforco": "Isso! Cada linha e cada coluna têm as três peças, sem repetir."}
+  ]
+ },
+ {
+  "id": "log-8-02",
+  "categoria": "logica",
+  "perfil": "8",
+  "mecanica": "sequencia",
+  "titulo": "Sequências com segredo",
+  "figura": "emoji:📈",
+  "figuraNome": "do gráfico",
+  "instrucao": "Descubra a regra e toque no número que vem depois.",
+  "dica": "Veja quanto muda de um número para o outro. A mudança também pode crescer.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Três, seis, doze. Não é sempre o mesmo pulo: cada número é o dobro do anterior. O dobro de doze é vinte e quatro!", "exemplo": {"itens": ["num:3", "num:6", "num:12", "?"], "opcoes": ["num:15", "num:18", "num:24"], "certa": 2}},
+  "rodadas": [
+   {"itens": ["num:2", "num:4", "num:8", "num:16", "?"], "opcoes": ["num:18", "num:32", "num:24", "num:20"], "certa": 1, "reforco": "Isso! Cada número é o dobro do anterior: trinta e dois!"},
+   {"itens": ["num:20", "num:17", "num:14", "num:11", "?"], "opcoes": ["num:9", "num:7", "num:8", "num:10"], "certa": 2, "reforco": "Isso! Diminui de três em três: oito!"},
+   {"itens": ["num:1", "num:4", "num:3", "num:6", "num:5", "?"], "opcoes": ["num:8", "num:7", "num:9", "num:4"], "certa": 0, "reforco": "Isso! Soma três, tira um, soma três, tira um: oito!"},
+   {"itens": ["num:1", "num:2", "num:4", "num:7", "num:11", "?"], "opcoes": ["num:16", "num:15", "num:14", "num:18"], "certa": 0, "reforco": "Isso! O pulo cresce: mais um, mais dois, mais três, mais quatro, mais cinco. Dezesseis!"},
+   {"itens": ["num:1", "num:1", "num:2", "num:3", "num:5", "?"], "opcoes": ["num:8", "num:7", "num:6", "num:10"], "certa": 0, "reforco": "Isso! Cada número é a soma dos dois anteriores: três mais cinco, oito!"}
+  ]
+ },
+ {
+  "id": "log-8-03",
+  "categoria": "logica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Cubos escondidos",
+  "figura": "blocos:21/11",
+  "figuraNome": "da pilha de cubos",
+  "instrucao": "Conte todos os cubos da pilha, até os que estão escondidos. Toque no número.",
+  "dica": "Conte andar por andar. Todo cubo de cima está apoiado em outro, mesmo que você não veja.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Nesta pilha, um cubo fica escondido embaixo do de cima. Conte por andares: três embaixo, mais um em cima. Quatro cubos!", "exemplo": {"estimulo": ["blocos:21/1"], "opcoes": ["num:3", "num:4", "num:5"], "certa": 1}},
+  "rodadas": [
+   {"estimulo": ["blocos:21/11"], "opcoes": ["num:4", "num:5", "num:6", "num:3"], "certa": 1, "reforco": "Isso! Quatro embaixo e um em cima: cinco cubos."},
+   {"estimulo": ["blocos:22/22:verde"], "opcoes": ["num:8", "num:4", "num:6", "num:7"], "certa": 0, "reforco": "Isso! Quatro embaixo e quatro em cima: oito cubos."},
+   {"estimulo": ["blocos:321/21/1:laranja"], "opcoes": ["num:10", "num:9", "num:6", "num:8"], "certa": 0, "reforco": "Isso! Seis embaixo, três no meio e um em cima: dez cubos."},
+   {"estimulo": ["blocos:321/221/111:roxo"], "opcoes": ["num:14", "num:12", "num:13", "num:10"], "certa": 0, "reforco": "Isso! Nove embaixo, quatro no meio e um em cima: catorze cubos."}
+  ]
+ },
+ {
+  "id": "log-8-04",
+  "categoria": "logica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Girou ou espelhou?",
+  "figura": "peca:raio:amarelo",
+  "figuraNome": "do raio",
+  "instrucao": "Só uma peça é a mesma de cima, girada. As outras foram viradas no espelho. Toque na certa.",
+  "dica": "Gire a peça de cima na cabeça. Se ela precisar virar do avesso para ficar igual, foi espelhada.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Girar é rodar a peça sem tirar da mesa. Espelhar é virar do avesso. Só a peça girada continua igual à original!", "exemplo": {"estimulo": ["peca:efe:azul"], "opcoes": ["peca:efe:azul:x", "peca:efe:azul:r90", "peca:efe:azul:x,r180"], "certa": 1}},
+  "rodadas": [
+   {"estimulo": ["peca:efe:roxo"], "opcoes": ["peca:efe:roxo:r90", "peca:efe:roxo:x", "peca:efe:roxo:x,r90", "peca:efe:roxo:x,r180"], "certa": 0, "reforco": "Isso! Só essa foi girada. As outras foram espelhadas."},
+   {"estimulo": ["peca:ele:verde:bolinhas"], "opcoes": ["peca:ele:verde:r180,bolinhas", "peca:ele:verde:x,r180,bolinhas", "peca:ele:verde:x,r90,bolinhas", "peca:ele:verde:x,bolinhas"], "certa": 0, "reforco": "Isso! Meia-volta e ela é a mesma peça."},
+   {"estimulo": ["peca:raio:amarelo"], "opcoes": ["peca:raio:amarelo:r90", "peca:raio:amarelo:x,r90", "peca:raio:amarelo:x", "peca:raio:amarelo:x,r180"], "certa": 0, "reforco": "Isso! O raio só deu um quarto de volta."},
+   {"estimulo": ["peca:efe:laranja:listras"], "opcoes": ["peca:efe:laranja:r270,listras", "peca:efe:laranja:x,r270,listras", "peca:efe:laranja:x,r90,listras", "peca:efe:laranja:x,listras"], "certa": 0, "reforco": "Isso! Você separou o giro do espelho."}
+  ]
+ },
+ {
+  "id": "log-8-05",
+  "categoria": "logica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Balança misteriosa",
+  "figura": "emoji:⚖️",
+  "figuraNome": "da balança equilibrada",
+  "instrucao": "A balança está equilibrada: os dois lados pesam o mesmo. Descubra a resposta.",
+  "dica": "Os dois pratos pesam igual. Comece pelo peso que você já conhece.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "aula": {"fala": "Balança equilibrada quer dizer que os dois lados pesam o mesmo. Se uma estrela equilibra duas gotas, uma estrela pesa o mesmo que duas gotas!", "exemplo": {"estimulo": ["balanca:peca:estrela:amarelo|peca:gota:azul;peca:gota:azul|="], "opcoes": ["num:1", "num:2", "num:3"], "certa": 1}},
+  "rodadas": [
+   {"fala": "Cada círculo pesa dois quilos. Quanto pesa o quadrado?", "estimulo": ["balanca:peca:quadrado:azul|peca:circulo:verde;peca:circulo:verde;peca:circulo:verde|=", {"v": "txt:Cada círculo pesa 2 kg.", "nome": "Cada círculo pesa dois quilos."}], "opcoes": ["num:6", "num:5", "num:3", "num:8"], "certa": 0, "reforco": "Isso! Três círculos de dois quilos: seis quilos."},
+   {"fala": "O hexágono pesa dez quilos. Quanto pesa cada estrela?", "estimulo": ["balanca:peca:estrela:amarelo;peca:estrela:amarelo|peca:hexagono:roxo|=", {"v": "txt:O hexágono pesa 10 kg.", "nome": "O hexágono pesa dez quilos."}], "opcoes": ["num:5", "num:10", "num:20", "num:2"], "certa": 0, "reforco": "Isso! Duas estrelas juntas pesam dez. Cada uma pesa cinco quilos."},
+   {"fala": "Olhe as duas balanças. Quantos triângulos pesam o mesmo que um quadrado?", "estimulo": ["balanca:peca:quadrado:azul|peca:circulo:verde;peca:circulo:verde|=", "balanca:peca:circulo:verde|peca:triangulo:vermelho;peca:triangulo:vermelho|="], "opcoes": ["num:4", "num:2", "num:3", "num:6"], "certa": 0, "reforco": "Isso! Um quadrado vale dois círculos, e cada círculo vale dois triângulos: quatro triângulos."},
+   {"fala": "Tire um círculo de cada lado. Quantos círculos pesam o mesmo que o coração?", "estimulo": ["balanca:peca:coracao:rosa;peca:circulo:verde|peca:circulo:verde;peca:circulo:verde;peca:circulo:verde|="], "opcoes": ["num:2", "num:3", "num:1", "num:4"], "certa": 0, "reforco": "Isso! Tirando o mesmo dos dois lados, a balança continua equilibrada: o coração vale dois círculos."}
+  ]
+ },
+ {
+  "id": "log-8-06",
+  "categoria": "logica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Detetive",
+  "figura": "emoji:🕵️",
+  "figuraNome": "de detetive",
+  "instrucao": "Leia as pistas, pense bem e toque na resposta.",
+  "dica": "Use uma pista de cada vez para tirar as respostas que não servem.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Em qual caixa está a bola?", "estimulo": ["txt:A bola não está na caixa azul. Também não está na caixa verde."], "opcoes": [{"v": "forma:quadrado:azul", "nome": "caixa azul"}, {"v": "forma:quadrado:verde", "nome": "caixa verde"}, {"v": "forma:quadrado:vermelho", "nome": "caixa vermelha"}], "certa": 2, "reforco": "Isso! Só sobrou a caixa vermelha."},
+   {"fala": "Quem é o mais baixo?", "estimulo": ["txt:Léo é mais alto que Ana. Ana é mais alta que Bia."], "opcoes": ["txt:Léo", "txt:Ana", "txt:Bia"], "certa": 2, "reforco": "Isso! Bia é a mais baixa."},
+   {"fala": "Quem sou eu?", "estimulo": ["txt:Tenho quatro patas e bigodes. Eu faço miau."], "opcoes": [{"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🐱", "nome": "gato"}, {"v": "emoji:🐭", "nome": "rato"}], "certa": 1, "reforco": "Isso! É o gato."},
+   {"fala": "Que dia será amanhã?", "estimulo": ["txt:Hoje é terça-feira."], "opcoes": ["txt:segunda-feira", "txt:quarta-feira", "txt:quinta-feira"], "certa": 1, "reforco": "Isso! Depois de terça vem quarta-feira."},
+   {"fala": "Quem gosta de suco?", "estimulo": ["txt:Davi, Eva e Gil gostam de bebidas diferentes: suco, leite ou água. Eva gosta de leite. Davi não gosta de suco."], "opcoes": ["txt:Davi", "txt:Eva", "txt:Gil"], "certa": 2, "reforco": "Isso! Eva fica com o leite, Davi com a água e Gil com o suco."},
+   {"fala": "O que Bia levou?", "estimulo": ["txt:Quando chove, Bia leva o guarda-chuva. Hoje choveu."], "opcoes": [{"v": "emoji:☂️", "nome": "guarda-chuva"}, {"v": "emoji:🪁", "nome": "pipa"}, {"v": "emoji:⚽", "nome": "bola"}], "certa": 0, "reforco": "Isso! Choveu, então Bia levou o guarda-chuva."}
+  ]
+ },
+ {
+  "id": "log-8-07",
+  "categoria": "logica",
+  "perfil": "8",
+  "mecanica": "grade",
+  "titulo": "Sudoku",
+  "figura": "emoji:🧮",
+  "figuraNome": "do ábaco",
+  "instrucao": "Complete a grade sem repetir nada na linha, na coluna e no quadradinho colorido. Toque numa casa vazia e depois na peça.",
+  "dica": "Procure uma linha ou coluna em que só falta um número.",
+  "revisar": "",
+  "rodadas": [
+   {"grade": [["emoji:🍎", "", "emoji:🍇", ""], ["", "emoji:🍓", "emoji:🍎", "emoji:🍌"], ["emoji:🍌", "emoji:🍎", "", "emoji:🍇"], ["", "emoji:🍇", "emoji:🍌", ""]], "solucao": [["emoji:🍎", "emoji:🍌", "emoji:🍇", "emoji:🍓"], ["emoji:🍇", "emoji:🍓", "emoji:🍎", "emoji:🍌"], ["emoji:🍌", "emoji:🍎", "emoji:🍓", "emoji:🍇"], ["emoji:🍓", "emoji:🍇", "emoji:🍌", "emoji:🍎"]], "opcoes": [{"v": "emoji:🍎", "nome": "maçã"}, {"v": "emoji:🍌", "nome": "banana"}, {"v": "emoji:🍇", "nome": "uva"}, {"v": "emoji:🍓", "nome": "morango"}], "reforco": "Isso! Cada fruta uma vez em cada linha!", "fala": "Sudoku de frutas: cada linha, cada coluna e cada quadradinho colorido precisam ter as quatro frutas, sem repetir."},
+   {"grade": [["num:1", "", "num:3", "num:4"], ["num:3", "num:4", "", "num:2"], ["num:2", "num:1", "num:4", ""], ["", "num:3", "num:2", "num:1"]], "solucao": [["num:1", "num:2", "num:3", "num:4"], ["num:3", "num:4", "num:1", "num:2"], ["num:2", "num:1", "num:4", "num:3"], ["num:4", "num:3", "num:2", "num:1"]], "opcoes": ["num:1", "num:2", "num:3", "num:4"], "reforco": "Isso! Nenhum número repetido!", "fala": "Sudoku de números: cada linha, cada coluna e cada quadradinho colorido precisam ter os números 1, 2, 3 e 4, sem repetir."},
+   {"grade": [["", "num:1", "num:4", ""], ["num:4", "", "num:2", "num:1"], ["num:1", "num:4", "", "num:2"], ["", "num:2", "num:1", ""]], "solucao": [["num:2", "num:1", "num:4", "num:3"], ["num:4", "num:3", "num:2", "num:1"], ["num:1", "num:4", "num:3", "num:2"], ["num:3", "num:2", "num:1", "num:4"]], "opcoes": ["num:1", "num:2", "num:3", "num:4"], "reforco": "Isso! Você completou o sudoku!", "fala": "Sudoku de números: cada linha, cada coluna e cada quadradinho colorido precisam ter os números 1, 2, 3 e 4, sem repetir."}
+  ]
+ },
+ {
+  "id": "log-8-08",
+  "categoria": "logica",
+  "perfil": "8",
+  "mecanica": "programar",
+  "titulo": "Robô com repetição",
+  "figura": "emoji:🤖",
+  "figuraNome": "do robô",
+  "instrucao": "Programe o robô com poucos blocos. Toque num bloco para ele repetir o passo mais vezes. Depois toque no botão verde.",
+  "dica": "Em vez de colocar a mesma seta várias vezes, coloque uma só e toque nela para repetir.",
+  "revisar": "",
+  "aula": {"fala": "Em vez de colocar três setas iguais, coloque uma só e toque nela para repetir três vezes. Programa curto, mesmo caminho!", "exemplo": {"grade": [4, 1], "inicio": [0, 0], "objetivo": [3, 0], "personagem": "emoji:🤖", "alvo": "emoji:⭐", "max": 1, "repetir": true}},
+  "rodadas": [
+   {"fala": "Leve o robô até a estrela usando só dois blocos.", "grade": [6, 3], "inicio": [0, 0], "objetivo": [4, 2], "personagem": "emoji:🤖", "alvo": "emoji:⭐", "max": 2, "repetir": true, "reforco": "Isso! Quatro para a direita e dois para baixo!"},
+   {"fala": "Agora com três blocos.", "grade": [6, 4], "inicio": [0, 3], "objetivo": [5, 0], "obstaculos": [[0, 2], [1, 1], [2, 1]], "personagem": "emoji:🤖", "alvo": "emoji:⭐", "max": 3, "repetir": true, "reforco": "Isso! Programa curto e certeiro!"},
+   {"fala": "Um caminho em zigue-zague, com até cinco blocos.", "grade": [5, 5], "inicio": [0, 0], "objetivo": [4, 4], "obstaculos": [[1, 0], [1, 1], [1, 2], [3, 2], [3, 3], [3, 4]], "personagem": "emoji:🤖", "alvo": "emoji:⭐", "max": 5, "repetir": true, "reforco": "Isso! Você programou o zigue-zague!"}
+  ]
+ },
+ {
+  "id": "log-8-09",
+  "categoria": "logica",
+  "perfil": "8",
+  "mecanica": "classificar",
+  "titulo": "Números na caixa certa",
+  "figura": "emoji:🎲",
+  "figuraNome": "do dado",
+  "instrucao": "Arraste cada número para a caixa certa.",
+  "dica": "Leia o nome de cada caixa antes de arrastar.",
+  "revisar": "Atividade nova (dez/2026): validar com pedagogo e no teste com crianças.",
+  "rodadas": [
+   {"grupos": [{"v": "txt:PARES", "nome": "números pares"}, {"v": "txt:ÍMPARES", "nome": "números ímpares"}], "itens": [{"v": "num:12", "g": 0}, {"v": "num:7", "g": 1}, {"v": "num:30", "g": 0}, {"v": "num:15", "g": 1}, {"v": "num:8", "g": 0}, {"v": "num:21", "g": 1}], "reforco": "Muito bem!", "fala": "Separe os números em pares e ímpares."},
+   {"fala": "O número está na tabuada do cinco? Separe em sim e não.", "grupos": [{"v": "txt:SIM", "nome": "está na tabuada do cinco"}, {"v": "txt:NÃO", "nome": "não está na tabuada do cinco"}], "itens": [{"v": "num:10", "g": 0}, {"v": "num:22", "g": 1}, {"v": "num:15", "g": 0}, {"v": "num:41", "g": 1}, {"v": "num:35", "g": 0}, {"v": "num:50", "g": 0}], "reforco": "Muito bem! Na tabuada do cinco, o número termina em zero ou em cinco."},
+   {"fala": "Agora são três caixas. Leia o nome de cada uma e separe os números.", "grupos": [{"v": "txt:MENOR QUE 20", "nome": "menor que vinte"}, {"v": "txt:DE 20 A 50", "nome": "de vinte a cinquenta"}, {"v": "txt:MAIOR QUE 50", "nome": "maior que cinquenta"}], "itens": [{"v": "num:7", "g": 0}, {"v": "num:23", "g": 1}, {"v": "num:90", "g": 2}, {"v": "num:19", "g": 0}, {"v": "num:48", "g": 1}, {"v": "num:51", "g": 2}], "reforco": "Muito bem! Cada número no seu intervalo."}
+  ]
+ },
+ {
+  "id": "log-8-10",
+  "categoria": "logica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Está para",
+  "figura": "emoji:🧠",
+  "figuraNome": "do cérebro",
+  "instrucao": "Leia e descubra a relação entre as palavras. Toque na que completa.",
+  "dica": "Veja como as duas primeiras palavras se relacionam e use a mesma ideia.",
+  "revisar": "",
+  "rodadas": [
+   {"estimulo": ["txt:Dia está para noite assim como quente está para..."], "opcoes": ["txt:frio", "txt:sol", "txt:verão"], "certa": 0, "reforco": "Isso! São contrários: quente e frio."},
+   {"estimulo": ["txt:Pé está para sapato assim como mão está para..."], "opcoes": ["txt:braço", "txt:luva", "txt:dedo"], "certa": 1, "reforco": "Isso! O sapato veste o pé, a luva veste a mão."},
+   {"estimulo": ["txt:Pássaro está para voar assim como peixe está para..."], "opcoes": ["txt:comer", "txt:água", "txt:nadar"], "certa": 2, "reforco": "Isso! O pássaro voa e o peixe nada."},
+   {"estimulo": ["txt:Três está para seis assim como cinco está para..."], "opcoes": ["txt:dez", "txt:oito", "txt:quinze"], "certa": 0, "reforco": "Isso! Seis é o dobro de três; dez é o dobro de cinco."},
+   {"estimulo": ["txt:Pássaro está para ninho assim como abelha está para..."], "opcoes": ["txt:colmeia", "txt:mel", "txt:flor"], "certa": 0, "reforco": "Isso! O pássaro mora no ninho, a abelha mora na colmeia."}
+  ]
+ }
+]

@@ -1,0 +1,517 @@
+[
+ {
+  "id": "bra-45-01",
+  "categoria": "brasil",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "A bandeira do Brasil",
+  "figura": "emoji:🇧🇷",
+  "figuraNome": "da bandeira do Brasil",
+  "instrucao": "Toque na bandeira do Brasil.",
+  "dica": "A bandeira do Brasil é verde, com um losango amarelo e um círculo azul.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque na bandeira do Brasil.", "opcoes": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, {"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}], "certa": 0, "reforco": "Isso! Esta é a bandeira do Brasil!"},
+   {"fala": "Encontre de novo a bandeira do Brasil.", "opcoes": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, {"v": "emoji:🇫🇷", "nome": "bandeira da França"}], "certa": 0, "reforco": "Isso! Verde, amarelo, azul e branco!"},
+   {"fala": "Mais uma vez: onde está a bandeira do Brasil?", "opcoes": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇵🇹", "nome": "bandeira de Portugal"}, {"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}], "certa": 0, "reforco": "Isso! Você reconhece a bandeira do Brasil!"}
+  ]
+ },
+ {
+  "id": "bra-45-02",
+  "categoria": "brasil",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "As cores da bandeira",
+  "figura": "emoji:🎨",
+  "figuraNome": "da paleta de cores",
+  "instrucao": "Olhe a bandeira e toque na cor que aparece nela.",
+  "dica": "A bandeira do Brasil tem verde, amarelo, azul e branco.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque numa cor que aparece na bandeira do Brasil.", "estimulo": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], "opcoes": [{"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:roxo", "nome": "roxo"}, {"v": "forma:circulo:rosa", "nome": "rosa"}], "certa": 0, "reforco": "Isso! O verde está na bandeira. Verde e amarelo são as cores nacionais do Brasil."},
+   {"fala": "E agora? Toque na cor que aparece na bandeira.", "estimulo": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], "opcoes": [{"v": "forma:circulo:amarelo", "nome": "amarelo"}, {"v": "forma:circulo:rosa", "nome": "rosa"}, {"v": "forma:circulo:marrom", "nome": "marrom"}], "certa": 0, "reforco": "Isso! O amarelo está na bandeira."},
+   {"fala": "Mais uma: toque na cor que aparece na bandeira.", "estimulo": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], "opcoes": [{"v": "forma:circulo:azul", "nome": "azul"}, {"v": "forma:circulo:laranja", "nome": "laranja"}, {"v": "forma:circulo:rosa", "nome": "rosa"}], "certa": 0, "reforco": "Isso! O azul está na bandeira, no círculo do meio."}
+  ]
+ },
+ {
+  "id": "bra-45-03",
+  "categoria": "brasil",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "As formas da bandeira",
+  "figura": "forma:losango:amarelo",
+  "figuraNome": "do losango amarelo",
+  "instrucao": "Escute e toque na forma que aparece na bandeira do Brasil.",
+  "dica": "Na bandeira tem um losango amarelo, um círculo azul e estrelas.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Na bandeira do Brasil tem um losango amarelo. Toque no losango.", "estimulo": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], "opcoes": [{"v": "forma:losango:amarelo", "nome": "losango"}, {"v": "forma:circulo:amarelo", "nome": "círculo"}, {"v": "forma:triangulo:amarelo", "nome": "triângulo"}], "certa": 0, "reforco": "Isso! O losango amarelo!"},
+   {"fala": "Dentro do losango tem um círculo azul. Toque no círculo.", "estimulo": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], "opcoes": [{"v": "forma:circulo:azul", "nome": "círculo"}, {"v": "forma:quadrado:azul", "nome": "quadrado"}, {"v": "forma:triangulo:azul", "nome": "triângulo"}], "certa": 0, "reforco": "Isso! O círculo azul!"},
+   {"fala": "No círculo azul tem estrelas. Toque na estrela.", "estimulo": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], "opcoes": [{"v": "forma:estrela:azul", "nome": "estrela"}, {"v": "forma:losango:azul", "nome": "losango"}, {"v": "forma:quadrado:azul", "nome": "quadrado"}], "certa": 0, "reforco": "Isso! A bandeira tem estrelas brancas no círculo azul."}
+  ]
+ },
+ {
+  "id": "bra-45-04",
+  "categoria": "brasil",
+  "perfil": "4-5",
+  "mecanica": "classificar",
+  "titulo": "Verde ou amarelo?",
+  "figura": "emoji:🌻",
+  "figuraNome": "do girassol",
+  "instrucao": "Verde e amarelo são as cores do Brasil. Arraste cada figura para a sua cor.",
+  "dica": "Olhe a cor de cada figura com calma.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}], "itens": [{"v": "emoji:🍏", "nome": "maçã verde", "g": 0}, {"v": "emoji:🐸", "nome": "sapo", "g": 0}, {"v": "emoji:🥦", "nome": "brócolis", "g": 0}, {"v": "emoji:🍌", "nome": "banana", "g": 1}, {"v": "emoji:🌻", "nome": "girassol", "g": 1}, {"v": "emoji:🐥", "nome": "pintinho", "g": 1}], "reforco": "Muito bem! Verde e amarelo, as cores do Brasil!"},
+   {"grupos": [{"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}], "itens": [{"v": "emoji:🐢", "nome": "tartaruga", "g": 0}, {"v": "emoji:🥒", "nome": "pepino", "g": 0}, {"v": "emoji:🍀", "nome": "trevo", "g": 0}, {"v": "emoji:🌽", "nome": "milho", "g": 1}, {"v": "emoji:⭐", "nome": "estrela", "g": 1}, {"v": "emoji:🧀", "nome": "queijo", "g": 1}], "reforco": "Muito bem! Cada um na sua cor!"}
+  ]
+ },
+ {
+  "id": "bra-45-05",
+  "categoria": "brasil",
+  "perfil": "4-5",
+  "mecanica": "sequencia",
+  "titulo": "Fila de cores",
+  "figura": "emoji:🟩",
+  "figuraNome": "do quadrado verde",
+  "instrucao": "Olhe a fila de cores e toque na que vem depois.",
+  "dica": "As cores se repetem sempre na mesma ordem.",
+  "revisar": "",
+  "rodadas": [
+   {"itens": [{"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}, {"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}, "?"], "opcoes": [{"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}, {"v": "forma:circulo:azul", "nome": "azul"}], "certa": 0, "reforco": "Isso! Verde, amarelo, verde, amarelo... e verde!"},
+   {"itens": [{"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}, {"v": "forma:circulo:azul", "nome": "azul"}, {"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}, "?"], "opcoes": [{"v": "forma:circulo:azul", "nome": "azul"}, {"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}], "certa": 0, "reforco": "Isso! Verde, amarelo e azul!"},
+   {"itens": [{"v": "forma:circulo:amarelo", "nome": "amarelo"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}, {"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}, "?"], "opcoes": [{"v": "forma:circulo:verde", "nome": "verde"}, {"v": "forma:circulo:amarelo", "nome": "amarelo"}, {"v": "forma:circulo:azul", "nome": "azul"}], "certa": 0, "reforco": "Isso! Dois amarelos e um verde!"}
+  ]
+ },
+ {
+  "id": "bra-45-06",
+  "categoria": "brasil",
+  "perfil": "4-5",
+  "mecanica": "contar",
+  "titulo": "Estrelas no céu",
+  "figura": "emoji:🌟",
+  "figuraNome": "da estrela brilhante",
+  "instrucao": "Na bandeira do Brasil tem estrelas. Vamos contar estrelas! Toque em cada uma e depois no número certo.",
+  "dica": "Toque em uma estrela de cada vez e conte junto comigo.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quantas estrelas tem aqui? Toque em cada uma para contar.", "grupos": [{"v": "emoji:⭐", "n": 4}], "opcoes": [3, 4, 5], "certa": 4, "reforco": "Isso! Quatro estrelas!"},
+   {"fala": "E agora, quantas estrelas?", "grupos": [{"v": "emoji:⭐", "n": 6}], "opcoes": [5, 6, 7], "certa": 6, "reforco": "Isso! Seis estrelas!"},
+   {"fala": "Mais uma vez: quantas estrelas?", "grupos": [{"v": "emoji:⭐", "n": 5}], "opcoes": [4, 5, 6], "certa": 5, "reforco": "Isso! Cinco estrelas!"}
+  ]
+ },
+ {
+  "id": "bra-45-07",
+  "categoria": "brasil",
+  "perfil": "4-5",
+  "mecanica": "memoria",
+  "titulo": "Memória do Brasil",
+  "figura": "ilu:arara",
+  "figuraNome": "da arara-azul",
+  "instrucao": "Vire duas cartas e encontre as figuras iguais.",
+  "dica": "Lembre onde você viu cada figura.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], ["ilu:arara", "ilu:arara"], ["ilu:onca", "ilu:onca"]], "reforco": "Você achou todos os pares! A arara-azul e a onça-pintada vivem no Brasil."},
+   {"pares": [[{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], ["ilu:tucano", "ilu:tucano"], ["ilu:capivara", "ilu:capivara"]], "reforco": "Você achou todos os pares! O tucano e a capivara vivem no Brasil."}
+  ]
+ },
+ {
+  "id": "bra-45-08",
+  "categoria": "brasil",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "O Hino Nacional",
+  "figura": "emoji:🎶",
+  "figuraNome": "das notas musicais",
+  "instrucao": "Escute a pergunta e toque na figura certa.",
+  "dica": "O Hino Nacional é uma música muito importante do Brasil. Quando ele toca, ficamos de pé e em silêncio.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quando toca o Hino Nacional, a gente fica de pé e em silêncio. Toque em quem está de pé.", "opcoes": [{"v": "emoji:🧍", "nome": "pessoa de pé"}, {"v": "emoji:🛌", "nome": "pessoa deitada"}, {"v": "emoji:🤸", "nome": "pessoa dando estrela"}], "certa": 0, "reforco": "Isso! No Hino Nacional, a gente fica de pé e em silêncio."},
+   {"fala": "O Hino Nacional é uma música. Toque na figura que mostra música.", "opcoes": [{"v": "emoji:🎶", "nome": "notas musicais"}, {"v": "emoji:🍎", "nome": "maçã"}, {"v": "emoji:🚗", "nome": "carro"}], "certa": 0, "reforco": "Isso! O Hino Nacional é a música do Brasil."}
+  ]
+ },
+ {
+  "id": "bra-45-09",
+  "categoria": "brasil",
+  "perfil": "4-5",
+  "mecanica": "tracar",
+  "titulo": "Estrela e círculo",
+  "figura": "emoji:🔵",
+  "figuraNome": "do círculo azul",
+  "instrucao": "Trace com o dedo. Comece na bolinha verde e siga a setinha.",
+  "dica": "Coloque o dedo na bolinha verde e vá devagar pelo caminho de pontinhos.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Na bandeira do Brasil tem estrelas. Trace a estrela.", "forma": "ESTRELA", "imagem": {"v": "forma:estrela:amarelo", "nome": "estrela"}, "palavra": "estrela", "reforco": "Isso! Uma estrela!"},
+   {"fala": "No meio da bandeira tem um círculo azul. Trace o círculo.", "forma": "CIRCULO", "imagem": {"v": "forma:circulo:azul", "nome": "círculo"}, "palavra": "círculo", "reforco": "Isso! Um círculo!"}
+  ]
+ },
+ {
+  "id": "bra-45-10",
+  "categoria": "brasil",
+  "perfil": "4-5",
+  "mecanica": "programar",
+  "titulo": "A arara e a bandeira",
+  "figura": "ilu:tucano",
+  "figuraNome": "do tucano",
+  "instrucao": "Toque nas setas para levar a arara até a bandeira do Brasil. Depois toque no botão verde.",
+  "dica": "Escolha uma seta de cada vez e veja para onde a arara vai.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Leve a arara até a bandeira. Toque nas setas e depois no botão verde.", "grade": [3, 3], "inicio": [0, 0], "objetivo": [2, 0], "personagem": {"v": "ilu:arara", "nome": "arara-azul"}, "alvo": {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, "max": 3, "reforco": "Isso! A arara chegou na bandeira!"},
+   {"fala": "Agora a bandeira está lá em cima. Mostre o caminho.", "grade": [3, 3], "inicio": [0, 2], "objetivo": [1, 0], "personagem": {"v": "ilu:arara", "nome": "arara-azul"}, "alvo": {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, "max": 3, "reforco": "Isso! Você achou o caminho!"},
+   {"fala": "Cuidado com a árvore! Mostre o caminho com as setas.", "grade": [3, 3], "inicio": [2, 2], "objetivo": [0, 1], "obstaculos": [[1, 1]], "personagem": {"v": "ilu:arara", "nome": "arara-azul"}, "alvo": {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, "obstaculo": "emoji:🌳", "max": 3, "reforco": "Isso! A arara desviou da árvore!"}
+  ]
+ },
+ {
+  "id": "bra-67-01",
+  "categoria": "brasil",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Que região é esta?",
+  "figura": "regioes:",
+  "figuraNome": "das cinco regiões",
+  "instrucao": "Olhe a região pintada no mapa e toque no nome dela.",
+  "dica": "Toque nos nomes para ouvir. O Norte fica em cima, à esquerda; o Sul fica embaixo.",
+  "revisar": "",
+  "rodadas": [
+   {"estimulo": ["regioes:norte"], "opcoes": ["txt:NORTE", "txt:SUL", "txt:NORDESTE"], "certa": 0, "reforco": "Isso! Esta é a Região Norte, a maior do Brasil."},
+   {"estimulo": ["regioes:nordeste"], "opcoes": ["txt:NORDESTE", "txt:SUDESTE", "txt:NORTE"], "certa": 0, "reforco": "Isso! Esta é a Região Nordeste."},
+   {"estimulo": ["regioes:centro-oeste"], "opcoes": ["txt:CENTRO-OESTE", "txt:SUL", "txt:NORTE"], "certa": 0, "reforco": "Isso! No Centro-Oeste fica Brasília, a capital do Brasil."},
+   {"estimulo": ["regioes:sudeste"], "opcoes": ["txt:SUDESTE", "txt:NORDESTE", "txt:SUL"], "certa": 0, "reforco": "Isso! Esta é a Região Sudeste."},
+   {"estimulo": ["regioes:sul"], "opcoes": ["txt:SUL", "txt:NORTE", "txt:CENTRO-OESTE"], "certa": 0, "reforco": "Isso! Esta é a Região Sul."}
+  ]
+ },
+ {
+  "id": "bra-67-02",
+  "categoria": "brasil",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Toque na região",
+  "figura": "emoji:📍",
+  "figuraNome": "do alfinete do mapa",
+  "instrucao": "Escute o nome da região e toque no mapa em que ela está pintada.",
+  "dica": "O Norte fica em cima, à esquerda. O Nordeste, em cima, à direita. O Centro-Oeste, no meio. O Sudeste, embaixo, à direita. O Sul, lá embaixo.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque na Região Sul.", "opcoes": ["regioes:sul", "regioes:norte", "regioes:nordeste"], "certa": 0, "reforco": "Isso! A Região Sul fica lá embaixo no mapa."},
+   {"fala": "Toque na Região Norte.", "opcoes": ["regioes:norte", "regioes:sudeste", "regioes:sul"], "certa": 0, "reforco": "Isso! A Região Norte é a maior."},
+   {"fala": "Toque na Região Centro-Oeste.", "opcoes": ["regioes:centro-oeste", "regioes:nordeste", "regioes:sul"], "certa": 0, "reforco": "Isso! O Centro-Oeste fica no meio do Brasil."},
+   {"fala": "Toque na Região Nordeste.", "opcoes": ["regioes:nordeste", "regioes:norte", "regioes:centro-oeste"], "certa": 0, "reforco": "Isso! Esta é a Região Nordeste."},
+   {"fala": "Toque na Região Sudeste.", "opcoes": ["regioes:sudeste", "regioes:sul", "regioes:norte"], "certa": 0, "reforco": "Isso! Esta é a Região Sudeste."}
+  ]
+ },
+ {
+  "id": "bra-67-03",
+  "categoria": "brasil",
+  "perfil": "6-7",
+  "mecanica": "ligar",
+  "titulo": "Cada região, um tesouro",
+  "figura": "ilu:tuiuiu",
+  "figuraNome": "do tuiuiú",
+  "instrucao": "Ligue cada região a uma coisa que existe lá. Toque nas figuras para ouvir.",
+  "dica": "O boto vive nos rios da Amazônia, no Norte. O cacto é da Caatinga, no Nordeste. O tuiuiú é a ave do Pantanal, no Centro-Oeste. O mico-leão-dourado vive no Rio de Janeiro, no Sudeste.",
+  "revisar": "Associações simplificadas: a Caatinga ocupa principalmente o Nordeste, mas chega ao norte de Minas Gerais; o tuiuiú e o boto também vivem fora das regiões citadas.",
+  "rodadas": [
+   {"pares": [["regioes:norte", {"v": "ilu:boto", "nome": "boto-cor-de-rosa, dos rios da Amazônia"}], ["regioes:nordeste", {"v": "emoji:🌵", "nome": "cacto da Caatinga"}], ["regioes:centro-oeste", {"v": "ilu:tuiuiu", "nome": "tuiuiú, a ave do Pantanal"}], ["regioes:sudeste", {"v": "ilu:mico", "nome": "mico-leão-dourado"}]], "reforco": "Muito bem! Cada região tem os seus tesouros!"},
+   {"pares": [["regioes:sul", {"v": "emoji:❄️", "nome": "frio"}], ["regioes:norte", {"v": "emoji:🌳", "nome": "floresta"}], ["regioes:sudeste", {"v": "emoji:🏙️", "nome": "cidades muito grandes"}]], "reforco": "Muito bem! O Sul é a região mais fria, o Norte tem a Floresta Amazônica e o Sudeste tem cidades muito grandes, como São Paulo e Rio de Janeiro."}
+  ]
+ },
+ {
+  "id": "bra-67-04",
+  "categoria": "brasil",
+  "perfil": "6-7",
+  "mecanica": "memoria",
+  "titulo": "Memória das regiões",
+  "figura": "regioes:sul",
+  "figuraNome": "da Região Sul",
+  "instrucao": "Vire duas cartas. Encontre o mapa e o nome da região.",
+  "dica": "Toque para virar e escute. Lembre onde cada carta estava.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["regioes:norte", "txt:NORTE"], ["regioes:nordeste", "txt:NORDESTE"], ["regioes:centro-oeste", "txt:CENTRO-OESTE"], ["regioes:sudeste", "txt:SUDESTE"], ["regioes:sul", "txt:SUL"]], "reforco": "Você achou as cinco regiões!"}
+  ]
+ },
+ {
+  "id": "bra-67-05",
+  "categoria": "brasil",
+  "perfil": "6-7",
+  "mecanica": "montar",
+  "titulo": "Nomes das regiões",
+  "figura": "emoji:🔤",
+  "figuraNome": "das letras",
+  "instrucao": "Monte o nome da região com as sílabas. Toque nas peças na ordem certa.",
+  "dica": "Fale o nome devagar e escute cada pedacinho.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Monte o nome desta região: Norte.", "imagem": {"v": "regioes:norte", "legenda": "Região Norte"}, "palavra": "Norte", "alvo": ["NOR", "TE"], "extras": ["DE"], "reforco": "Isso! NOR, TE: Norte!"},
+   {"fala": "Monte o nome desta região: Nordeste.", "imagem": {"v": "regioes:nordeste", "legenda": "Região Nordeste"}, "palavra": "Nordeste", "alvo": ["NOR", "DES", "TE"], "extras": ["TA"], "reforco": "Isso! Nordeste!"},
+   {"fala": "Monte o nome desta região: Sudeste.", "imagem": {"v": "regioes:sudeste", "legenda": "Região Sudeste"}, "palavra": "Sudeste", "alvo": ["SU", "DES", "TE"], "extras": ["SO"], "reforco": "Isso! Sudeste!"},
+   {"fala": "Monte o nome desta região: Centro-Oeste.", "imagem": {"v": "regioes:centro-oeste", "legenda": "Região Centro-Oeste"}, "palavra": "Centro-Oeste", "alvo": ["CEN", "TRO", "O", "ES", "TE"], "reforco": "Isso! Centro-Oeste!"}
+  ]
+ },
+ {
+  "id": "bra-67-06",
+  "categoria": "brasil",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Perguntas sobre as regiões",
+  "figura": "regioes:centro-oeste",
+  "figuraNome": "da Região Centro-Oeste",
+  "instrucao": "Escute a pergunta e toque na região certa.",
+  "dica": "Toque em cada mapa para ouvir o nome da região.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Qual é a maior região do Brasil?", "opcoes": ["regioes:norte", "regioes:sul", "regioes:sudeste"], "certa": 0, "reforco": "Isso! A Região Norte é a maior do Brasil."},
+   {"fala": "Em qual região fica Brasília, a capital do Brasil?", "opcoes": ["regioes:centro-oeste", "regioes:nordeste", "regioes:sul"], "certa": 0, "reforco": "Isso! Brasília fica na Região Centro-Oeste."},
+   {"fala": "Qual região tem mais moradores?", "opcoes": ["regioes:sudeste", "regioes:norte", "regioes:centro-oeste"], "certa": 0, "reforco": "Isso! O Sudeste é a região com mais moradores."},
+   {"fala": "Qual região não tem praia de mar?", "opcoes": ["regioes:centro-oeste", "regioes:nordeste", "regioes:sul"], "certa": 0, "reforco": "Isso! O Centro-Oeste é a única região sem litoral."},
+   {"fala": "Qual é a região mais fria do Brasil?", "opcoes": ["regioes:sul", "regioes:norte", "regioes:nordeste"], "certa": 0, "reforco": "Isso! O Sul é a região mais fria do Brasil."}
+  ]
+ },
+ {
+  "id": "bra-67-07",
+  "categoria": "brasil",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Quantas regiões?",
+  "figura": "emoji:5️⃣",
+  "figuraNome": "do número cinco",
+  "instrucao": "Escute a pergunta, conte e toque no número certo.",
+  "dica": "Toque em cada região do mapa para ouvir o nome e conte nos dedos.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Conte as regiões do Brasil. Quantas são?", "estimulo": ["regioes::n"], "opcoes": ["num:5", "num:4", "num:6"], "certa": 0, "reforco": "Isso! O Brasil tem cinco regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul."},
+   {"fala": "Quantas regiões têm praia de mar?", "estimulo": ["regioes::n"], "opcoes": ["num:4", "num:5", "num:3"], "certa": 0, "reforco": "Isso! Quatro regiões têm litoral. Só o Centro-Oeste não tem."}
+  ]
+ },
+ {
+  "id": "bra-67-08",
+  "categoria": "brasil",
+  "perfil": "6-7",
+  "mecanica": "classificar",
+  "titulo": "Do Norte ou do Sul?",
+  "figura": "emoji:❄️",
+  "figuraNome": "do floco de neve",
+  "instrucao": "Arraste cada figura para a região certa. Toque nas figuras para ouvir.",
+  "dica": "No Norte fica a Floresta Amazônica e faz calor. O Sul é a região mais fria do Brasil.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "regioes:norte", "legenda": "Norte"}, {"v": "regioes:sul", "legenda": "Sul"}], "itens": [{"v": "ilu:boto", "nome": "boto-cor-de-rosa", "g": 0}, {"v": "emoji:🌳", "nome": "floresta", "g": 0}, {"v": "emoji:❄️", "nome": "frio e geada", "g": 1}, {"v": "emoji:🧣", "nome": "cachecol para o frio", "g": 1}, {"v": "emoji:🧤", "nome": "luvas para o frio", "g": 1}], "reforco": "Muito bem! Floresta e boto no Norte; roupas de frio no Sul!"}
+  ]
+ },
+ {
+  "id": "bra-67-09",
+  "categoria": "brasil",
+  "perfil": "6-7",
+  "mecanica": "programar",
+  "titulo": "Viagem pelas regiões",
+  "figura": "emoji:🚌",
+  "figuraNome": "do ônibus",
+  "instrucao": "Toque nas setas para levar o ônibus até o lugar certo. Depois toque no botão verde.",
+  "dica": "Desvie das obras e escolha uma seta de cada vez.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Leve o ônibus até o cacto da Caatinga, no Nordeste.", "grade": [4, 3], "inicio": [0, 2], "objetivo": [3, 0], "obstaculos": [[1, 1], [2, 1]], "personagem": {"v": "emoji:🚌", "nome": "ônibus"}, "alvo": {"v": "emoji:🌵", "nome": "cacto da Caatinga"}, "obstaculo": "emoji:🚧", "max": 5, "reforco": "Isso! O ônibus chegou ao Nordeste!"},
+   {"fala": "Agora leve o ônibus até o frio do Sul.", "grade": [4, 3], "inicio": [3, 0], "objetivo": [0, 2], "obstaculos": [[2, 1], [1, 1]], "personagem": {"v": "emoji:🚌", "nome": "ônibus"}, "alvo": {"v": "emoji:❄️", "nome": "frio"}, "obstaculo": "emoji:🚧", "max": 5, "reforco": "Isso! O ônibus chegou ao Sul!"},
+   {"fala": "Leve o ônibus até a floresta, no Norte.", "grade": [4, 3], "inicio": [0, 0], "objetivo": [3, 2], "obstaculos": [[1, 1], [2, 1]], "personagem": {"v": "emoji:🚌", "nome": "ônibus"}, "alvo": {"v": "emoji:🌳", "nome": "floresta"}, "obstaculo": "emoji:🚧", "max": 5, "reforco": "Isso! O ônibus chegou ao Norte!"}
+  ]
+ },
+ {
+  "id": "bra-67-10",
+  "categoria": "brasil",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Animais do Brasil",
+  "figura": "ilu:mico",
+  "figuraNome": "do mico-leão-dourado",
+  "instrucao": "Escute e toque no animal que vive no Brasil.",
+  "dica": "Toque nos animais para ouvir os nomes. Canguru, panda, tigre e girafa não vivem soltos no Brasil.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Qual destes animais vive no Brasil?", "opcoes": [{"v": "ilu:onca", "nome": "onça-pintada"}, {"v": "emoji:🐼", "nome": "panda"}, {"v": "emoji:🦘", "nome": "canguru"}], "certa": 0, "reforco": "Isso! A onça-pintada é o maior felino das Américas."},
+   {"fala": "E agora? Qual destes animais vive no Brasil?", "opcoes": [{"v": "ilu:capivara", "nome": "capivara"}, {"v": "emoji:🐅", "nome": "tigre"}, {"v": "emoji:🦒", "nome": "girafa"}], "certa": 0, "reforco": "Isso! A capivara é o maior roedor do mundo."},
+   {"fala": "Qual destes animais vive no Brasil?", "opcoes": [{"v": "ilu:tamandua", "nome": "tamanduá-bandeira"}, {"v": "emoji:🐨", "nome": "coala"}, {"v": "emoji:🦓", "nome": "zebra"}], "certa": 0, "reforco": "Isso! O tamanduá-bandeira come formigas e cupins."},
+   {"fala": "Mais um: qual destes animais vive no Brasil?", "opcoes": [{"v": "ilu:mico", "nome": "mico-leão-dourado"}, {"v": "emoji:🦘", "nome": "canguru"}, {"v": "emoji:🐼", "nome": "panda"}], "certa": 0, "reforco": "Isso! O mico-leão-dourado só existe no Brasil, na Mata Atlântica."}
+  ]
+ },
+ {
+  "id": "bra-8-01",
+  "categoria": "brasil",
+  "perfil": "8",
+  "mecanica": "classificar",
+  "titulo": "Estados por região",
+  "figura": "regioes:sudeste",
+  "figuraNome": "da Região Sudeste",
+  "instrucao": "Leia o nome de cada estado e arraste para a sua região.",
+  "dica": "Toque no nome para ouvir. Lembre o mapa das cinco regiões.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": ["txt:SUL", "txt:SUDESTE", "txt:CENTRO-OESTE"], "itens": [{"v": "txt:PARANÁ", "g": 0}, {"v": "txt:SANTA CATARINA", "g": 0}, {"v": "txt:RIO GRANDE DO SUL", "g": 0}, {"v": "txt:SÃO PAULO", "g": 1}, {"v": "txt:MINAS GERAIS", "g": 1}, {"v": "txt:ESPÍRITO SANTO", "g": 1}, {"v": "txt:GOIÁS", "g": 2}, {"v": "txt:MATO GROSSO", "g": 2}, {"v": "txt:MATO GROSSO DO SUL", "g": 2}], "reforco": "Muito bem! Sul, Sudeste e Centro-Oeste!"},
+   {"grupos": ["txt:NORTE", "txt:NORDESTE"], "itens": [{"v": "txt:AMAZONAS", "g": 0}, {"v": "txt:PARÁ", "g": 0}, {"v": "txt:ACRE", "g": 0}, {"v": "txt:RORAIMA", "g": 0}, {"v": "txt:BAHIA", "g": 1}, {"v": "txt:CEARÁ", "g": 1}, {"v": "txt:PERNAMBUCO", "g": 1}, {"v": "txt:MARANHÃO", "g": 1}], "reforco": "Muito bem! Norte e Nordeste!"}
+  ]
+ },
+ {
+  "id": "bra-8-02",
+  "categoria": "brasil",
+  "perfil": "8",
+  "mecanica": "ligar",
+  "titulo": "Estado e capital",
+  "figura": "regioes:nordeste",
+  "figuraNome": "da Região Nordeste",
+  "instrucao": "Ligue cada estado à sua capital. Toque nos nomes para ouvir.",
+  "dica": "A capital é a cidade onde fica o governo do estado.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:PARANÁ", "txt:CURITIBA"], ["txt:SANTA CATARINA", "txt:FLORIANÓPOLIS"], ["txt:RIO GRANDE DO SUL", "txt:PORTO ALEGRE"], ["txt:MINAS GERAIS", "txt:BELO HORIZONTE"]], "reforco": "Muito bem! Curitiba, Florianópolis, Porto Alegre e Belo Horizonte!"},
+   {"pares": [["txt:BAHIA", "txt:SALVADOR"], ["txt:PERNAMBUCO", "txt:RECIFE"], ["txt:CEARÁ", "txt:FORTALEZA"], ["txt:MARANHÃO", "txt:SÃO LUÍS"]], "reforco": "Muito bem! Salvador, Recife, Fortaleza e São Luís!"},
+   {"pares": [["txt:PARAÍBA", "txt:JOÃO PESSOA"], ["txt:RIO GRANDE DO NORTE", "txt:NATAL"], ["txt:ALAGOAS", "txt:MACEIÓ"], ["txt:SERGIPE", "txt:ARACAJU"]], "reforco": "Muito bem! João Pessoa, Natal, Maceió e Aracaju!"},
+   {"pares": [["txt:GOIÁS", "txt:GOIÂNIA"], ["txt:MATO GROSSO", "txt:CUIABÁ"], ["txt:MATO GROSSO DO SUL", "txt:CAMPO GRANDE"], ["txt:ESPÍRITO SANTO", "txt:VITÓRIA"]], "reforco": "Muito bem! Goiânia, Cuiabá, Campo Grande e Vitória!"}
+  ]
+ },
+ {
+  "id": "bra-8-03",
+  "categoria": "brasil",
+  "perfil": "8",
+  "mecanica": "memoria",
+  "titulo": "Capitais do Norte",
+  "figura": "ilu:boto",
+  "figuraNome": "do boto-cor-de-rosa",
+  "instrucao": "Vire duas cartas. Encontre o estado e a sua capital.",
+  "dica": "Todos estes estados ficam na Região Norte.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:AMAZONAS", "txt:MANAUS"], ["txt:PARÁ", "txt:BELÉM"], ["txt:ACRE", "txt:RIO BRANCO"], ["txt:RONDÔNIA", "txt:PORTO VELHO"], ["txt:RORAIMA", "txt:BOA VISTA"], ["txt:AMAPÁ", "txt:MACAPÁ"]], "reforco": "Você achou as capitais do Norte!"}
+  ]
+ },
+ {
+  "id": "bra-8-04",
+  "categoria": "brasil",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Qual é a capital?",
+  "figura": "regioes:norte",
+  "figuraNome": "da Região Norte",
+  "instrucao": "Leia o nome do estado e toque na sua capital.",
+  "dica": "Cuidado: algumas cidades grandes não são a capital do estado.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Qual é a capital do Tocantins?", "estimulo": ["txt:TOCANTINS"], "opcoes": ["txt:PALMAS", "txt:ARAGUAÍNA", "txt:GOIÂNIA", "txt:BELÉM"], "certa": 0, "reforco": "Isso! A capital do Tocantins é Palmas."},
+   {"fala": "Qual é a capital do Piauí?", "estimulo": ["txt:PIAUÍ"], "opcoes": ["txt:TERESINA", "txt:SÃO LUÍS", "txt:FORTALEZA", "txt:PARNAÍBA"], "certa": 0, "reforco": "Isso! A capital do Piauí é Teresina."},
+   {"fala": "Qual é a capital do Rio Grande do Sul?", "estimulo": ["txt:RIO GRANDE DO SUL"], "opcoes": ["txt:PORTO ALEGRE", "txt:FLORIANÓPOLIS", "txt:CURITIBA", "txt:PELOTAS"], "certa": 0, "reforco": "Isso! A capital do Rio Grande do Sul é Porto Alegre."},
+   {"fala": "Qual é a capital do Brasil?", "estimulo": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], "opcoes": ["txt:BRASÍLIA", "txt:RIO DE JANEIRO", "txt:SÃO PAULO", "txt:SALVADOR"], "certa": 0, "reforco": "Isso! Brasília é a capital do Brasil desde 1960. Antes, a capital foi Salvador e, depois, o Rio de Janeiro."},
+   {"fala": "Qual é a capital do Espírito Santo?", "estimulo": ["txt:ESPÍRITO SANTO"], "opcoes": ["txt:VITÓRIA", "txt:VILA VELHA", "txt:BELO HORIZONTE", "txt:SALVADOR"], "certa": 0, "reforco": "Isso! A capital do Espírito Santo é Vitória."}
+  ]
+ },
+ {
+  "id": "bra-8-05",
+  "categoria": "brasil",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Em qual região fica?",
+  "figura": "emoji:🧭",
+  "figuraNome": "da bússola",
+  "instrucao": "Leia o nome do estado e toque no nome da região onde ele fica.",
+  "dica": "Toque nos nomes para ouvir. Lembre do mapa das regiões.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Em qual região fica a Bahia?", "estimulo": ["txt:BAHIA"], "opcoes": ["txt:NORDESTE", "txt:NORTE", "txt:SUDESTE"], "certa": 0, "reforco": "Isso! A Bahia fica no Nordeste."},
+   {"fala": "Em qual região fica Goiás?", "estimulo": ["txt:GOIÁS"], "opcoes": ["txt:CENTRO-OESTE", "txt:SUL", "txt:NORDESTE"], "certa": 0, "reforco": "Isso! Goiás fica no Centro-Oeste."},
+   {"fala": "Em qual região fica o Pará?", "estimulo": ["txt:PARÁ"], "opcoes": ["txt:NORTE", "txt:CENTRO-OESTE", "txt:SUDESTE"], "certa": 0, "reforco": "Isso! O Pará fica no Norte."},
+   {"fala": "Em qual região fica Santa Catarina?", "estimulo": ["txt:SANTA CATARINA"], "opcoes": ["txt:SUL", "txt:SUDESTE", "txt:NORDESTE"], "certa": 0, "reforco": "Isso! Santa Catarina fica no Sul."},
+   {"fala": "Em qual região fica o Espírito Santo?", "estimulo": ["txt:ESPÍRITO SANTO"], "opcoes": ["txt:SUDESTE", "txt:NORDESTE", "txt:SUL"], "certa": 0, "reforco": "Isso! O Espírito Santo fica no Sudeste."}
+  ]
+ },
+ {
+  "id": "bra-8-06",
+  "categoria": "brasil",
+  "perfil": "8",
+  "mecanica": "montar",
+  "titulo": "Capitais em sílabas",
+  "figura": "emoji:🏛️",
+  "figuraNome": "do prédio",
+  "instrucao": "Leia o nome do estado e monte o nome da capital com as sílabas.",
+  "dica": "Fale o nome da capital devagar e escute cada pedacinho.",
+  "revisar": "Divisão silábica com ditongo crescente no fim (I-tá-lia, Tó-quio, Vi-tó-ria): confirmar a convenção com o pedagogo.",
+  "rodadas": [
+   {"fala": "Monte o nome da capital do Rio Grande do Norte: Natal.", "imagem": "txt:RIO GRANDE DO NORTE", "palavra": "Natal", "alvo": ["NA", "TAL"], "extras": ["TA"], "reforco": "Isso! Natal!"},
+   {"fala": "Monte o nome da capital do Pará: Belém.", "imagem": "txt:PARÁ", "palavra": "Belém", "alvo": ["BE", "LÉM"], "extras": ["LA"], "reforco": "Isso! Belém!"},
+   {"fala": "Monte o nome da capital do Espírito Santo: Vitória.", "imagem": "txt:ESPÍRITO SANTO", "palavra": "Vitória", "alvo": ["VI", "TÓ", "RIA"], "extras": ["RO"], "reforco": "Isso! Vitória!"},
+   {"fala": "Monte o nome da capital de Pernambuco: Recife.", "imagem": "txt:PERNAMBUCO", "palavra": "Recife", "alvo": ["RE", "CI", "FE"], "extras": ["FA"], "reforco": "Isso! Recife!"},
+   {"fala": "Monte o nome da capital do Paraná: Curitiba.", "imagem": "txt:PARANÁ", "palavra": "Curitiba", "alvo": ["CU", "RI", "TI", "BA"], "extras": ["BO"], "reforco": "Isso! Curitiba!"}
+  ]
+ },
+ {
+  "id": "bra-8-07",
+  "categoria": "brasil",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Siglas dos estados",
+  "figura": "emoji:🔠",
+  "figuraNome": "das letras maiúsculas",
+  "instrucao": "Leia o nome do estado e toque na sua sigla.",
+  "dica": "A sigla tem duas letras. Muitas vezes são as primeiras letras do nome.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Qual é a sigla de São Paulo?", "estimulo": ["txt:SÃO PAULO"], "opcoes": [{"v": "txt:SP", "nome": "S, P"}, {"v": "txt:SE", "nome": "S, E"}, {"v": "txt:SC", "nome": "S, C"}, {"v": "txt:PA", "nome": "P, A"}], "certa": 0, "reforco": "Isso! São Paulo é SP."},
+   {"fala": "Qual é a sigla do Rio de Janeiro?", "estimulo": ["txt:RIO DE JANEIRO"], "opcoes": [{"v": "txt:RJ", "nome": "R, J"}, {"v": "txt:RN", "nome": "R, N"}, {"v": "txt:RS", "nome": "R, S"}, {"v": "txt:RO", "nome": "R, O"}], "certa": 0, "reforco": "Isso! Rio de Janeiro é RJ."},
+   {"fala": "Qual é a sigla de Minas Gerais?", "estimulo": ["txt:MINAS GERAIS"], "opcoes": [{"v": "txt:MG", "nome": "M, G"}, {"v": "txt:MS", "nome": "M, S"}, {"v": "txt:MT", "nome": "M, T"}, {"v": "txt:MA", "nome": "M, A"}], "certa": 0, "reforco": "Isso! Minas Gerais é MG."},
+   {"fala": "Qual é a sigla do Amazonas?", "estimulo": ["txt:AMAZONAS"], "opcoes": [{"v": "txt:AM", "nome": "A, M"}, {"v": "txt:AP", "nome": "A, P"}, {"v": "txt:AC", "nome": "A, C"}, {"v": "txt:AL", "nome": "A, L"}], "certa": 0, "reforco": "Isso! Amazonas é AM."},
+   {"fala": "Qual é a sigla do Paraná?", "estimulo": ["txt:PARANÁ"], "opcoes": [{"v": "txt:PR", "nome": "P, R"}, {"v": "txt:PA", "nome": "P, A"}, {"v": "txt:PB", "nome": "P, B"}, {"v": "txt:PE", "nome": "P, E"}], "certa": 0, "reforco": "Isso! Paraná é PR. PA é o Pará, PB é a Paraíba e PE é Pernambuco."}
+  ]
+ },
+ {
+  "id": "bra-8-08",
+  "categoria": "brasil",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Contando os estados",
+  "figura": "emoji:🔢",
+  "figuraNome": "dos números",
+  "instrucao": "Leia a pergunta e toque no número certo.",
+  "dica": "Lembre os estados de cada região e conte nos dedos.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quantos estados tem a Região Sul?", "estimulo": [{"v": "regioes:sul", "legenda": "Região Sul"}], "opcoes": [3, 4, 5], "certa": 0, "reforco": "Isso! Três: Paraná, Santa Catarina e Rio Grande do Sul."},
+   {"fala": "Quantos estados tem a Região Sudeste?", "estimulo": [{"v": "regioes:sudeste", "legenda": "Região Sudeste"}], "opcoes": [4, 3, 5], "certa": 0, "reforco": "Isso! Quatro: São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo."},
+   {"fala": "Quantos estados tem a Região Norte?", "estimulo": [{"v": "regioes:norte", "legenda": "Região Norte"}], "opcoes": [7, 5, 9], "certa": 0, "reforco": "Isso! Sete: Acre, Amapá, Amazonas, Pará, Rondônia, Roraima e Tocantins."},
+   {"fala": "Quantos estados tem a Região Nordeste?", "estimulo": [{"v": "regioes:nordeste", "legenda": "Região Nordeste"}], "opcoes": [9, 7, 4], "certa": 0, "reforco": "Isso! Nove estados. É a região com mais estados."},
+   {"fala": "A bandeira do Brasil tem uma estrela para cada estado e uma para o Distrito Federal. Quantas estrelas são?", "estimulo": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], "opcoes": [27, 26, 25], "certa": 0, "reforco": "Isso! São 27 estrelas: 26 estados e o Distrito Federal."}
+  ]
+ },
+ {
+  "id": "bra-8-09",
+  "categoria": "brasil",
+  "perfil": "8",
+  "mecanica": "classificar",
+  "titulo": "Estado ou capital?",
+  "figura": "emoji:🏷️",
+  "figuraNome": "da etiqueta",
+  "instrucao": "Leia cada nome e arraste: estados para um lado, capitais para o outro.",
+  "dica": "Pense se o nome é de um estado inteiro ou de uma cidade.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": ["txt:ESTADO", "txt:CAPITAL"], "itens": [{"v": "txt:PARANÁ", "g": 0}, {"v": "txt:CURITIBA", "g": 1}, {"v": "txt:GOIÁS", "g": 0}, {"v": "txt:GOIÂNIA", "g": 1}, {"v": "txt:SERGIPE", "g": 0}, {"v": "txt:ARACAJU", "g": 1}, {"v": "txt:ALAGOAS", "g": 0}, {"v": "txt:MACEIÓ", "g": 1}], "reforco": "Muito bem! Estados e capitais separados!"},
+   {"grupos": ["txt:ESTADO", "txt:CAPITAL"], "itens": [{"v": "txt:AMAPÁ", "g": 0}, {"v": "txt:MACAPÁ", "g": 1}, {"v": "txt:PIAUÍ", "g": 0}, {"v": "txt:TERESINA", "g": 1}, {"v": "txt:RONDÔNIA", "g": 0}, {"v": "txt:PORTO VELHO", "g": 1}], "reforco": "Muito bem!"}
+  ]
+ },
+ {
+  "id": "bra-8-10",
+  "categoria": "brasil",
+  "perfil": "8",
+  "mecanica": "programar",
+  "titulo": "De capital em capital",
+  "figura": "emoji:🛩️",
+  "figuraNome": "do aviãozinho",
+  "instrucao": "Toque nas setas para levar o avião até o alfinete. Para repetir uma seta, toque no bloco dela. Depois toque no botão verde.",
+  "dica": "Conte quantas casas o avião precisa andar em cada direção e use a repetição.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Leve o avião de Brasília até Manaus, no alfinete. Use poucos blocos.", "grade": [5, 4], "inicio": [2, 3], "objetivo": [0, 0], "obstaculos": [[1, 1], [1, 2], [2, 1]], "personagem": {"v": "emoji:🛩️", "nome": "avião"}, "alvo": {"v": "emoji:📍", "nome": "Manaus"}, "obstaculo": "emoji:☁️", "max": 5, "repetir": true, "reforco": "Isso! O avião chegou a Manaus!"},
+   {"fala": "Agora de Manaus até Porto Alegre.", "grade": [5, 5], "inicio": [0, 0], "objetivo": [3, 4], "obstaculos": [[0, 2], [1, 2], [2, 2]], "personagem": {"v": "emoji:🛩️", "nome": "avião"}, "alvo": {"v": "emoji:📍", "nome": "Porto Alegre"}, "obstaculo": "emoji:☁️", "max": 5, "repetir": true, "reforco": "Isso! O avião chegou a Porto Alegre!"},
+   {"fala": "Um caminho em zigue-zague até Salvador, com até cinco blocos.", "grade": [5, 5], "inicio": [0, 4], "objetivo": [4, 0], "obstaculos": [[1, 4], [1, 3], [1, 2], [3, 0], [3, 1], [3, 2]], "personagem": {"v": "emoji:🛩️", "nome": "avião"}, "alvo": {"v": "emoji:📍", "nome": "Salvador"}, "obstaculo": "emoji:☁️", "max": 5, "repetir": true, "reforco": "Isso! Que viagem pelo Brasil!"}
+  ]
+ }
+]

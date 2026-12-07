@@ -1,0 +1,514 @@
+[
+ {
+  "id": "ani-45-01",
+  "categoria": "animais",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Quem faz esse som?",
+  "figura": "emoji:🐮",
+  "figuraNome": "da vaca",
+  "instrucao": "Escute o som e toque no animal que faz esse som.",
+  "dica": "Imite o som junto comigo e pense em qual animal faz assim.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quem faz au au?", "opcoes": [{"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🐱", "nome": "gato"}, {"v": "emoji:🐮", "nome": "vaca"}], "certa": 0, "reforco": "Isso! O cachorro faz au au!"},
+   {"fala": "Quem faz miau?", "opcoes": [{"v": "emoji:🐱", "nome": "gato"}, {"v": "emoji:🦆", "nome": "pato"}, {"v": "emoji:🐷", "nome": "porco"}], "certa": 0, "reforco": "Isso! O gato faz miau!"},
+   {"fala": "Quem faz muuu?", "opcoes": [{"v": "emoji:🐮", "nome": "vaca"}, {"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🐑", "nome": "ovelha"}], "certa": 0, "reforco": "Isso! A vaca faz muuu!"},
+   {"fala": "Quem faz quá quá?", "opcoes": [{"v": "emoji:🦆", "nome": "pato"}, {"v": "emoji:🐓", "nome": "galo"}, {"v": "emoji:🐷", "nome": "porco"}], "certa": 0, "reforco": "Isso! O pato faz quá quá!"},
+   {"fala": "Quem faz cocoricó?", "opcoes": [{"v": "emoji:🐓", "nome": "galo"}, {"v": "emoji:🐱", "nome": "gato"}, {"v": "emoji:🐮", "nome": "vaca"}], "certa": 0, "reforco": "Isso! O galo faz cocoricó!"}
+  ]
+ },
+ {
+  "id": "ani-45-02",
+  "categoria": "animais",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Toque no animal",
+  "figura": "emoji:🐘",
+  "figuraNome": "do elefante",
+  "instrucao": "Escute o nome do animal e toque nele.",
+  "dica": "Olhe cada animal com calma.",
+  "revisar": "Foto real prevista em fotos/fontes.json (o desenho fica de reserva); conferir a foto baixada na página de conferência.",
+  "rodadas": [
+   {"fala": "Toque no elefante.", "opcoes": [{"v": "emoji:🐘", "nome": "elefante"}, {"v": "emoji:🦒", "nome": "girafa"}, {"v": "emoji:🦁", "nome": "leão"}], "certa": 0, "reforco": "Isso! O elefante tem uma tromba comprida!"},
+   {"fala": "Toque na girafa.", "opcoes": [{"v": "emoji:🦓", "nome": "zebra"}, {"v": "emoji:🦒", "nome": "girafa"}, {"v": "emoji:🐘", "nome": "elefante"}], "certa": 1, "reforco": "Isso! A girafa tem o pescoço bem comprido!"},
+   {"fala": "Toque no macaco.", "opcoes": [{"v": "emoji:🐻", "nome": "urso"}, {"v": "emoji:🐸", "nome": "sapo"}, {"v": "emoji:🐒", "nome": "macaco"}], "certa": 2, "reforco": "Isso! Este é o macaco!"},
+   {"fala": "Toque na onça-pintada.", "opcoes": [{"v": "ilu:onca", "nome": "onça-pintada"}, {"v": "emoji:🦁", "nome": "leão"}, {"v": "emoji:🐻", "nome": "urso"}], "certa": 0, "reforco": "Isso! A onça-pintada tem o corpo cheio de pintas!"},
+   {"fala": "Toque na tartaruga.", "opcoes": [{"v": "emoji:🐸", "nome": "sapo"}, {"v": "emoji:🐢", "nome": "tartaruga"}, {"v": "emoji:🐟", "nome": "peixe"}], "certa": 1, "reforco": "Isso! A tartaruga carrega um casco nas costas!"}
+  ]
+ },
+ {
+  "id": "ani-45-03",
+  "categoria": "animais",
+  "perfil": "4-5",
+  "mecanica": "ligar",
+  "titulo": "Mamãe e filhote",
+  "figura": "emoji:🐥",
+  "figuraNome": "do pintinho",
+  "instrucao": "Ligue cada filhote à sua mamãe. Arraste o dedo da mamãe até o filhote.",
+  "dica": "O filhote é parecido com a mamãe, só que pequenininho.",
+  "revisar": "Exceto o pintinho, os filhotes aparecem como o mesmo desenho do adulto em tamanho menor; substituir por ilustração própria de cada filhote.",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:🐔", "nome": "galinha"}, {"v": "emoji:🐥", "nome": "pintinho"}], [{"v": "emoji:🐕", "nome": "cachorra"}, {"v": "emoji:🐕:p", "nome": "filhote de cachorro"}], [{"v": "emoji:🐈", "nome": "gata"}, {"v": "emoji:🐈:p", "nome": "gatinho"}]], "reforco": "Muito bem! Pintinho, cachorrinho e gatinho com suas mamães!"},
+   {"pares": [[{"v": "emoji:🐄", "nome": "vaca"}, {"v": "emoji:🐄:p", "nome": "bezerro"}], [{"v": "emoji:🐑", "nome": "ovelha"}, {"v": "emoji:🐑:p", "nome": "cordeiro"}], [{"v": "emoji:🐖", "nome": "porca"}, {"v": "emoji:🐖:p", "nome": "leitão"}]], "reforco": "Muito bem! O filhote da vaca é o bezerro, o da ovelha é o cordeiro e o da porca é o leitão!"},
+   {"pares": [[{"v": "emoji:🦆", "nome": "pata"}, {"v": "emoji:🦆:p", "nome": "patinho"}], [{"v": "emoji:🐎", "nome": "égua"}, {"v": "emoji:🐎:p", "nome": "potro"}], [{"v": "emoji:🐘", "nome": "mamãe elefante"}, {"v": "emoji:🐘:p", "nome": "filhote de elefante"}]], "reforco": "Muito bem! O filhote da égua é o potro!"}
+  ]
+ },
+ {
+  "id": "ani-45-04",
+  "categoria": "animais",
+  "perfil": "4-5",
+  "mecanica": "classificar",
+  "titulo": "Água ou terra?",
+  "figura": "emoji:🐬",
+  "figuraNome": "do golfinho",
+  "instrucao": "Arraste quem vive na água para o cesto da água, e quem vive na terra para o cesto da terra.",
+  "dica": "Pense: esse animal nada ou anda?",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": ["ilu:agua", "ilu:terra"], "itens": [{"v": "emoji:🐟", "nome": "peixe", "g": 0}, {"v": "emoji:🐬", "nome": "golfinho", "g": 0}, {"v": "emoji:🐙", "nome": "polvo", "g": 0}, {"v": "emoji:🐶", "nome": "cachorro", "g": 1}, {"v": "emoji:🐘", "nome": "elefante", "g": 1}, {"v": "emoji:🦒", "nome": "girafa", "g": 1}], "reforco": "Muito bem! Cada um na sua casa!"},
+   {"grupos": ["ilu:agua", "ilu:terra"], "itens": [{"v": "emoji:🐳", "nome": "baleia", "g": 0}, {"v": "emoji:🦈", "nome": "tubarão", "g": 0}, {"v": "emoji:🐠", "nome": "peixinho", "g": 0}, {"v": "emoji:🐄", "nome": "vaca", "g": 1}, {"v": "emoji:🐎", "nome": "cavalo", "g": 1}, {"v": "emoji:🐰", "nome": "coelho", "g": 1}], "reforco": "Muito bem! Cada um na sua casa!"}
+  ]
+ },
+ {
+  "id": "ani-45-05",
+  "categoria": "animais",
+  "perfil": "4-5",
+  "mecanica": "classificar",
+  "titulo": "Quem voa?",
+  "figura": "emoji:🦋",
+  "figuraNome": "da borboleta",
+  "instrucao": "Arraste quem voa para o cesto do céu, e quem não voa para o cesto da terra.",
+  "dica": "Pense: esse animal tem asas e voa?",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "ilu:ceu", "nome": "voam"}, {"v": "ilu:terra", "nome": "não voam"}], "itens": [{"v": "emoji:🦅", "nome": "águia", "g": 0}, {"v": "emoji:🦋", "nome": "borboleta", "g": 0}, {"v": "emoji:🐦", "nome": "passarinho", "g": 0}, {"v": "emoji:🐢", "nome": "tartaruga", "g": 1}, {"v": "emoji:🐘", "nome": "elefante", "g": 1}, {"v": "emoji:🐶", "nome": "cachorro", "g": 1}], "reforco": "Muito bem! A águia, a borboleta e o passarinho voam!"},
+   {"grupos": [{"v": "ilu:ceu", "nome": "voam"}, {"v": "ilu:terra", "nome": "não voam"}], "itens": [{"v": "emoji:🦉", "nome": "coruja", "g": 0}, {"v": "emoji:🐝", "nome": "abelha", "g": 0}, {"v": "emoji:🦇", "nome": "morcego", "g": 0}, {"v": "emoji:🐄", "nome": "vaca", "g": 1}, {"v": "emoji:🐌", "nome": "caracol", "g": 1}, {"v": "emoji:🐰", "nome": "coelho", "g": 1}], "reforco": "Muito bem! O morcego também voa!"}
+  ]
+ },
+ {
+  "id": "ani-45-06",
+  "categoria": "animais",
+  "perfil": "4-5",
+  "mecanica": "memoria",
+  "titulo": "Memória dos animais",
+  "figura": "emoji:🦁",
+  "figuraNome": "do leão",
+  "instrucao": "Vire duas cartas de cada vez e encontre os animais iguais.",
+  "dica": "Tente lembrar onde estava cada animal.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🐶", "nome": "cachorro"}], [{"v": "emoji:🐱", "nome": "gato"}, {"v": "emoji:🐱", "nome": "gato"}], [{"v": "emoji:🦁", "nome": "leão"}, {"v": "emoji:🦁", "nome": "leão"}]], "reforco": "Você achou todos os pares!"},
+   {"pares": [[{"v": "emoji:🐘", "nome": "elefante"}, {"v": "emoji:🐘", "nome": "elefante"}], [{"v": "emoji:🦒", "nome": "girafa"}, {"v": "emoji:🦒", "nome": "girafa"}], [{"v": "emoji:🐒", "nome": "macaco"}, {"v": "emoji:🐒", "nome": "macaco"}]], "reforco": "Você achou todos os pares!"}
+  ]
+ },
+ {
+  "id": "ani-45-07",
+  "categoria": "animais",
+  "perfil": "4-5",
+  "mecanica": "programar",
+  "titulo": "Pintinho e galinha",
+  "figura": "emoji:🐔",
+  "figuraNome": "da galinha",
+  "instrucao": "Toque nas setas para mostrar o caminho do pintinho até a galinha. Depois, toque no botão verde.",
+  "dica": "Olhe para onde o pintinho precisa ir e escolha uma seta de cada vez.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Ajude o pintinho a chegar até a galinha. Toque nas setas e depois no botão verde.", "grade": [3, 3], "inicio": [0, 1], "objetivo": [2, 1], "personagem": "emoji:🐥", "alvo": "emoji:🐔", "max": 3, "reforco": "Isso! O pintinho chegou na mamãe!"},
+   {"fala": "Agora a galinha está lá embaixo. Mostre o caminho com as setas.", "grade": [3, 3], "inicio": [0, 0], "objetivo": [1, 2], "personagem": "emoji:🐥", "alvo": "emoji:🐔", "max": 3, "reforco": "Isso! Você achou o caminho!"},
+   {"fala": "Cuidado com a pedra! Mostre o caminho com as setas.", "grade": [3, 3], "inicio": [0, 0], "objetivo": [1, 1], "obstaculos": [[1, 0]], "personagem": "emoji:🐥", "alvo": "emoji:🐔", "max": 3, "reforco": "Isso! Você desviou da pedra!"},
+   {"fala": "Mais um caminho com pedra. Toque nas setas.", "grade": [3, 3], "inicio": [0, 1], "objetivo": [2, 0], "obstaculos": [[1, 0]], "personagem": "emoji:🐥", "alvo": "emoji:🐔", "max": 3, "reforco": "Isso! O pintinho chegou!"}
+  ]
+ },
+ {
+  "id": "ani-45-08",
+  "categoria": "animais",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Grande e pequeno",
+  "figura": "emoji:🐜",
+  "figuraNome": "da formiga",
+  "instrucao": "Pense no tamanho de verdade dos animais e toque no que eu pedir.",
+  "dica": "Imagine os animais lado a lado.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Qual destes animais é o maior de verdade?", "opcoes": [{"v": "emoji:🐘", "nome": "elefante"}, {"v": "emoji:🐭", "nome": "rato"}, {"v": "emoji:🐱", "nome": "gato"}], "certa": 0, "reforco": "Isso! O elefante é enorme!"},
+   {"fala": "Qual destes animais é o menor de verdade?", "opcoes": [{"v": "emoji:🐄", "nome": "vaca"}, {"v": "emoji:🐜", "nome": "formiga"}, {"v": "emoji:🐎", "nome": "cavalo"}], "certa": 1, "reforco": "Isso! A formiga é pequenininha!"},
+   {"fala": "Qual destes animais é o maior de verdade?", "opcoes": [{"v": "emoji:🐰", "nome": "coelho"}, {"v": "emoji:🐔", "nome": "galinha"}, {"v": "emoji:🦒", "nome": "girafa"}], "certa": 2, "reforco": "Isso! A girafa é altíssima!"},
+   {"fala": "Qual destes animais é o menor de verdade?", "opcoes": [{"v": "emoji:🐝", "nome": "abelha"}, {"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🐘", "nome": "elefante"}], "certa": 0, "reforco": "Isso! A abelha é bem pequena!"}
+  ]
+ },
+ {
+  "id": "ani-45-09",
+  "categoria": "animais",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Quem nasce do ovo?",
+  "figura": "emoji:🐢",
+  "figuraNome": "da tartaruga",
+  "instrucao": "Toque no animal que nasce de um ovo.",
+  "dica": "Alguns filhotes nascem da barriga da mamãe. Outros saem de um ovo.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quem nasce de um ovo?", "opcoes": [{"v": "emoji:🐢", "nome": "tartaruga"}, {"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🐱", "nome": "gato"}], "certa": 0, "reforco": "Isso! A tartaruga nasce de um ovo!"},
+   {"fala": "Quem nasce de um ovo?", "opcoes": [{"v": "emoji:🐄", "nome": "vaca"}, {"v": "emoji:🦆", "nome": "pato"}, {"v": "emoji:🐷", "nome": "porco"}], "certa": 1, "reforco": "Isso! O patinho nasce de um ovo!"},
+   {"fala": "Quem nasce de um ovo?", "opcoes": [{"v": "emoji:🐰", "nome": "coelho"}, {"v": "emoji:🐎", "nome": "cavalo"}, {"v": "emoji:🐦", "nome": "passarinho"}], "certa": 2, "reforco": "Isso! O passarinho nasce de um ovo!"},
+   {"fala": "Quem nasce de um ovo?", "opcoes": [{"v": "emoji:🐥", "nome": "pintinho"}, {"v": "emoji:🐑", "nome": "ovelha"}, {"v": "emoji:🐒", "nome": "macaco"}], "certa": 0, "reforco": "Isso! O pintinho sai do ovo da galinha!"}
+  ]
+ },
+ {
+  "id": "ani-45-10",
+  "categoria": "animais",
+  "perfil": "4-5",
+  "mecanica": "classificar",
+  "titulo": "Penas ou pelos?",
+  "figura": "emoji:🪶",
+  "figuraNome": "da pena",
+  "instrucao": "Arraste quem tem penas para o cesto da pena, e quem tem pelos para o cesto do urso.",
+  "dica": "Aves têm penas. Cachorro, gato e urso têm pelos.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "emoji:🪶", "nome": "penas"}, {"v": "emoji:🐻", "nome": "pelos, como o urso"}], "itens": [{"v": "emoji:🐔", "nome": "galinha", "g": 0}, {"v": "emoji:🦆", "nome": "pato", "g": 0}, {"v": "emoji:🦉", "nome": "coruja", "g": 0}, {"v": "emoji:🐶", "nome": "cachorro", "g": 1}, {"v": "emoji:🐱", "nome": "gato", "g": 1}, {"v": "emoji:🐰", "nome": "coelho", "g": 1}], "reforco": "Muito bem! Aves têm penas!"},
+   {"grupos": [{"v": "emoji:🪶", "nome": "penas"}, {"v": "emoji:🐻", "nome": "pelos, como o urso"}], "itens": [{"v": "emoji:🐦", "nome": "passarinho", "g": 0}, {"v": "emoji:🦅", "nome": "águia", "g": 0}, {"v": "emoji:🐧", "nome": "pinguim", "g": 0}, {"v": "emoji:🦁", "nome": "leão", "g": 1}, {"v": "emoji:🐑", "nome": "ovelha", "g": 1}, {"v": "emoji:🐒", "nome": "macaco", "g": 1}], "reforco": "Muito bem! O pinguim também tem penas!"}
+  ]
+ },
+ {
+  "id": "ani-67-01",
+  "categoria": "animais",
+  "perfil": "6-7",
+  "mecanica": "classificar",
+  "titulo": "Mamíferos, aves e peixes",
+  "figura": "emoji:🐻",
+  "figuraNome": "do urso",
+  "instrucao": "Arraste cada animal para o seu grupo: mamíferos, aves ou peixes.",
+  "dica": "Mamíferos mamam quando são filhotes. Aves têm penas e bico. Peixes vivem na água e respiram por brânquias.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "emoji:🐻", "nome": "mamíferos", "legenda": "mamíferos"}, {"v": "emoji:🐦", "nome": "aves", "legenda": "aves"}, {"v": "emoji:🐟", "nome": "peixes", "legenda": "peixes"}], "itens": [{"v": "emoji:🐶", "nome": "cachorro", "g": 0}, {"v": "emoji:🐬", "nome": "golfinho", "g": 0}, {"v": "emoji:🐄", "nome": "vaca", "g": 0}, {"v": "emoji:🐧", "nome": "pinguim", "g": 1}, {"v": "emoji:🦉", "nome": "coruja", "g": 1}, {"v": "emoji:🐔", "nome": "galinha", "g": 1}, {"v": "emoji:🦈", "nome": "tubarão", "g": 2}, {"v": "emoji:🐠", "nome": "peixinho", "g": 2}, {"v": "emoji:🐡", "nome": "baiacu", "g": 2}], "reforco": "Muito bem! O golfinho vive no mar, mas é mamífero!"}
+  ]
+ },
+ {
+  "id": "ani-67-02",
+  "categoria": "animais",
+  "perfil": "6-7",
+  "mecanica": "classificar",
+  "titulo": "Plantas ou carne?",
+  "figura": "emoji:🐰",
+  "figuraNome": "do coelho",
+  "instrucao": "Arraste cada animal para o cesto do que ele come: plantas ou carne.",
+  "dica": "Animais que comem plantas são herbívoros. Os que comem carne são carnívoros.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "emoji:🌿", "nome": "comem plantas", "legenda": "plantas"}, {"v": "emoji:🍖", "nome": "comem carne", "legenda": "carne"}], "itens": [{"v": "emoji:🐄", "nome": "vaca", "g": 0}, {"v": "emoji:🐰", "nome": "coelho", "g": 0}, {"v": "emoji:🦒", "nome": "girafa", "g": 0}, {"v": "emoji:🦁", "nome": "leão", "g": 1}, {"v": "emoji:🐅", "nome": "tigre", "g": 1}, {"v": "emoji:🦅", "nome": "águia", "g": 1}], "reforco": "Muito bem! Herbívoros comem plantas, carnívoros comem carne!"},
+   {"grupos": [{"v": "emoji:🌿", "nome": "comem plantas", "legenda": "plantas"}, {"v": "emoji:🍖", "nome": "comem carne", "legenda": "carne"}], "itens": [{"v": "emoji:🦓", "nome": "zebra", "g": 0}, {"v": "emoji:🐎", "nome": "cavalo", "g": 0}, {"v": "emoji:🐘", "nome": "elefante", "g": 0}, {"v": "emoji:🐺", "nome": "lobo", "g": 1}, {"v": "emoji:🦉", "nome": "coruja", "g": 1}, {"v": "emoji:🐊", "nome": "crocodilo", "g": 1}], "reforco": "Muito bem!"}
+  ]
+ },
+ {
+  "id": "ani-67-03",
+  "categoria": "animais",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "O que ele come?",
+  "figura": "emoji:🐝",
+  "figuraNome": "da abelha",
+  "instrucao": "Olhe o animal e toque no alimento dele.",
+  "dica": "Pense: esse animal come plantas, carne ou flores?",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "O que a abelha come?", "estimulo": [{"v": "emoji:🐝", "nome": "abelha"}], "opcoes": [{"v": "emoji:🌸", "nome": "néctar das flores"}, {"v": "emoji:🍖", "nome": "carne"}, {"v": "emoji:🐟", "nome": "peixe"}], "certa": 0, "reforco": "Isso! A abelha se alimenta do néctar das flores!"},
+   {"fala": "O que a vaca come?", "estimulo": [{"v": "emoji:🐄", "nome": "vaca"}], "opcoes": [{"v": "emoji:🍖", "nome": "carne"}, {"v": "emoji:🌿", "nome": "capim"}, {"v": "emoji:🐟", "nome": "peixe"}], "certa": 1, "reforco": "Isso! A vaca come capim!"},
+   {"fala": "O que o leão come?", "estimulo": [{"v": "emoji:🦁", "nome": "leão"}], "opcoes": [{"v": "emoji:🌿", "nome": "capim"}, {"v": "emoji:🌸", "nome": "flores"}, {"v": "emoji:🍖", "nome": "carne"}], "certa": 2, "reforco": "Isso! O leão é carnívoro: come carne!"},
+   {"fala": "O que a girafa come?", "estimulo": [{"v": "emoji:🦒", "nome": "girafa"}], "opcoes": [{"v": "emoji:🍃", "nome": "folhas das árvores"}, {"v": "emoji:🐟", "nome": "peixe"}, {"v": "emoji:🍖", "nome": "carne"}], "certa": 0, "reforco": "Isso! Com o pescoço comprido, a girafa alcança as folhas altas!"}
+  ]
+ },
+ {
+  "id": "ani-67-04",
+  "categoria": "animais",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Fauna brasileira",
+  "figura": "ilu:tucano",
+  "figuraNome": "do tucano",
+  "instrucao": "Escute o nome do animal brasileiro e toque nele.",
+  "dica": "Olhe as cores e o formato de cada animal.",
+  "revisar": "Foto real prevista em fotos/fontes.json (o desenho fica de reserva); conferir a foto baixada na página de conferência.",
+  "rodadas": [
+   {"fala": "Toque na onça-pintada.", "opcoes": [{"v": "emoji:🐅", "nome": "tigre"}, {"v": "ilu:onca", "nome": "onça-pintada"}, {"v": "emoji:🦁", "nome": "leão"}], "certa": 1, "reforco": "Isso! A onça-pintada é o maior felino das Américas!"},
+   {"fala": "Toque na capivara.", "opcoes": [{"v": "ilu:capivara", "nome": "capivara"}, {"v": "emoji:🐻", "nome": "urso"}, {"v": "emoji:🐘", "nome": "elefante"}], "certa": 0, "reforco": "Isso! A capivara é o maior roedor do mundo!"},
+   {"fala": "Toque no tucano.", "opcoes": [{"v": "emoji:🐧", "nome": "pinguim"}, {"v": "emoji:🦉", "nome": "coruja"}, {"v": "ilu:tucano", "nome": "tucano"}], "certa": 2, "reforco": "Isso! O tucano tem um bico enorme e colorido!"},
+   {"fala": "Toque no tamanduá-bandeira.", "opcoes": [{"v": "ilu:tamandua", "nome": "tamanduá-bandeira"}, {"v": "emoji:🦓", "nome": "zebra"}, {"v": "emoji:🐘", "nome": "elefante"}], "certa": 0, "reforco": "Isso! O tamanduá-bandeira come formigas e cupins com a língua comprida!"},
+   {"fala": "Toque na arara-azul.", "opcoes": [{"v": "emoji:🦩", "nome": "flamingo"}, {"v": "ilu:arara", "nome": "arara-azul"}, {"v": "emoji:🦢", "nome": "cisne"}], "certa": 1, "reforco": "Isso! A arara-azul é a maior de todas as araras!"}
+  ]
+ },
+ {
+  "id": "ani-67-05",
+  "categoria": "animais",
+  "perfil": "6-7",
+  "mecanica": "classificar",
+  "titulo": "Vive no Brasil?",
+  "figura": "ilu:onca",
+  "figuraNome": "da onça-pintada",
+  "instrucao": "Arraste para o cesto do Brasil os animais que vivem soltos na natureza brasileira. Os outros vão para o cesto do mundo.",
+  "dica": "Panda, canguru, coala e girafa vivem soltos em outros continentes.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "emoji:🇧🇷", "nome": "vivem soltos no Brasil", "legenda": "Brasil"}, {"v": "emoji:🌍", "nome": "vivem em outros lugares do mundo", "legenda": "outros lugares"}], "itens": [{"v": "ilu:onca", "nome": "onça-pintada", "g": 0}, {"v": "ilu:capivara", "nome": "capivara", "g": 0}, {"v": "ilu:tucano", "nome": "tucano", "g": 0}, {"v": "emoji:🐼", "nome": "panda", "g": 1}, {"v": "emoji:🦘", "nome": "canguru", "g": 1}, {"v": "emoji:🐨", "nome": "coala", "g": 1}], "reforco": "Muito bem! Onça, capivara e tucano são da fauna brasileira!"},
+   {"grupos": [{"v": "emoji:🇧🇷", "nome": "vivem soltos no Brasil", "legenda": "Brasil"}, {"v": "emoji:🌍", "nome": "vivem em outros lugares do mundo", "legenda": "outros lugares"}], "itens": [{"v": "ilu:tamandua", "nome": "tamanduá-bandeira", "g": 0}, {"v": "ilu:arara", "nome": "arara-azul", "g": 0}, {"v": "ilu:mico", "nome": "mico-leão-dourado", "g": 0}, {"v": "emoji:🦒", "nome": "girafa", "g": 1}, {"v": "emoji:🦓", "nome": "zebra", "g": 1}, {"v": "emoji:🐫", "nome": "camelo", "g": 1}], "reforco": "Muito bem!"}
+  ]
+ },
+ {
+  "id": "ani-67-06",
+  "categoria": "animais",
+  "perfil": "6-7",
+  "mecanica": "memoria",
+  "titulo": "Memória da fauna",
+  "figura": "ilu:arara",
+  "figuraNome": "da arara-azul",
+  "instrucao": "Vire duas cartas de cada vez e encontre os animais brasileiros iguais.",
+  "dica": "Tente lembrar onde estava cada animal.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["ilu:onca", "ilu:onca"], ["ilu:capivara", "ilu:capivara"], ["ilu:tucano", "ilu:tucano"], ["ilu:arara", "ilu:arara"]], "reforco": "Você achou todos os pares!"},
+   {"pares": [["ilu:tamandua", "ilu:tamandua"], ["ilu:mico", "ilu:mico"], ["ilu:capivara", "ilu:capivara"], ["ilu:tucano", "ilu:tucano"]], "reforco": "Você achou todos os pares!"}
+  ]
+ },
+ {
+  "id": "ani-67-07",
+  "categoria": "animais",
+  "perfil": "6-7",
+  "mecanica": "ligar",
+  "titulo": "Animal e nome",
+  "figura": "ilu:capivara",
+  "figuraNome": "da capivara",
+  "instrucao": "Leia os nomes e ligue cada animal ao seu nome.",
+  "dica": "Toque no nome para ouvir.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["ilu:capivara", "txt:CAPIVARA"], ["ilu:tucano", "txt:TUCANO"], ["ilu:onca", "txt:ONÇA"], ["ilu:arara", "txt:ARARA"]], "reforco": "Muito bem! Você leu todos!"},
+   {"pares": [["ilu:mico", "txt:MICO"], ["ilu:tamandua", "txt:TAMANDUÁ"], [{"v": "emoji:🦥", "nome": "preguiça"}, "txt:PREGUIÇA"], [{"v": "emoji:🐒", "nome": "macaco"}, "txt:MACACO"]], "reforco": "Muito bem! Você leu todos!"}
+  ]
+ },
+ {
+  "id": "ani-67-08",
+  "categoria": "animais",
+  "perfil": "6-7",
+  "mecanica": "programar",
+  "titulo": "Caminho da capivara",
+  "figura": "emoji:🦥",
+  "figuraNome": "da preguiça",
+  "instrucao": "Monte o caminho com as setas e toque no botão verde.",
+  "dica": "Conte quantas casas o animal precisa andar em cada direção.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Leve a capivara até a água, desviando das pedras.", "grade": [4, 3], "inicio": [0, 0], "objetivo": [3, 2], "obstaculos": [[1, 0], [2, 2]], "personagem": "ilu:capivara", "alvo": "ilu:agua", "max": 5, "reforco": "Isso! A capivara adora nadar!"},
+   {"fala": "Leve a capivara até a água de novo.", "grade": [4, 3], "inicio": [0, 2], "objetivo": [3, 0], "obstaculos": [[1, 1], [2, 1]], "personagem": "ilu:capivara", "alvo": "ilu:agua", "max": 5, "reforco": "Isso! Chegou na água!"},
+   {"fala": "Leve o tamanduá até as formigas.", "grade": [4, 4], "inicio": [0, 3], "objetivo": [2, 1], "obstaculos": [[1, 2]], "personagem": "ilu:tamandua", "alvo": "emoji:🐜", "max": 5, "reforco": "Isso! O tamanduá encontrou as formigas!"}
+  ]
+ },
+ {
+  "id": "ani-67-09",
+  "categoria": "animais",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Que grupo é?",
+  "figura": "emoji:🐧",
+  "figuraNome": "do pinguim",
+  "instrucao": "Escute a pergunta e toque no animal certo.",
+  "dica": "Lembre: mamíferos mamam, aves têm penas, répteis têm escamas e insetos têm seis patas.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Qual destes é um mamífero?", "opcoes": [{"v": "emoji:🦈", "nome": "tubarão"}, {"v": "emoji:🐬", "nome": "golfinho"}, {"v": "emoji:🐟", "nome": "peixe"}], "certa": 1, "reforco": "Isso! O golfinho é mamífero: respira ar e mama quando é filhote!"},
+   {"fala": "Qual destes é uma ave?", "opcoes": [{"v": "emoji:🦇", "nome": "morcego"}, {"v": "emoji:🐝", "nome": "abelha"}, {"v": "emoji:🐧", "nome": "pinguim"}], "certa": 2, "reforco": "Isso! O pinguim é uma ave: tem penas e bico, mesmo sem voar!"},
+   {"fala": "Qual destes é um réptil?", "opcoes": [{"v": "emoji:🐢", "nome": "tartaruga"}, {"v": "emoji:🐸", "nome": "sapo"}, {"v": "emoji:🐟", "nome": "peixe"}], "certa": 0, "reforco": "Isso! A tartaruga é um réptil!"},
+   {"fala": "Qual destes é um inseto?", "opcoes": [{"v": "emoji:🕷️", "nome": "aranha"}, {"v": "emoji:🐜", "nome": "formiga"}, {"v": "emoji:🐌", "nome": "caracol"}], "certa": 1, "reforco": "Isso! A formiga é um inseto: tem seis patas!", "dica": "Insetos têm seis patas. A aranha tem oito."}
+  ]
+ },
+ {
+  "id": "ani-67-10",
+  "categoria": "animais",
+  "perfil": "6-7",
+  "mecanica": "montar",
+  "titulo": "Nomes dos animais",
+  "figura": "emoji:🐒",
+  "figuraNome": "do macaco",
+  "instrucao": "Toque nas sílabas na ordem certa para escrever o nome do animal.",
+  "dica": "Bata uma palma em cada sílaba do nome.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Escreva capivara.", "imagem": "ilu:capivara", "palavra": "capivara", "alvo": ["CA", "PI", "VA", "RA"], "extras": ["BA"], "reforco": "Isso! Capivara!"},
+   {"fala": "Escreva tucano.", "imagem": "ilu:tucano", "palavra": "tucano", "alvo": ["TU", "CA", "NO"], "extras": ["PA"], "reforco": "Isso! Tucano!"},
+   {"fala": "Escreva macaco.", "imagem": {"v": "emoji:🐒", "nome": "macaco"}, "palavra": "macaco", "alvo": ["MA", "CA", "CO"], "extras": ["LA"], "reforco": "Isso! Macaco!"},
+   {"fala": "Escreva arara.", "imagem": "ilu:arara", "palavra": "arara", "alvo": ["A", "RA", "RA"], "extras": ["LA"], "reforco": "Isso! Arara!"},
+   {"fala": "Escreva onça.", "imagem": "ilu:onca", "palavra": "onça", "alvo": ["ON", "ÇA"], "extras": ["SA"], "reforco": "Isso! Onça!"}
+  ]
+ },
+ {
+  "id": "ani-8-01",
+  "categoria": "animais",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Biomas do Brasil",
+  "figura": "ilu:boto",
+  "figuraNome": "do boto-cor-de-rosa",
+  "instrucao": "Leia a pergunta, escute e toque no bioma certo.",
+  "dica": "O Brasil tem seis biomas: Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal e Pampa.",
+  "revisar": "Seis biomas continentais conforme o IBGE; conferir a redação das descrições com o pedagogo.",
+  "rodadas": [
+   {"fala": "Qual bioma é a maior floresta tropical do mundo?", "opcoes": ["txt:Amazônia", "txt:Caatinga", "txt:Pampa", "txt:Pantanal"], "certa": 0, "reforco": "Isso! A Amazônia é a maior floresta tropical do mundo!"},
+   {"fala": "Qual bioma tem clima seco e plantas como o mandacaru?", "opcoes": ["txt:Amazônia", "txt:Caatinga", "txt:Mata Atlântica", "txt:Pantanal"], "certa": 1, "reforco": "Isso! A Caatinga tem pouca chuva e muitos cactos, como o mandacaru!"},
+   {"fala": "Qual bioma é uma grande planície que fica alagada na época das chuvas?", "opcoes": ["txt:Cerrado", "txt:Caatinga", "txt:Pantanal", "txt:Pampa"], "certa": 2, "reforco": "Isso! O Pantanal fica alagado na época das chuvas!"},
+   {"fala": "Qual bioma brasileiro aparece só no Rio Grande do Sul, com campos e poucas árvores?", "opcoes": ["txt:Amazônia", "txt:Cerrado", "txt:Caatinga", "txt:Pampa"], "certa": 3, "reforco": "Isso! O Pampa tem campos e fica no Rio Grande do Sul!"},
+   {"fala": "Qual bioma acompanha o litoral e é a casa do mico-leão-dourado?", "opcoes": ["txt:Mata Atlântica", "txt:Caatinga", "txt:Pantanal", "txt:Pampa"], "certa": 0, "reforco": "Isso! A Mata Atlântica é a casa do mico-leão-dourado!"}
+  ]
+ },
+ {
+  "id": "ani-8-02",
+  "categoria": "animais",
+  "perfil": "8",
+  "mecanica": "ligar",
+  "titulo": "Animal e bioma",
+  "figura": "ilu:tuiuiu",
+  "figuraNome": "do tuiuiú",
+  "instrucao": "Ligue cada animal ao bioma onde ele é típico.",
+  "dica": "O boto vive nos rios da Amazônia. O tuiuiú é a ave símbolo do Pantanal.",
+  "revisar": "Associação animal-símbolo ↔ bioma: vários desses animais vivem em mais de um bioma; validar a formulação 'típico de'.",
+  "rodadas": [
+   {"pares": [["ilu:mico", "txt:Mata Atlântica"], ["ilu:lobo", "txt:Cerrado"], ["ilu:boto", "txt:Amazônia"], ["ilu:tuiuiu", "txt:Pantanal"]], "reforco": "Muito bem! Cada animal com seu bioma!"},
+   {"pares": [["ilu:tatu", "txt:Caatinga"], ["ilu:boto", "txt:Amazônia"], ["ilu:mico", "txt:Mata Atlântica"]], "reforco": "Muito bem! O tatu-bola é típico da Caatinga!"}
+  ]
+ },
+ {
+  "id": "ani-8-03",
+  "categoria": "animais",
+  "perfil": "8",
+  "mecanica": "classificar",
+  "titulo": "Amazônia ou Caatinga?",
+  "figura": "emoji:🌵",
+  "figuraNome": "do cacto",
+  "instrucao": "Arraste cada cartão para o bioma certo: Amazônia ou Caatinga.",
+  "dica": "A Amazônia é úmida, com muita chuva e floresta fechada. A Caatinga é seca, com cactos.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "txt:Amazônia", "nome": "Amazônia"}, {"v": "txt:Caatinga", "nome": "Caatinga"}], "itens": [{"v": "emoji:🌵", "nome": "cacto, como o mandacaru", "legenda": "cacto", "g": 1}, {"v": "emoji:🌧️", "nome": "muita chuva", "legenda": "muita chuva", "g": 0}, {"v": "emoji:☀️", "nome": "seca longa", "legenda": "seca longa", "g": 1}, {"v": "ilu:boto", "nome": "boto-cor-de-rosa", "legenda": "boto", "g": 0}, {"v": "emoji:🌳", "nome": "floresta alta e fechada", "legenda": "floresta fechada", "g": 0}, {"v": "ilu:tatu", "nome": "tatu-bola", "legenda": "tatu-bola", "g": 1}], "reforco": "Muito bem! Você conhece os biomas!"}
+  ]
+ },
+ {
+  "id": "ani-8-04",
+  "categoria": "animais",
+  "perfil": "8",
+  "mecanica": "sequencia",
+  "titulo": "Cadeia alimentar",
+  "figura": "emoji:🌱",
+  "figuraNome": "da plantinha",
+  "instrucao": "Cada seta mostra quem é comido por quem. Toque em quem completa a cadeia alimentar.",
+  "dica": "A cadeia começa numa planta. Depois vem quem come a planta e, no fim, quem come esse animal.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "O capim é comido pela zebra. E a zebra é comida por quem?", "itens": [{"v": "emoji:🌿", "nome": "capim"}, {"v": "emoji:🦓", "nome": "zebra"}, "?"], "sep": "→", "opcoes": [{"v": "emoji:🦁", "nome": "leão"}, {"v": "emoji:🌸", "nome": "flor"}, {"v": "emoji:🐰", "nome": "coelho"}], "certa": 0, "reforco": "Isso! Capim, zebra, leão!"},
+   {"fala": "A plantinha é comida pelo rato, o rato pela cobra. E a cobra?", "itens": [{"v": "emoji:🌱", "nome": "plantinha"}, {"v": "emoji:🐭", "nome": "rato"}, {"v": "emoji:🐍", "nome": "cobra"}, "?"], "sep": "→", "opcoes": [{"v": "emoji:🌸", "nome": "flor"}, {"v": "emoji:🦅", "nome": "águia"}, {"v": "emoji:🐄", "nome": "vaca"}], "certa": 1, "reforco": "Isso! Algumas águias caçam cobras!"},
+   {"fala": "Quem come o capim e é comido pelo leão?", "itens": [{"v": "emoji:🌿", "nome": "capim"}, "?", {"v": "emoji:🦁", "nome": "leão"}], "sep": "→", "opcoes": [{"v": "emoji:🐟", "nome": "peixe"}, {"v": "emoji:🦅", "nome": "águia"}, {"v": "emoji:🦓", "nome": "zebra"}], "certa": 2, "reforco": "Isso! A zebra come capim e é caçada pelo leão!"},
+   {"fala": "As folhas são comidas pela girafa. E a girafa pode ser caçada por quem?", "itens": [{"v": "emoji:🍃", "nome": "folhas"}, {"v": "emoji:🦒", "nome": "girafa"}, "?"], "sep": "→", "opcoes": [{"v": "emoji:🐰", "nome": "coelho"}, {"v": "emoji:🦁", "nome": "leão"}, {"v": "emoji:🐝", "nome": "abelha"}], "certa": 1, "reforco": "Isso! Folhas, girafa, leão!"}
+  ]
+ },
+ {
+  "id": "ani-8-05",
+  "categoria": "animais",
+  "perfil": "8",
+  "mecanica": "classificar",
+  "titulo": "Produtores e consumidores",
+  "figura": "emoji:🌻",
+  "figuraNome": "do girassol",
+  "instrucao": "Arraste as plantas para o cesto dos produtores e os animais para o cesto dos consumidores.",
+  "dica": "As plantas produzem o próprio alimento com a luz do sol. Os animais precisam comer outros seres vivos.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "emoji:🌱", "nome": "produtores", "legenda": "produtores"}, {"v": "emoji:🐾", "nome": "consumidores", "legenda": "consumidores"}], "itens": [{"v": "emoji:🌻", "nome": "girassol", "g": 0}, {"v": "emoji:🌳", "nome": "árvore", "g": 0}, {"v": "emoji:🌿", "nome": "capim", "g": 0}, {"v": "emoji:🐄", "nome": "vaca", "g": 1}, {"v": "emoji:🦁", "nome": "leão", "g": 1}, {"v": "emoji:🐝", "nome": "abelha", "g": 1}], "reforco": "Muito bem! As plantas são produtoras, os animais são consumidores!"}
+  ]
+ },
+ {
+  "id": "ani-8-06",
+  "categoria": "animais",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Espécies ameaçadas",
+  "figura": "ilu:mico",
+  "figuraNome": "do mico-leão-dourado",
+  "instrucao": "Toque no animal que está ameaçado de extinção.",
+  "dica": "Animais ameaçados são os que correm risco de desaparecer da natureza.",
+  "revisar": "Situação de ameaça muda com o tempo: conferir na lista nacional vigente (MMA/ICMBio) e na Lista Vermelha da IUCN antes de publicar.",
+  "rodadas": [
+   {"fala": "Qual destes animais está ameaçado de extinção?", "opcoes": [{"v": "ilu:mico", "nome": "mico-leão-dourado"}, {"v": "ilu:capivara", "nome": "capivara"}, {"v": "emoji:🐔", "nome": "galinha"}], "certa": 0, "reforco": "Isso! O mico-leão-dourado está ameaçado porque a Mata Atlântica foi muito desmatada."},
+   {"fala": "Qual destes animais está ameaçado de extinção?", "opcoes": [{"v": "emoji:🐄", "nome": "vaca"}, {"v": "ilu:tamandua", "nome": "tamanduá-bandeira"}, {"v": "ilu:capivara", "nome": "capivara"}], "certa": 1, "reforco": "Isso! O tamanduá-bandeira está ameaçado de extinção."},
+   {"fala": "Qual destes animais está ameaçado de extinção?", "opcoes": [{"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🐱", "nome": "gato"}, {"v": "ilu:boto", "nome": "boto-cor-de-rosa"}], "certa": 2, "reforco": "Isso! O boto-cor-de-rosa está ameaçado de extinção."},
+   {"fala": "Qual destes animais está ameaçado de extinção?", "opcoes": [{"v": "ilu:tatu", "nome": "tatu-bola"}, {"v": "emoji:🐷", "nome": "porco"}, {"v": "emoji:🐑", "nome": "ovelha"}], "certa": 0, "reforco": "Isso! O tatu-bola está ameaçado de extinção."}
+  ]
+ },
+ {
+  "id": "ani-8-07",
+  "categoria": "animais",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Proteger os animais",
+  "figura": "ilu:lobo",
+  "figuraNome": "do lobo-guará",
+  "instrucao": "Leia a pergunta, escute e toque na melhor resposta.",
+  "dica": "Pense no que ajuda os animais a viver bem na natureza.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "O que mais ameaça o mico-leão-dourado?", "opcoes": ["txt:a destruição da floresta", "txt:o frio da neve", "txt:a falta de praias"], "certa": 0, "reforco": "Isso! Sem a floresta, o mico perde sua casa e seu alimento."},
+   {"fala": "Como podemos ajudar os animais ameaçados?", "opcoes": ["txt:levar o animal para casa", "txt:proteger as florestas e os rios", "txt:jogar lixo no rio"], "certa": 1, "reforco": "Isso! Proteger o lugar onde eles vivem é a melhor ajuda."},
+   {"fala": "Onde um animal silvestre deve viver?", "opcoes": ["txt:numa gaiola em casa", "txt:dentro de uma caixa", "txt:na natureza, no seu habitat"], "certa": 2, "reforco": "Isso! Animal silvestre vive na natureza."},
+   {"fala": "O que acontece com os animais quando uma floresta é derrubada?", "opcoes": ["txt:perdem a casa e o alimento", "txt:ganham mais comida", "txt:ficam mais protegidos"], "certa": 0, "reforco": "Isso! Por isso é tão importante cuidar das florestas."}
+  ]
+ },
+ {
+  "id": "ani-8-08",
+  "categoria": "animais",
+  "perfil": "8",
+  "mecanica": "programar",
+  "titulo": "Tartaruga até o mar",
+  "figura": "emoji:🌊",
+  "figuraNome": "da onda",
+  "instrucao": "Monte o caminho com poucas setas. Toque num bloco para ele repetir mais vezes. Depois toque no botão verde.",
+  "dica": "Em vez de colocar a mesma seta várias vezes, coloque uma só e toque nela para repetir.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Ajude a tartaruga a chegar ao mar. Você só tem três blocos: use a repetição!", "grade": [5, 4], "inicio": [0, 0], "objetivo": [4, 3], "obstaculos": [[1, 1], [2, 1], [3, 2]], "personagem": "emoji:🐢", "alvo": "ilu:agua", "max": 3, "repetir": true, "reforco": "Isso! A tartaruga chegou ao mar!"},
+   {"fala": "Outro caminho até o mar. Use a repetição!", "grade": [5, 4], "inicio": [0, 3], "objetivo": [4, 0], "obstaculos": [[0, 1], [1, 1], [3, 3], [3, 2]], "personagem": "emoji:🐢", "alvo": "ilu:agua", "max": 3, "repetir": true, "reforco": "Isso! Você programou com repetição!"},
+   {"fala": "Agora um caminho mais comprido, com cinco blocos.", "grade": [5, 5], "inicio": [0, 0], "objetivo": [4, 4], "obstaculos": [[1, 0], [1, 1], [1, 2], [3, 4], [3, 3], [3, 2]], "personagem": "emoji:🐢", "alvo": "ilu:agua", "max": 5, "repetir": true, "reforco": "Isso! Que programadora, que programador!"}
+  ]
+ },
+ {
+  "id": "ani-8-09",
+  "categoria": "animais",
+  "perfil": "8",
+  "mecanica": "memoria",
+  "titulo": "Memória dos biomas",
+  "figura": "ilu:tatu",
+  "figuraNome": "do tatu-bola",
+  "instrucao": "Vire duas cartas. Encontre o animal e o bioma onde ele é típico.",
+  "dica": "Lembre: boto na Amazônia, tuiuiú no Pantanal, lobo-guará no Cerrado, tatu-bola na Caatinga e mico-leão-dourado na Mata Atlântica.",
+  "revisar": "Mesma associação animal ↔ bioma da atividade Animal e bioma; validar.",
+  "rodadas": [
+   {"pares": [["ilu:mico", "txt:Mata Atlântica"], ["ilu:lobo", "txt:Cerrado"], ["ilu:boto", "txt:Amazônia"], ["ilu:tuiuiu", "txt:Pantanal"], ["ilu:tatu", "txt:Caatinga"]], "reforco": "Você achou todos os pares!"}
+  ]
+ },
+ {
+  "id": "ani-8-10",
+  "categoria": "animais",
+  "perfil": "8",
+  "mecanica": "montar",
+  "titulo": "Nomes da fauna",
+  "figura": "ilu:tamandua",
+  "figuraNome": "do tamanduá-bandeira",
+  "instrucao": "Toque nas sílabas na ordem certa para escrever o nome do animal.",
+  "dica": "Fale o nome devagar, sílaba por sílaba.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Escreva tamanduá.", "imagem": "ilu:tamandua", "palavra": "tamanduá", "alvo": ["TA", "MAN", "DU", "Á"], "extras": ["TO"], "reforco": "Isso! Tamanduá!"},
+   {"fala": "Escreva tuiuiú.", "imagem": "ilu:tuiuiu", "palavra": "tuiuiú", "alvo": ["TUI", "UI", "Ú"], "extras": ["TU"], "reforco": "Isso! Tuiuiú!"},
+   {"fala": "Escreva lobo-guará.", "imagem": "ilu:lobo", "palavra": "lobo-guará", "alvo": ["LO", "BO", "GUA", "RÁ"], "extras": ["GA"], "reforco": "Isso! Lobo-guará!"},
+   {"fala": "Escreva capivara.", "imagem": "ilu:capivara", "palavra": "capivara", "alvo": ["CA", "PI", "VA", "RA"], "extras": ["BA"], "reforco": "Isso! Capivara!"}
+  ]
+ }
+]

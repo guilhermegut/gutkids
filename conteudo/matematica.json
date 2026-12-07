@@ -1,0 +1,536 @@
+[
+ {
+  "id": "mat-45-01",
+  "categoria": "matematica",
+  "perfil": "4-5",
+  "mecanica": "contar",
+  "titulo": "Conte as frutas",
+  "figura": "emoji:🍎",
+  "figuraNome": "da maçã",
+  "instrucao": "Toque em cada figura para contar. Depois toque no número certo.",
+  "dica": "Toque em uma figura de cada vez e conte junto comigo.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quantas maçãs tem aqui? Toque em cada uma para contar.", "grupos": [{"v": "emoji:🍎", "n": 3}], "opcoes": [2, 3, 4], "certa": 3, "reforco": "Isso! Três maçãs!"},
+   {"fala": "Quantos morangos tem aqui? Toque em cada um para contar.", "grupos": [{"v": "emoji:🍓", "n": 5}], "opcoes": [4, 5, 6], "certa": 5, "reforco": "Isso! Cinco morangos!"},
+   {"fala": "Quantos peixes tem aqui? Toque em cada um para contar.", "grupos": [{"v": "emoji:🐟", "n": 2}], "opcoes": [1, 2, 3], "certa": 2, "reforco": "Isso! Dois peixes!"},
+   {"fala": "Quantas estrelas tem aqui? Toque em cada uma para contar.", "grupos": [{"v": "emoji:⭐", "n": 4}], "opcoes": [3, 4, 5], "certa": 4, "reforco": "Isso! Quatro estrelas!"}
+  ]
+ },
+ {
+  "id": "mat-45-02",
+  "categoria": "matematica",
+  "perfil": "4-5",
+  "mecanica": "contar",
+  "titulo": "Conte até dez",
+  "figura": "emoji:🎈",
+  "figuraNome": "do balão",
+  "instrucao": "Toque em cada figura para contar. Depois toque no número certo.",
+  "dica": "Toque em uma figura de cada vez e conte junto comigo.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quantos balões? Toque em cada um para contar.", "grupos": [{"v": "emoji:🎈", "n": 6}], "opcoes": [5, 6, 7], "certa": 6, "reforco": "Isso! Seis balões!"},
+   {"fala": "Quantas joaninhas? Toque em cada uma para contar.", "grupos": [{"v": "emoji:🐞", "n": 8}], "opcoes": [7, 8, 9], "certa": 8, "reforco": "Isso! Oito joaninhas!"},
+   {"fala": "Quantos pintinhos? Toque em cada um para contar.", "grupos": [{"v": "emoji:🐥", "n": 7}], "opcoes": [6, 7, 8], "certa": 7, "reforco": "Isso! Sete pintinhos!"},
+   {"fala": "Quantas flores? Toque em cada uma para contar.", "grupos": [{"v": "emoji:🌸", "n": 10}], "opcoes": [8, 9, 10], "certa": 10, "reforco": "Isso! Dez flores!"}
+  ]
+ },
+ {
+  "id": "mat-45-03",
+  "categoria": "matematica",
+  "perfil": "4-5",
+  "mecanica": "ligar",
+  "titulo": "Número e quantidade",
+  "figura": "emoji:🍓",
+  "figuraNome": "do morango",
+  "instrucao": "Ligue cada número ao grupo que tem essa quantidade. Arraste o dedo do número até o grupo.",
+  "dica": "Conte as figuras de cada grupo.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["num:1", "grupo:🍎:1"], ["num:2", "grupo:🍎:2"], ["num:3", "grupo:🍎:3"]], "reforco": "Muito bem! Um, dois, três!"},
+   {"pares": [["num:4", "grupo:⭐:4"], ["num:5", "grupo:⭐:5"], ["num:2", "grupo:⭐:2"]], "reforco": "Muito bem!"},
+   {"pares": [["num:6", "grupo:🐟:6"], ["num:3", "grupo:🐟:3"], ["num:5", "grupo:🐟:5"]], "reforco": "Muito bem!"}
+  ]
+ },
+ {
+  "id": "mat-45-04",
+  "categoria": "matematica",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Onde tem mais?",
+  "figura": "emoji:🍪",
+  "figuraNome": "do biscoito",
+  "instrucao": "Toque no grupo que tem mais.",
+  "dica": "Conte cada grupo. O que tem mais é o que tem o número maior.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Onde tem mais biscoitos?", "opcoes": [{"v": "grupo:🍪:2", "nome": "2"}, {"v": "grupo:🍪:5", "nome": "5"}], "certa": 1, "reforco": "Isso! Aqui tem mais biscoitos!"},
+   {"fala": "Onde tem mais balões?", "opcoes": [{"v": "grupo:🎈:6", "nome": "6"}, {"v": "grupo:🎈:3", "nome": "3"}], "certa": 0, "reforco": "Isso! Aqui tem mais balões!"},
+   {"fala": "Onde tem mais peixes?", "opcoes": [{"v": "grupo:🐟:4", "nome": "4"}, {"v": "grupo:🐟:1", "nome": "1"}, {"v": "grupo:🐟:2", "nome": "2"}], "certa": 0, "reforco": "Isso! Aqui tem mais peixes!"},
+   {"fala": "Onde tem mais morangos?", "opcoes": [{"v": "grupo:🍓:3", "nome": "3"}, {"v": "grupo:🍓:7", "nome": "7"}, {"v": "grupo:🍓:5", "nome": "5"}], "certa": 1, "reforco": "Isso! Aqui tem mais morangos!"}
+  ]
+ },
+ {
+  "id": "mat-45-05",
+  "categoria": "matematica",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Onde tem menos?",
+  "figura": "emoji:🐞",
+  "figuraNome": "da joaninha",
+  "instrucao": "Toque no grupo que tem menos.",
+  "dica": "Conte cada grupo. O que tem menos é o que tem o número menor.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Onde tem menos maçãs?", "opcoes": [{"v": "grupo:🍎:5", "nome": "5"}, {"v": "grupo:🍎:2", "nome": "2"}], "certa": 1, "reforco": "Isso! Aqui tem menos maçãs!"},
+   {"fala": "Onde tem menos estrelas?", "opcoes": [{"v": "grupo:⭐:1", "nome": "1"}, {"v": "grupo:⭐:4", "nome": "4"}], "certa": 0, "reforco": "Isso! Aqui tem menos estrelas!"},
+   {"fala": "Onde tem menos joaninhas?", "opcoes": [{"v": "grupo:🐞:6", "nome": "6"}, {"v": "grupo:🐞:3", "nome": "3"}, {"v": "grupo:🐞:8", "nome": "8"}], "certa": 1, "reforco": "Isso! Aqui tem menos joaninhas!"},
+   {"fala": "Onde tem menos flores?", "opcoes": [{"v": "grupo:🌸:4", "nome": "4"}, {"v": "grupo:🌸:7", "nome": "7"}, {"v": "grupo:🌸:2", "nome": "2"}], "certa": 2, "reforco": "Isso! Aqui tem menos flores!"}
+  ]
+ },
+ {
+  "id": "mat-45-06",
+  "categoria": "matematica",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "As formas",
+  "figura": "forma:triangulo:vermelho",
+  "figuraNome": "do triângulo",
+  "instrucao": "Escute o nome da forma e toque nela.",
+  "dica": "Olhe os lados e os cantos de cada forma.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque no círculo. O círculo é redondinho.", "opcoes": ["forma:circulo:azul", "forma:quadrado:vermelho", "forma:triangulo:amarelo"], "certa": 0, "reforco": "Isso! Este é o círculo!"},
+   {"fala": "Toque no triângulo. O triângulo tem três lados.", "opcoes": ["forma:quadrado:verde", "forma:triangulo:azul", "forma:circulo:laranja"], "certa": 1, "reforco": "Isso! Este é o triângulo!"},
+   {"fala": "Toque no quadrado. O quadrado tem quatro lados iguais.", "opcoes": ["forma:triangulo:roxo", "forma:circulo:vermelho", "forma:quadrado:amarelo"], "certa": 2, "reforco": "Isso! Este é o quadrado!"},
+   {"fala": "Toque no retângulo. Ele tem quatro lados: dois compridos e dois curtos.", "opcoes": ["forma:retangulo:verde", "forma:quadrado:azul", "forma:circulo:rosa"], "certa": 0, "reforco": "Isso! Este é o retângulo!"}
+  ]
+ },
+ {
+  "id": "mat-45-07",
+  "categoria": "matematica",
+  "perfil": "4-5",
+  "mecanica": "classificar",
+  "titulo": "Separe as formas",
+  "figura": "forma:circulo:azul",
+  "figuraNome": "do círculo",
+  "instrucao": "Arraste cada forma para o cesto da forma igual. A cor e o tamanho não importam.",
+  "dica": "Olhe só o formato: é redondo ou tem pontas?",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "forma:circulo:#9AA3B5", "nome": "círculos"}, {"v": "forma:triangulo:#9AA3B5", "nome": "triângulos"}], "itens": [{"v": "forma:circulo:vermelho", "g": 0}, {"v": "forma:circulo:azul:p", "g": 0}, {"v": "forma:circulo:amarelo", "g": 0}, {"v": "forma:triangulo:verde", "g": 1}, {"v": "forma:triangulo:roxo:p", "g": 1}, {"v": "forma:triangulo:laranja", "g": 1}], "reforco": "Muito bem! Círculos aqui, triângulos ali!"},
+   {"grupos": [{"v": "forma:quadrado:#9AA3B5", "nome": "quadrados"}, {"v": "forma:circulo:#9AA3B5", "nome": "círculos"}], "itens": [{"v": "forma:quadrado:azul", "g": 0}, {"v": "forma:quadrado:rosa:p", "g": 0}, {"v": "forma:quadrado:verde", "g": 0}, {"v": "forma:circulo:laranja:p", "g": 1}, {"v": "forma:circulo:roxo", "g": 1}, {"v": "forma:circulo:verde", "g": 1}], "reforco": "Muito bem! Quadrados aqui, círculos ali!"}
+  ]
+ },
+ {
+  "id": "mat-45-08",
+  "categoria": "matematica",
+  "perfil": "4-5",
+  "mecanica": "memoria",
+  "titulo": "Memória dos números",
+  "figura": "emoji:⭐",
+  "figuraNome": "da estrela",
+  "instrucao": "Vire duas cartas. Encontre o número e o grupo com a mesma quantidade.",
+  "dica": "Conte as figuras da carta e lembre onde estava o número.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["num:2", "grupo:🐞:2"], ["num:4", "grupo:🐞:4"], ["num:5", "grupo:🐞:5"]], "reforco": "Você achou todos os pares!"},
+   {"pares": [["num:1", "grupo:⭐:1"], ["num:3", "grupo:⭐:3"], ["num:6", "grupo:⭐:6"]], "reforco": "Você achou todos os pares!"}
+  ]
+ },
+ {
+  "id": "mat-45-09",
+  "categoria": "matematica",
+  "perfil": "4-5",
+  "mecanica": "tracar",
+  "titulo": "Traçar números",
+  "figura": "emoji:🖍️",
+  "figuraNome": "do giz de cera",
+  "instrucao": "Trace o número com o dedo. Comece na bolinha verde e siga a setinha.",
+  "dica": "Coloque o dedo na bolinha verde e vá devagar pelo caminho de pontinhos.",
+  "revisar": "Ordem e sentido dos traços dos números seguem um modelo comum de letra bastão; validar com a proposta da escola.",
+  "rodadas": [
+   {"fala": "Trace o número um.", "forma": "1", "imagem": {"v": "grupo:🍎:1", "nome": "um"}, "palavra": "um", "reforco": "Isso! Número um!"},
+   {"fala": "Trace o número dois.", "forma": "2", "imagem": {"v": "grupo:🍎:2", "nome": "dois"}, "palavra": "dois", "reforco": "Isso! Número dois!"},
+   {"fala": "Trace o número três.", "forma": "3", "imagem": {"v": "grupo:🍎:3", "nome": "três"}, "palavra": "três", "reforco": "Isso! Número três!"},
+   {"fala": "Trace o número quatro.", "forma": "4", "imagem": {"v": "grupo:🍎:4", "nome": "quatro"}, "palavra": "quatro", "reforco": "Isso! Número quatro!"},
+   {"fala": "Trace o número cinco.", "forma": "5", "imagem": {"v": "grupo:🍎:5", "nome": "cinco"}, "palavra": "cinco", "reforco": "Isso! Número cinco!"}
+  ]
+ },
+ {
+  "id": "mat-45-10",
+  "categoria": "matematica",
+  "perfil": "4-5",
+  "mecanica": "sequencia",
+  "titulo": "Que número vem?",
+  "figura": "emoji:🪜",
+  "figuraNome": "da escada",
+  "instrucao": "Escute os números e toque no que está faltando.",
+  "dica": "Conte em voz alta desde o começo da fila.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Um, dois, três... Qual número vem agora?", "itens": ["num:1", "num:2", "num:3", "?"], "opcoes": ["num:4", "num:6", "num:2"], "certa": 0, "reforco": "Isso! Depois do três vem o quatro!"},
+   {"fala": "Quatro, cinco... qual número falta antes do sete?", "itens": ["num:4", "num:5", "?", "num:7"], "opcoes": ["num:6", "num:3", "num:8"], "certa": 0, "reforco": "Isso! Quatro, cinco, seis, sete!"},
+   {"fala": "Sete, oito, nove... Qual número vem agora?", "itens": ["num:7", "num:8", "num:9", "?"], "opcoes": ["num:10", "num:5", "num:1"], "certa": 0, "reforco": "Isso! Depois do nove vem o dez!"},
+   {"fala": "Dois... qual número vem antes do quatro?", "itens": ["num:2", "?", "num:4", "num:5"], "opcoes": ["num:3", "num:7", "num:1"], "certa": 0, "reforco": "Isso! Dois, três, quatro, cinco!"}
+  ]
+ },
+ {
+  "id": "mat-67-01",
+  "categoria": "matematica",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Dezenas e unidades",
+  "figura": "emoji:🧮",
+  "figuraNome": "do ábaco",
+  "instrucao": "Cada barra vale dez. Cada cubinho vale um. Toque no número que está representado.",
+  "dica": "Conte as barras de dez em dez e depois some os cubinhos.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Duas barras e três cubinhos. Que número é?", "estimulo": ["dezena:2:3"], "opcoes": ["num:23", "num:32", "num:5", "num:20"], "certa": 0, "reforco": "Isso! Duas dezenas e três unidades: vinte e três!"},
+   {"fala": "Quatro barras e um cubinho. Que número é?", "estimulo": ["dezena:4:1"], "opcoes": ["num:41", "num:14", "num:5", "num:40"], "certa": 0, "reforco": "Isso! Quarenta e um!"},
+   {"fala": "Três barras e seis cubinhos. Que número é?", "estimulo": ["dezena:3:6"], "opcoes": ["num:36", "num:63", "num:9", "num:30"], "certa": 0, "reforco": "Isso! Trinta e seis!"},
+   {"fala": "Cinco barras e nenhum cubinho. Que número é?", "estimulo": ["dezena:5:0"], "opcoes": ["num:50", "num:5", "num:55", "num:15"], "certa": 0, "reforco": "Isso! Cinquenta!"},
+   {"fala": "Uma barra e sete cubinhos. Que número é?", "estimulo": ["dezena:1:7"], "opcoes": ["num:17", "num:71", "num:8", "num:10"], "certa": 0, "reforco": "Isso! Dezessete!"}
+  ]
+ },
+ {
+  "id": "mat-67-02",
+  "categoria": "matematica",
+  "perfil": "6-7",
+  "mecanica": "sequencia",
+  "titulo": "Sequências até 100",
+  "figura": "emoji:🚂",
+  "figuraNome": "da locomotiva",
+  "instrucao": "Descubra a regra da sequência e toque no número que falta.",
+  "dica": "Veja quanto aumenta de um número para o outro.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Dez, vinte, trinta... qual vem agora?", "itens": ["num:10", "num:20", "num:30", "?"], "opcoes": ["num:40", "num:31", "num:50", "num:35"], "certa": 0, "reforco": "Isso! De dez em dez: quarenta!"},
+   {"fala": "Quarenta e cinco, quarenta e seis, quarenta e sete... qual vem agora?", "itens": ["num:45", "num:46", "num:47", "?"], "opcoes": ["num:48", "num:50", "num:57", "num:44"], "certa": 0, "reforco": "Isso! Quarenta e oito!"},
+   {"fala": "Qual número falta antes do setenta?", "itens": ["?", "num:70", "num:80", "num:90"], "opcoes": ["num:60", "num:50", "num:69", "num:100"], "certa": 0, "reforco": "Isso! Sessenta, setenta, oitenta, noventa!"},
+   {"fala": "Noventa e cinco, noventa e seis... qual número falta?", "itens": ["num:95", "num:96", "?", "num:98"], "opcoes": ["num:97", "num:99", "num:87", "num:94"], "certa": 0, "reforco": "Isso! Noventa e sete!"},
+   {"fala": "Dois, quatro, seis... qual vem agora?", "itens": ["num:2", "num:4", "num:6", "?"], "opcoes": ["num:8", "num:7", "num:10", "num:9"], "certa": 0, "reforco": "Isso! De dois em dois: oito!"}
+  ]
+ },
+ {
+  "id": "mat-67-03",
+  "categoria": "matematica",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Maior e menor",
+  "figura": "emoji:🦒",
+  "figuraNome": "da girafa",
+  "instrucao": "Compare os números e toque no que eu pedir.",
+  "dica": "Olhe primeiro as dezenas, o número da esquerda.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque no maior número.", "opcoes": ["num:38", "num:83", "num:29", "num:61"], "certa": 1, "reforco": "Isso! Oitenta e três é o maior!"},
+   {"fala": "Toque no menor número.", "opcoes": ["num:54", "num:45", "num:70", "num:49"], "certa": 1, "reforco": "Isso! Quarenta e cinco é o menor!"},
+   {"fala": "Toque no maior número.", "opcoes": ["num:19", "num:91", "num:90", "num:99"], "certa": 3, "reforco": "Isso! Noventa e nove é o maior!"},
+   {"fala": "Toque no menor número.", "opcoes": ["num:12", "num:21", "num:20", "num:30"], "certa": 0, "reforco": "Isso! Doze é o menor!"}
+  ]
+ },
+ {
+  "id": "mat-67-04",
+  "categoria": "matematica",
+  "perfil": "6-7",
+  "mecanica": "contar",
+  "titulo": "Junte e conte",
+  "figura": "emoji:🧺",
+  "figuraNome": "da cesta",
+  "instrucao": "Junte os dois grupos e conte quantos ficam ao todo.",
+  "dica": "Conte o primeiro grupo e continue contando no segundo.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Três maçãs mais duas maçãs. Quantas ao todo?", "grupos": [{"v": "emoji:🍎", "n": 3}, {"v": "emoji:🍎", "n": 2}], "sinal": "+", "opcoes": [4, 5, 6], "certa": 5, "reforco": "Isso! Três mais dois é igual a cinco!"},
+   {"fala": "Quatro peixes mais quatro peixes. Quantos ao todo?", "grupos": [{"v": "emoji:🐟", "n": 4}, {"v": "emoji:🐟", "n": 4}], "sinal": "+", "opcoes": [7, 8, 9], "certa": 8, "reforco": "Isso! Quatro mais quatro é igual a oito!"},
+   {"fala": "Seis estrelas mais três estrelas. Quantas ao todo?", "grupos": [{"v": "emoji:⭐", "n": 6}, {"v": "emoji:⭐", "n": 3}], "sinal": "+", "opcoes": [8, 9, 10], "certa": 9, "reforco": "Isso! Seis mais três é igual a nove!"},
+   {"fala": "Cinco balões mais sete balões. Quantos ao todo?", "grupos": [{"v": "emoji:🎈", "n": 5}, {"v": "emoji:🎈", "n": 7}], "sinal": "+", "opcoes": [11, 12, 13], "certa": 12, "reforco": "Isso! Cinco mais sete é igual a doze!"}
+  ]
+ },
+ {
+  "id": "mat-67-05",
+  "categoria": "matematica",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Adição até 20",
+  "figura": "emoji:➕",
+  "figuraNome": "do sinal de mais",
+  "instrucao": "Resolva a conta e toque no resultado.",
+  "dica": "Comece pelo número maior e conte para a frente nos dedos.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quanto é oito mais cinco?", "estimulo": ["txt:8 + 5"], "opcoes": ["num:13", "num:12", "num:3", "num:14"], "certa": 0, "reforco": "Isso! Oito mais cinco é igual a treze!"},
+   {"fala": "Quanto é nove mais seis?", "estimulo": ["txt:9 + 6"], "opcoes": ["num:15", "num:14", "num:3", "num:16"], "certa": 0, "reforco": "Isso! Nove mais seis é igual a quinze!"},
+   {"fala": "Quanto é sete mais sete?", "estimulo": ["txt:7 + 7"], "opcoes": ["num:14", "num:13", "num:15", "num:12"], "certa": 0, "reforco": "Isso! Sete mais sete é igual a catorze!"},
+   {"fala": "Quanto é doze mais quatro?", "estimulo": ["txt:12 + 4"], "opcoes": ["num:16", "num:8", "num:15", "num:17"], "certa": 0, "reforco": "Isso! Doze mais quatro é igual a dezesseis!"},
+   {"fala": "Quanto é onze mais oito?", "estimulo": ["txt:11 + 8"], "opcoes": ["num:19", "num:18", "num:3", "num:20"], "certa": 0, "reforco": "Isso! Onze mais oito é igual a dezenove!"}
+  ]
+ },
+ {
+  "id": "mat-67-06",
+  "categoria": "matematica",
+  "perfil": "6-7",
+  "mecanica": "contar",
+  "titulo": "Tire e conte",
+  "figura": "emoji:🍩",
+  "figuraNome": "da rosquinha",
+  "instrucao": "Algumas figuras saíram: elas estão riscadas. Conte quantas sobraram.",
+  "dica": "Não conte as figuras riscadas.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Havia sete biscoitos e três foram comidos. Quantos sobraram?", "grupos": [{"v": "emoji:🍪", "n": 7, "saem": 3}], "opcoes": [3, 4, 5], "certa": 4, "reforco": "Isso! Sete menos três é igual a quatro!"},
+   {"fala": "Havia nove balões e quatro voaram. Quantos sobraram?", "grupos": [{"v": "emoji:🎈", "n": 9, "saem": 4}], "opcoes": [4, 5, 6], "certa": 5, "reforco": "Isso! Nove menos quatro é igual a cinco!"},
+   {"fala": "Havia seis peixes e dois nadaram para longe. Quantos sobraram?", "grupos": [{"v": "emoji:🐟", "n": 6, "saem": 2}], "opcoes": [3, 4, 8], "certa": 4, "reforco": "Isso! Seis menos dois é igual a quatro!"},
+   {"fala": "Havia dez morangos e cinco foram comidos. Quantos sobraram?", "grupos": [{"v": "emoji:🍓", "n": 10, "saem": 5}], "opcoes": [5, 6, 15], "certa": 5, "reforco": "Isso! Dez menos cinco é igual a cinco!"}
+  ]
+ },
+ {
+  "id": "mat-67-07",
+  "categoria": "matematica",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Subtração até 20",
+  "figura": "emoji:➖",
+  "figuraNome": "do sinal de menos",
+  "instrucao": "Resolva a conta e toque no resultado.",
+  "dica": "Comece no número maior e conte para trás.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quanto é quinze menos seis?", "estimulo": ["txt:15 − 6"], "opcoes": ["num:9", "num:11", "num:21", "num:8"], "certa": 0, "reforco": "Isso! Quinze menos seis é igual a nove!"},
+   {"fala": "Quanto é doze menos cinco?", "estimulo": ["txt:12 − 5"], "opcoes": ["num:7", "num:8", "num:17", "num:6"], "certa": 0, "reforco": "Isso! Doze menos cinco é igual a sete!"},
+   {"fala": "Quanto é dezoito menos nove?", "estimulo": ["txt:18 − 9"], "opcoes": ["num:9", "num:8", "num:10", "num:27"], "certa": 0, "reforco": "Isso! Dezoito menos nove é igual a nove!"},
+   {"fala": "Quanto é vinte menos sete?", "estimulo": ["txt:20 − 7"], "opcoes": ["num:13", "num:12", "num:27", "num:14"], "certa": 0, "reforco": "Isso! Vinte menos sete é igual a treze!"},
+   {"fala": "Quanto é catorze menos oito?", "estimulo": ["txt:14 − 8"], "opcoes": ["num:6", "num:7", "num:22", "num:5"], "certa": 0, "reforco": "Isso! Catorze menos oito é igual a seis!"}
+  ]
+ },
+ {
+  "id": "mat-67-08",
+  "categoria": "matematica",
+  "perfil": "6-7",
+  "mecanica": "ligar",
+  "titulo": "Conta e resultado",
+  "figura": "emoji:🧩",
+  "figuraNome": "do quebra-cabeça",
+  "instrucao": "Ligue cada conta ao seu resultado.",
+  "dica": "Resolva uma conta de cada vez. Toque na conta para ouvir.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:6 + 4", "num:10"], ["txt:9 + 3", "num:12"], ["txt:13 − 5", "num:8"], ["txt:20 − 7", "num:13"]], "reforco": "Muito bem! Todas certas!"},
+   {"pares": [["txt:5 + 6", "num:11"], ["txt:8 + 8", "num:16"], ["txt:17 − 3", "num:14"], ["txt:10 − 4", "num:6"]], "reforco": "Muito bem! Todas certas!"}
+  ]
+ },
+ {
+  "id": "mat-67-09",
+  "categoria": "matematica",
+  "perfil": "6-7",
+  "mecanica": "memoria",
+  "titulo": "Memória das somas",
+  "figura": "emoji:🎲",
+  "figuraNome": "do dado",
+  "instrucao": "Vire duas cartas. Encontre a conta e o resultado que combinam.",
+  "dica": "Resolva a conta da carta e lembre onde estava o resultado.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:5 + 5", "num:10"], ["txt:3 + 4", "num:7"], ["txt:9 + 2", "num:11"], ["txt:6 + 6", "num:12"]], "reforco": "Você achou todos os pares!"},
+   {"pares": [["txt:10 + 5", "num:15"], ["txt:8 + 1", "num:9"], ["txt:7 + 6", "num:13"], ["txt:4 + 4", "num:8"]], "reforco": "Você achou todos os pares!"}
+  ]
+ },
+ {
+  "id": "mat-67-10",
+  "categoria": "matematica",
+  "perfil": "6-7",
+  "mecanica": "montar",
+  "titulo": "Monte o número",
+  "figura": "emoji:🧱",
+  "figuraNome": "do tijolo",
+  "instrucao": "Escute o número e toque nos algarismos na ordem certa.",
+  "dica": "Primeiro vem o algarismo das dezenas, depois o das unidades.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Monte o número vinte e três.", "imagem": "dezena:2:3", "palavra": "vinte e três", "alvo": ["2", "3"], "extras": ["5"], "reforco": "Isso! Vinte e três!"},
+   {"fala": "Monte o número quarenta e sete.", "imagem": "dezena:4:7", "palavra": "quarenta e sete", "alvo": ["4", "7"], "extras": ["1"], "reforco": "Isso! Quarenta e sete!"},
+   {"fala": "Monte o número sessenta.", "imagem": "dezena:6:0", "palavra": "sessenta", "alvo": ["6", "0"], "extras": ["9"], "reforco": "Isso! Sessenta!"},
+   {"fala": "Monte o número oitenta e um.", "imagem": "dezena:8:1", "palavra": "oitenta e um", "alvo": ["8", "1"], "extras": ["3"], "reforco": "Isso! Oitenta e um!"},
+   {"fala": "Monte o número quinze.", "imagem": "dezena:1:5", "palavra": "quinze", "alvo": ["1", "5"], "extras": ["2"], "reforco": "Isso! Quinze!"}
+  ]
+ },
+ {
+  "id": "mat-8-01",
+  "categoria": "matematica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Adição com reagrupamento",
+  "figura": "emoji:🎒",
+  "figuraNome": "da mochila",
+  "instrucao": "Resolva a conta e toque no resultado.",
+  "dica": "Some primeiro as unidades. Se passar de nove, troque dez unidades por uma dezena.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quanto é vinte e sete mais quinze?", "estimulo": ["txt:27 + 15"], "opcoes": ["num:42", "num:32", "num:312", "num:41"], "certa": 0, "reforco": "Isso! Sete mais cinco dá doze: fica dois e vai uma dezena. Quarenta e dois!"},
+   {"fala": "Quanto é trinta e oito mais vinte e quatro?", "estimulo": ["txt:38 + 24"], "opcoes": ["num:62", "num:52", "num:512", "num:63"], "certa": 0, "reforco": "Isso! Sessenta e dois!"},
+   {"fala": "Quanto é quarenta e seis mais trinta e sete?", "estimulo": ["txt:46 + 37"], "opcoes": ["num:83", "num:73", "num:713", "num:84"], "certa": 0, "reforco": "Isso! Oitenta e três!"},
+   {"fala": "Quanto é dezenove mais vinte e seis?", "estimulo": ["txt:19 + 26"], "opcoes": ["num:45", "num:35", "num:315", "num:44"], "certa": 0, "reforco": "Isso! Quarenta e cinco!"},
+   {"fala": "Quanto é cinquenta e oito mais trinta e cinco?", "estimulo": ["txt:58 + 35"], "opcoes": ["num:93", "num:83", "num:813", "num:92"], "certa": 0, "reforco": "Isso! Noventa e três!"}
+  ]
+ },
+ {
+  "id": "mat-8-02",
+  "categoria": "matematica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Troque dez por uma dezena",
+  "figura": "emoji:🍍",
+  "figuraNome": "do abacaxi",
+  "instrucao": "Cada barra vale dez e cada cubinho vale um. Junte dez cubinhos numa barra e descubra o número.",
+  "dica": "Conte os cubinhos: dez deles formam mais uma barra.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Uma barra e catorze cubinhos. Que número é?", "estimulo": ["dezena:1:14"], "opcoes": ["num:24", "num:114", "num:15", "num:25"], "certa": 0, "reforco": "Isso! Dez cubinhos viram uma barra: duas barras e quatro cubinhos, vinte e quatro!"},
+   {"fala": "Duas barras e doze cubinhos. Que número é?", "estimulo": ["dezena:2:12"], "opcoes": ["num:32", "num:212", "num:14", "num:22"], "certa": 0, "reforco": "Isso! Trinta e dois!"},
+   {"fala": "Três barras e quinze cubinhos. Que número é?", "estimulo": ["dezena:3:15"], "opcoes": ["num:45", "num:315", "num:18", "num:35"], "certa": 0, "reforco": "Isso! Quarenta e cinco!"},
+   {"fala": "Nenhuma barra e treze cubinhos. Que número é?", "estimulo": ["dezena:0:13"], "opcoes": ["num:13", "num:3", "num:103", "num:31"], "certa": 0, "reforco": "Isso! Treze: uma dezena e três unidades!"}
+  ]
+ },
+ {
+  "id": "mat-8-03",
+  "categoria": "matematica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Subtração com reagrupamento",
+  "figura": "emoji:🍉",
+  "figuraNome": "da melancia",
+  "instrucao": "Resolva a conta e toque no resultado.",
+  "dica": "Se a unidade de cima for menor, pegue emprestada uma dezena: ela vira dez unidades.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Quanto é quarenta e dois menos dezessete?", "estimulo": ["txt:42 − 17"], "opcoes": ["num:25", "num:35", "num:29", "num:15"], "certa": 0, "reforco": "Isso! Vinte e cinco!"},
+   {"fala": "Quanto é cinquenta menos vinte e três?", "estimulo": ["txt:50 − 23"], "opcoes": ["num:27", "num:33", "num:37", "num:23"], "certa": 0, "reforco": "Isso! Vinte e sete!"},
+   {"fala": "Quanto é sessenta e três menos vinte e oito?", "estimulo": ["txt:63 − 28"], "opcoes": ["num:35", "num:45", "num:41", "num:25"], "certa": 0, "reforco": "Isso! Trinta e cinco!"},
+   {"fala": "Quanto é setenta e um menos quarenta e seis?", "estimulo": ["txt:71 − 46"], "opcoes": ["num:25", "num:35", "num:117", "num:31"], "certa": 0, "reforco": "Isso! Vinte e cinco!"},
+   {"fala": "Quanto é oitenta e quatro menos cinquenta e sete?", "estimulo": ["txt:84 − 57"], "opcoes": ["num:27", "num:33", "num:37", "num:141"], "certa": 0, "reforco": "Isso! Vinte e sete!"}
+  ]
+ },
+ {
+  "id": "mat-8-04",
+  "categoria": "matematica",
+  "perfil": "8",
+  "mecanica": "contar",
+  "titulo": "Grupos iguais",
+  "figura": "emoji:🍒",
+  "figuraNome": "da cereja",
+  "instrucao": "Veja os grupos iguais e descubra quantos são ao todo.",
+  "dica": "Conte quantos tem em um grupo e some esse número para cada grupo.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Três grupos com quatro morangos cada. Quantos morangos ao todo?", "grupos": [{"v": "emoji:🍓", "n": 4}, {"v": "emoji:🍓", "n": 4}, {"v": "emoji:🍓", "n": 4}], "opcoes": [7, 12, 34, 10], "certa": 12, "reforco": "Isso! Três vezes quatro é igual a doze!"},
+   {"fala": "Quatro grupos com dois biscoitos cada. Quantos biscoitos ao todo?", "grupos": [{"v": "emoji:🍪", "n": 2}, {"v": "emoji:🍪", "n": 2}, {"v": "emoji:🍪", "n": 2}, {"v": "emoji:🍪", "n": 2}], "opcoes": [6, 8, 42, 10], "certa": 8, "reforco": "Isso! Quatro vezes dois é igual a oito!"},
+   {"fala": "Dois grupos com cinco estrelas cada. Quantas estrelas ao todo?", "grupos": [{"v": "emoji:⭐", "n": 5}, {"v": "emoji:⭐", "n": 5}], "opcoes": [7, 10, 25, 12], "certa": 10, "reforco": "Isso! Duas vezes cinco é igual a dez!"},
+   {"fala": "Cinco grupos com três maçãs cada. Quantas maçãs ao todo?", "grupos": [{"v": "emoji:🍎", "n": 3}, {"v": "emoji:🍎", "n": 3}, {"v": "emoji:🍎", "n": 3}, {"v": "emoji:🍎", "n": 3}, {"v": "emoji:🍎", "n": 3}], "opcoes": [8, 15, 53, 12], "certa": 15, "reforco": "Isso! Cinco vezes três é igual a quinze!"}
+  ]
+ },
+ {
+  "id": "mat-8-05",
+  "categoria": "matematica",
+  "perfil": "8",
+  "mecanica": "ligar",
+  "titulo": "Multiplicação",
+  "figura": "emoji:🥝",
+  "figuraNome": "do kiwi",
+  "instrucao": "Ligue cada multiplicação ao seu resultado.",
+  "dica": "Três vezes cinco é o mesmo que somar cinco três vezes.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:2 × 5", "num:10"], ["txt:3 × 3", "num:9"], ["txt:4 × 2", "num:8"], ["txt:5 × 3", "num:15"]], "reforco": "Muito bem! Todas certas!"},
+   {"pares": [["txt:2 × 6", "num:12"], ["txt:4 × 5", "num:20"], ["txt:3 × 7", "num:21"], ["txt:6 × 3", "num:18"]], "reforco": "Muito bem! Todas certas!"}
+  ]
+ },
+ {
+  "id": "mat-8-06",
+  "categoria": "matematica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Dinheiro",
+  "figura": "emoji:🪙",
+  "figuraNome": "da moeda",
+  "instrucao": "Some as cédulas e as moedas e toque no valor certo.",
+  "dica": "Comece pela cédula de maior valor e vá somando.",
+  "revisar": "Cédulas e moedas desenhadas de forma esquemática, sem reproduzir o desenho oficial; validar com pedagogo.",
+  "rodadas": [
+   {"fala": "Quanto dinheiro tem aqui?", "estimulo": ["dinheiro:n5,n2"], "opcoes": ["txt:R$ 7,00", "txt:R$ 52,00", "txt:R$ 3,00", "txt:R$ 10,00"], "certa": 0, "reforco": "Isso! Cinco reais mais dois reais: sete reais!"},
+   {"fala": "Quanto dinheiro tem aqui?", "estimulo": ["dinheiro:n10,m1,m1"], "opcoes": ["txt:R$ 12,00", "txt:R$ 3,00", "txt:R$ 11,00", "txt:R$ 102,00"], "certa": 0, "reforco": "Isso! Doze reais!"},
+   {"fala": "Quanto dinheiro tem aqui?", "estimulo": ["dinheiro:n20,n5,m1"], "opcoes": ["txt:R$ 26,00", "txt:R$ 25,00", "txt:R$ 36,00", "txt:R$ 3,00"], "certa": 0, "reforco": "Isso! Vinte e seis reais!"},
+   {"fala": "Quanto dinheiro tem aqui?", "estimulo": ["dinheiro:m0.50,m0.50"], "opcoes": ["txt:R$ 1,00", "txt:R$ 0,50", "txt:R$ 50,00", "txt:R$ 100,00"], "certa": 0, "reforco": "Isso! Cinquenta centavos mais cinquenta centavos: um real!"},
+   {"fala": "Um sorvete custa três reais. Você paga com uma cédula de cinco reais. Quanto recebe de troco?", "estimulo": [{"v": "emoji:🍦", "nome": "sorvete de três reais"}, {"v": "dinheiro:n5", "nome": "cinco reais"}], "opcoes": ["txt:R$ 2,00", "txt:R$ 8,00", "txt:R$ 3,00", "txt:R$ 1,00"], "certa": 0, "reforco": "Isso! Cinco menos três: dois reais de troco!", "dica": "Troco é o que sobra: cinco menos três."}
+  ]
+ },
+ {
+  "id": "mat-8-07",
+  "categoria": "matematica",
+  "perfil": "8",
+  "mecanica": "sequencia",
+  "titulo": "Conte pulando",
+  "figura": "emoji:🐇",
+  "figuraNome": "do coelho",
+  "instrucao": "Descubra de quanto em quanto a sequência pula e toque no número que falta.",
+  "dica": "Veja quanto aumenta de um número para o outro.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Cinco, dez, quinze... qual vem agora?", "itens": ["num:5", "num:10", "num:15", "?"], "opcoes": ["num:20", "num:16", "num:25", "num:30"], "certa": 0, "reforco": "Isso! De cinco em cinco: vinte!"},
+   {"fala": "Três, seis, nove... qual vem agora?", "itens": ["num:3", "num:6", "num:9", "?"], "opcoes": ["num:12", "num:10", "num:13", "num:15"], "certa": 0, "reforco": "Isso! De três em três: doze!"},
+   {"fala": "Quatro, oito, doze... qual vem agora?", "itens": ["num:4", "num:8", "num:12", "?"], "opcoes": ["num:16", "num:14", "num:13", "num:20"], "certa": 0, "reforco": "Isso! De quatro em quatro: dezesseis!"},
+   {"fala": "Qual número falta?", "itens": ["num:10", "num:20", "?", "num:40", "num:50"], "opcoes": ["num:30", "num:25", "num:35", "num:21"], "certa": 0, "reforco": "Isso! De dez em dez: trinta!"}
+  ]
+ },
+ {
+  "id": "mat-8-08",
+  "categoria": "matematica",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Que horas são?",
+  "figura": "emoji:⏰",
+  "figuraNome": "do despertador",
+  "instrucao": "Olhe os ponteiros do relógio e toque na hora certa.",
+  "dica": "O ponteiro pequeno mostra a hora. O ponteiro grande no 12 é hora exata; no 6 é meia hora.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Que horas o relógio está marcando?", "estimulo": ["relogio:3:00"], "opcoes": ["txt:3:00", "txt:9:00", "txt:12:00", "txt:6:00"], "certa": 0, "reforco": "Isso! Três horas!"},
+   {"fala": "Que horas o relógio está marcando?", "estimulo": ["relogio:7:00"], "opcoes": ["txt:7:00", "txt:12:35", "txt:6:00", "txt:8:00"], "certa": 0, "reforco": "Isso! Sete horas!"},
+   {"fala": "Que horas o relógio está marcando?", "estimulo": ["relogio:9:30"], "opcoes": ["txt:9:30", "txt:6:45", "txt:10:30", "txt:9:00"], "certa": 0, "reforco": "Isso! Nove e meia!"},
+   {"fala": "Que horas o relógio está marcando?", "estimulo": ["relogio:12:00"], "opcoes": ["txt:12:00", "txt:6:00", "txt:3:00", "txt:9:00"], "certa": 0, "reforco": "Isso! Meio-dia ou meia-noite: doze horas!"},
+   {"fala": "Que horas o relógio está marcando?", "estimulo": ["relogio:4:30"], "opcoes": ["txt:4:30", "txt:6:20", "txt:5:30", "txt:4:00"], "certa": 0, "reforco": "Isso! Quatro e meia!"}
+  ]
+ },
+ {
+  "id": "mat-8-09",
+  "categoria": "matematica",
+  "perfil": "8",
+  "mecanica": "ligar",
+  "titulo": "Relógio e hora",
+  "figura": "emoji:⌚",
+  "figuraNome": "do relógio de pulso",
+  "instrucao": "Ligue cada relógio de ponteiros à hora escrita.",
+  "dica": "Olhe primeiro o ponteiro pequeno: ele mostra a hora.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["relogio:2:00", "txt:2:00"], ["relogio:6:30", "txt:6:30"], ["relogio:10:00", "txt:10:00"], ["relogio:11:30", "txt:11:30"]], "reforco": "Muito bem! Todas certas!"},
+   {"pares": [["relogio:5:00", "txt:5:00"], ["relogio:1:30", "txt:1:30"], ["relogio:8:00", "txt:8:00"], ["relogio:3:30", "txt:3:30"]], "reforco": "Muito bem! Todas certas!"}
+  ]
+ },
+ {
+  "id": "mat-8-10",
+  "categoria": "matematica",
+  "perfil": "8",
+  "mecanica": "memoria",
+  "titulo": "Memória da multiplicação",
+  "figura": "emoji:🧁",
+  "figuraNome": "do bolinho",
+  "instrucao": "Vire duas cartas. Encontre a multiplicação e o resultado que combinam.",
+  "dica": "Resolva a conta da carta e lembre onde estava o resultado.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:2 × 3", "num:6"], ["txt:4 × 4", "num:16"], ["txt:5 × 2", "num:10"], ["txt:3 × 5", "num:15"], ["txt:2 × 9", "num:18"], ["txt:4 × 3", "num:12"]], "reforco": "Você achou todos os pares!"}
+  ]
+ }
+]

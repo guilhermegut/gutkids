@@ -1,0 +1,526 @@
+[
+ {
+  "id": "por-45-01",
+  "categoria": "portugues",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Nome das coisas",
+  "figura": "emoji:🪑",
+  "figuraNome": "da cadeira",
+  "instrucao": "Escute o nome e toque na figura certa.",
+  "dica": "Olhe cada figura com calma e pense no nome dela.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque no guarda-chuva.", "opcoes": [{"v": "emoji:☂️", "nome": "guarda-chuva"}, {"v": "emoji:🪑", "nome": "cadeira"}, {"v": "emoji:🥄", "nome": "colher"}], "certa": 0, "reforco": "Isso! Guarda-chuva!"},
+   {"fala": "Toque na cadeira.", "opcoes": [{"v": "emoji:🧦", "nome": "meia"}, {"v": "emoji:🪑", "nome": "cadeira"}, {"v": "emoji:🔑", "nome": "chave"}], "certa": 1, "reforco": "Isso! Cadeira!"},
+   {"fala": "Toque na colher.", "opcoes": [{"v": "emoji:✂️", "nome": "tesoura"}, {"v": "emoji:🪥", "nome": "escova de dentes"}, {"v": "emoji:🥄", "nome": "colher"}], "certa": 2, "reforco": "Isso! Colher!"},
+   {"fala": "Toque no ioiô.", "opcoes": [{"v": "emoji:🪀", "nome": "ioiô"}, {"v": "emoji:🪁", "nome": "pipa"}, {"v": "emoji:🥁", "nome": "tambor"}], "certa": 0, "reforco": "Isso! Ioiô!"},
+   {"fala": "Toque no escorregador.", "opcoes": [{"v": "emoji:🧸", "nome": "ursinho"}, {"v": "emoji:🛝", "nome": "escorregador"}, {"v": "emoji:🎈", "nome": "balão"}], "certa": 1, "reforco": "Isso! Escorregador!"}
+  ]
+ },
+ {
+  "id": "por-45-02",
+  "categoria": "portugues",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Partes do corpo",
+  "figura": "emoji:👂",
+  "figuraNome": "da orelha",
+  "instrucao": "Escute o nome da parte do corpo e toque nela.",
+  "dica": "Aponte no seu próprio corpo e depois procure a figura.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque no nariz.", "opcoes": [{"v": "emoji:👃", "nome": "nariz"}, {"v": "emoji:👂", "nome": "orelha"}, {"v": "emoji:🦶", "nome": "pé"}], "certa": 0, "reforco": "Isso! Com o nariz sentimos os cheiros!"},
+   {"fala": "Toque na orelha.", "opcoes": [{"v": "emoji:👄", "nome": "boca"}, {"v": "emoji:👂", "nome": "orelha"}, {"v": "emoji:✋", "nome": "mão"}], "certa": 1, "reforco": "Isso! Com as orelhas escutamos!"},
+   {"fala": "Toque no olho.", "opcoes": [{"v": "emoji:🦶", "nome": "pé"}, {"v": "emoji:👃", "nome": "nariz"}, {"v": "emoji:👁️", "nome": "olho"}], "certa": 2, "reforco": "Isso! Com os olhos enxergamos!"},
+   {"fala": "Toque na boca.", "opcoes": [{"v": "emoji:👄", "nome": "boca"}, {"v": "emoji:👁️", "nome": "olho"}, {"v": "emoji:👂", "nome": "orelha"}], "certa": 0, "reforco": "Isso! Com a boca falamos e comemos!"},
+   {"fala": "Toque no pé.", "opcoes": [{"v": "emoji:✋", "nome": "mão"}, {"v": "emoji:🦶", "nome": "pé"}, {"v": "emoji:👄", "nome": "boca"}], "certa": 1, "reforco": "Isso! Com os pés andamos!"}
+  ]
+ },
+ {
+  "id": "por-45-03",
+  "categoria": "portugues",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Para que serve?",
+  "figura": "emoji:✂️",
+  "figuraNome": "da tesoura",
+  "instrucao": "Escute a pergunta e toque no objeto certo.",
+  "dica": "Pense em quando você usa cada objeto.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "O que usamos para cortar papel?", "opcoes": [{"v": "emoji:✂️", "nome": "tesoura"}, {"v": "emoji:🥄", "nome": "colher"}, {"v": "emoji:🧦", "nome": "meia"}], "certa": 0, "reforco": "Isso! A tesoura corta o papel!"},
+   {"fala": "O que usamos para escovar os dentes?", "opcoes": [{"v": "emoji:🔑", "nome": "chave"}, {"v": "emoji:🪥", "nome": "escova de dentes"}, {"v": "emoji:☂️", "nome": "guarda-chuva"}], "certa": 1, "reforco": "Isso! A escova de dentes!"},
+   {"fala": "O que usamos quando chove?", "opcoes": [{"v": "emoji:🪁", "nome": "pipa"}, {"v": "emoji:🥁", "nome": "tambor"}, {"v": "emoji:☂️", "nome": "guarda-chuva"}], "certa": 2, "reforco": "Isso! O guarda-chuva protege da chuva!"},
+   {"fala": "O que usamos para tomar sopa?", "opcoes": [{"v": "emoji:🥄", "nome": "colher"}, {"v": "emoji:✂️", "nome": "tesoura"}, {"v": "emoji:🪀", "nome": "ioiô"}], "certa": 0, "reforco": "Isso! A colher!"},
+   {"fala": "O que usamos para abrir a porta?", "opcoes": [{"v": "emoji:🧸", "nome": "ursinho"}, {"v": "emoji:🔑", "nome": "chave"}, {"v": "emoji:🥄", "nome": "colher"}], "certa": 1, "reforco": "Isso! A chave abre a porta!"}
+  ]
+ },
+ {
+  "id": "por-45-04",
+  "categoria": "portugues",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Quente, frio, aberto, fechado",
+  "figura": "emoji:📖",
+  "figuraNome": "do livro",
+  "instrucao": "Escute e toque na figura certa.",
+  "dica": "Pense: está quente ou frio? Aberto ou fechado?",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque no que está quente.", "opcoes": [{"v": "emoji:☕", "nome": "café quente"}, {"v": "emoji:🧊", "nome": "gelo"}, {"v": "emoji:🍦", "nome": "sorvete"}], "certa": 0, "reforco": "Isso! A bebida está quentinha!"},
+   {"fala": "Toque no que é frio.", "opcoes": [{"v": "emoji:☕", "nome": "café quente"}, {"v": "emoji:⛄", "nome": "boneco de neve"}, {"v": "emoji:🔥", "nome": "fogo"}], "certa": 1, "reforco": "Isso! A neve é bem fria!"},
+   {"fala": "Toque no livro aberto.", "opcoes": [{"v": "emoji:📕", "nome": "livro fechado"}, {"v": "emoji:📗", "nome": "livro fechado"}, {"v": "emoji:📖", "nome": "livro aberto"}], "certa": 2, "reforco": "Isso! O livro está aberto!"},
+   {"fala": "Toque no cadeado fechado.", "opcoes": [{"v": "emoji:🔓", "nome": "cadeado aberto"}, {"v": "emoji:🔒", "nome": "cadeado fechado"}, {"v": "emoji:🔑", "nome": "chave"}], "certa": 1, "reforco": "Isso! O cadeado está fechado!"},
+   {"fala": "Toque na carinha triste.", "opcoes": [{"v": "emoji:😢", "nome": "triste"}, {"v": "emoji:😀", "nome": "feliz"}, {"v": "emoji:😴", "nome": "com sono"}], "certa": 0, "reforco": "Isso! Esta carinha está triste."}
+  ]
+ },
+ {
+  "id": "por-45-05",
+  "categoria": "portugues",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Grande e pequeno",
+  "figura": "emoji:🔍",
+  "figuraNome": "da lupa",
+  "instrucao": "Escute e toque na figura grande ou na pequena.",
+  "dica": "Compare o tamanho das figuras.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque no balão pequeno.", "opcoes": [{"v": "emoji:🎈", "nome": "balão grande"}, {"v": "emoji:🎈:p", "nome": "balão pequeno"}, {"v": "emoji:🧸", "nome": "ursinho"}], "certa": 1, "reforco": "Isso! Este balão é pequeno!"},
+   {"fala": "Toque no elefante grande.", "opcoes": [{"v": "emoji:🐘", "nome": "elefante grande"}, {"v": "emoji:🐘:p", "nome": "elefante pequeno"}, {"v": "emoji:🐭", "nome": "rato"}], "certa": 0, "reforco": "Isso! Este elefante é grande!"},
+   {"fala": "Toque na bola pequena.", "opcoes": [{"v": "emoji:⚽", "nome": "bola grande"}, {"v": "emoji:🚗", "nome": "carro"}, {"v": "emoji:⚽:p", "nome": "bola pequena"}], "certa": 2, "reforco": "Isso! Esta bola é pequena!"},
+   {"fala": "Toque na flor grande.", "opcoes": [{"v": "emoji:🌸:p", "nome": "flor pequena"}, {"v": "emoji:🌸", "nome": "flor grande"}, {"v": "emoji:🍎", "nome": "maçã"}], "certa": 1, "reforco": "Isso! Esta flor é grande!"}
+  ]
+ },
+ {
+  "id": "por-45-06",
+  "categoria": "portugues",
+  "perfil": "4-5",
+  "mecanica": "ligar",
+  "titulo": "Ligue os contrários",
+  "figura": "emoji:😀",
+  "figuraNome": "da carinha feliz",
+  "instrucao": "Ligue cada figura ao seu contrário. Arraste o dedo de uma figura até a outra.",
+  "dica": "Contrário é o oposto: feliz e triste, quente e frio.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:😀", "nome": "feliz"}, {"v": "emoji:😢", "nome": "triste"}], [{"v": "emoji:☕", "nome": "quente"}, {"v": "emoji:🧊", "nome": "frio"}], [{"v": "emoji:📖", "nome": "aberto"}, {"v": "emoji:📕", "nome": "fechado"}]], "reforco": "Muito bem! Feliz e triste, quente e frio, aberto e fechado!"},
+   {"pares": [[{"v": "ilu:ceu", "nome": "dia"}, {"v": "ilu:noite", "nome": "noite"}], [{"v": "emoji:🐇", "nome": "rápido"}, {"v": "emoji:🐢", "nome": "lento"}], [{"v": "emoji:🐘", "nome": "grande"}, {"v": "emoji:🐘:p", "nome": "pequeno"}]], "reforco": "Muito bem! Dia e noite, rápido e lento, grande e pequeno!"}
+  ]
+ },
+ {
+  "id": "por-45-07",
+  "categoria": "portugues",
+  "perfil": "4-5",
+  "mecanica": "classificar",
+  "titulo": "Cada um na sua turma",
+  "figura": "emoji:🧩",
+  "figuraNome": "do quebra-cabeça",
+  "instrucao": "Arraste cada figura para o cesto da sua turma.",
+  "dica": "Pense: isso é de comer, de brincar, de vestir ou é um animal?",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Frutas para o cesto da pera. Brinquedos para o cesto do ursinho.", "grupos": [{"v": "emoji:🍐", "nome": "frutas"}, {"v": "emoji:🧸", "nome": "brinquedos"}], "itens": [{"v": "emoji:🍎", "nome": "maçã", "g": 0}, {"v": "emoji:🍌", "nome": "banana", "g": 0}, {"v": "emoji:🍇", "nome": "uva", "g": 0}, {"v": "emoji:🪀", "nome": "ioiô", "g": 1}, {"v": "emoji:🪁", "nome": "pipa", "g": 1}, {"v": "emoji:🧩", "nome": "quebra-cabeça", "g": 1}], "reforco": "Muito bem! Frutas aqui, brinquedos ali!"},
+   {"fala": "Animais para o cesto do cachorro. Roupas para o cesto da camiseta.", "grupos": [{"v": "emoji:🐶", "nome": "animais"}, {"v": "emoji:👕", "nome": "roupas"}], "itens": [{"v": "emoji:🐱", "nome": "gato", "g": 0}, {"v": "emoji:🐰", "nome": "coelho", "g": 0}, {"v": "emoji:🐸", "nome": "sapo", "g": 0}, {"v": "emoji:👖", "nome": "calça", "g": 1}, {"v": "emoji:🧦", "nome": "meias", "g": 1}, {"v": "emoji:🧢", "nome": "boné", "g": 1}], "reforco": "Muito bem! Animais aqui, roupas ali!"}
+  ]
+ },
+ {
+  "id": "por-45-08",
+  "categoria": "portugues",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Quem não é da turma?",
+  "figura": "emoji:🚲",
+  "figuraNome": "da bicicleta",
+  "instrucao": "Duas figuras são da mesma turma e uma não é. Toque na que não é da turma.",
+  "dica": "Fale o nome das três figuras e pense no que duas delas têm em comum.",
+  "revisar": "",
+  "rodadas": [
+   {"opcoes": [{"v": "emoji:🍎", "nome": "maçã"}, {"v": "emoji:🍌", "nome": "banana"}, {"v": "emoji:🧸", "nome": "ursinho"}], "certa": 2, "reforco": "Isso! Maçã e banana são frutas. O ursinho é brinquedo!"},
+   {"opcoes": [{"v": "emoji:🍇", "nome": "uva"}, {"v": "emoji:🚗", "nome": "carro"}, {"v": "emoji:🚌", "nome": "ônibus"}], "certa": 0, "reforco": "Isso! Carro e ônibus são veículos. A uva é fruta!"},
+   {"opcoes": [{"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🚲", "nome": "bicicleta"}, {"v": "emoji:🐱", "nome": "gato"}], "certa": 1, "reforco": "Isso! Cachorro e gato são animais. A bicicleta não!"},
+   {"opcoes": [{"v": "emoji:👕", "nome": "camiseta"}, {"v": "emoji:👖", "nome": "calça"}, {"v": "emoji:🍌", "nome": "banana"}], "certa": 2, "reforco": "Isso! Camiseta e calça são roupas. A banana é fruta!"}
+  ]
+ },
+ {
+  "id": "por-45-09",
+  "categoria": "portugues",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Onde está a bola?",
+  "figura": "emoji:📦",
+  "figuraNome": "da caixa",
+  "instrucao": "Escute onde está a bola e toque na figura certa.",
+  "dica": "Olhe bem onde a bola ficou: em cima, embaixo, dentro ou fora.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque na figura em que a bola está em cima da mesa.", "opcoes": ["pos:cima", "pos:baixo"], "certa": 0, "reforco": "Isso! A bola está em cima da mesa!"},
+   {"fala": "Toque na figura em que a bola está embaixo da mesa.", "opcoes": ["pos:cima", "pos:baixo"], "certa": 1, "reforco": "Isso! A bola está embaixo da mesa!"},
+   {"fala": "Toque na figura em que a bola está dentro da caixa.", "opcoes": ["pos:dentro", "pos:fora"], "certa": 0, "reforco": "Isso! A bola está dentro da caixa!"},
+   {"fala": "Toque na figura em que a bola está fora da caixa.", "opcoes": ["pos:dentro", "pos:fora"], "certa": 1, "reforco": "Isso! A bola está fora da caixa!"}
+  ]
+ },
+ {
+  "id": "por-45-10",
+  "categoria": "portugues",
+  "perfil": "4-5",
+  "mecanica": "sequencia",
+  "titulo": "O que vem depois?",
+  "figura": "emoji:🐣",
+  "figuraNome": "do pintinho saindo do ovo",
+  "instrucao": "Escute a historinha e toque no que acontece depois.",
+  "dica": "Pense no que acontece primeiro, depois e por último.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Primeiro, o ovo. Depois, o pintinho saindo do ovo. E depois?", "itens": [{"v": "emoji:🥚", "nome": "ovo"}, {"v": "emoji:🐣", "nome": "pintinho saindo do ovo"}, "?"], "sep": "→", "opcoes": [{"v": "emoji:🐥", "nome": "pintinho"}, {"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🍎", "nome": "maçã"}], "certa": 0, "reforco": "Isso! Depois nasce o pintinho!"},
+   {"fala": "Primeiro, o feijão. Depois, o brotinho. E depois?", "itens": [{"v": "emoji:🫘", "nome": "feijão"}, {"v": "emoji:🌱", "nome": "brotinho"}, "?"], "sep": "→", "opcoes": [{"v": "emoji:🐟", "nome": "peixe"}, {"v": "emoji:🌿", "nome": "planta"}, {"v": "emoji:🧦", "nome": "meia"}], "certa": 1, "reforco": "Isso! O brotinho cresce e vira uma planta!"},
+   {"fala": "Ovo, pintinho saindo do ovo, pintinho. E quando o pintinho cresce?", "itens": [{"v": "emoji:🥚", "nome": "ovo"}, {"v": "emoji:🐣", "nome": "pintinho saindo do ovo"}, {"v": "emoji:🐥", "nome": "pintinho"}, "?"], "sep": "→", "opcoes": [{"v": "emoji:🐸", "nome": "sapo"}, {"v": "emoji:🐟", "nome": "peixe"}, {"v": "emoji:🐔", "nome": "galinha"}], "certa": 2, "reforco": "Isso! O pintinho cresce e vira galinha!"}
+  ]
+ },
+ {
+  "id": "por-67-01",
+  "categoria": "portugues",
+  "perfil": "6-7",
+  "mecanica": "montar",
+  "titulo": "Monte a frase",
+  "figura": "emoji:🥛",
+  "figuraNome": "do copo de leite",
+  "instrucao": "Toque nas palavras na ordem certa para montar a frase.",
+  "dica": "A frase começa com O ou A. Depois vem quem faz, e depois o que faz.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Monte a frase: O gato bebe leite.", "imagem": {"v": "emoji:🐱", "nome": "O gato bebe leite."}, "palavra": "O gato bebe leite.", "alvo": ["O", "GATO", "BEBE", "LEITE."], "extras": ["CASA"], "reforco": "Isso! O gato bebe leite."},
+   {"fala": "Monte a frase: O sapo pula.", "imagem": {"v": "emoji:🐸", "nome": "O sapo pula."}, "palavra": "O sapo pula.", "alvo": ["O", "SAPO", "PULA."], "extras": ["VOA"], "reforco": "Isso! O sapo pula."},
+   {"fala": "Monte a frase: O sol brilha.", "imagem": {"v": "emoji:☀️", "nome": "O sol brilha."}, "palavra": "O sol brilha.", "alvo": ["O", "SOL", "BRILHA."], "extras": ["LUA"], "reforco": "Isso! O sol brilha."},
+   {"fala": "Monte a frase: A abelha voa.", "imagem": {"v": "emoji:🐝", "nome": "A abelha voa."}, "palavra": "A abelha voa.", "alvo": ["A", "ABELHA", "VOA."], "extras": ["NADA"], "reforco": "Isso! A abelha voa."},
+   {"fala": "Monte a frase: O peixe nada.", "imagem": {"v": "emoji:🐟", "nome": "O peixe nada."}, "palavra": "O peixe nada.", "alvo": ["O", "PEIXE", "NADA."], "extras": ["PULA"], "reforco": "Isso! O peixe nada."}
+  ]
+ },
+ {
+  "id": "por-67-02",
+  "categoria": "portugues",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Que palavra falta?",
+  "figura": "emoji:🐓",
+  "figuraNome": "do galo",
+  "instrucao": "Leia a frase e toque na palavra que completa.",
+  "dica": "Olhe a figura e leia a frase de novo com cada palavra.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Que palavra completa a frase? O... late.", "estimulo": [{"v": "emoji:🐶", "nome": "O... late."}, {"v": "txt:O ___ LATE.", "nome": "O... late."}], "opcoes": ["txt:CACHORRO", "txt:GATO", "txt:PEIXE"], "certa": 0, "reforco": "Isso! O cachorro late."},
+   {"fala": "Que palavra completa a frase? A... dá leite.", "estimulo": [{"v": "emoji:🐄", "nome": "A... dá leite."}, {"v": "txt:A ___ DÁ LEITE.", "nome": "A... dá leite."}], "opcoes": ["txt:GALINHA", "txt:VACA", "txt:ABELHA"], "certa": 1, "reforco": "Isso! A vaca dá leite."},
+   {"fala": "Que palavra completa a frase? O... canta.", "estimulo": [{"v": "emoji:🐓", "nome": "O... canta."}, {"v": "txt:O ___ CANTA.", "nome": "O... canta."}], "opcoes": ["txt:PEIXE", "txt:SAPO", "txt:GALO"], "certa": 2, "reforco": "Isso! O galo canta."},
+   {"fala": "Que palavra completa a frase? A... faz mel.", "estimulo": [{"v": "emoji:🐝", "nome": "A... faz mel."}, {"v": "txt:A ___ FAZ MEL.", "nome": "A... faz mel."}], "opcoes": ["txt:ABELHA", "txt:VACA", "txt:GATA"], "certa": 0, "reforco": "Isso! A abelha faz mel."}
+  ]
+ },
+ {
+  "id": "por-67-03",
+  "categoria": "portugues",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Frase na ordem",
+  "figura": "emoji:🍞",
+  "figuraNome": "do pão",
+  "instrucao": "Leia as frases e toque na que está com as palavras na ordem certa. Toque no alto-falante para ouvir.",
+  "dica": "Leia em voz alta: a frase certa faz sentido.",
+  "revisar": "",
+  "rodadas": [
+   {"opcoes": ["txt:O MENINO COME PÃO.", "txt:PÃO O COME MENINO.", "txt:COME MENINO O PÃO."], "certa": 0, "reforco": "Isso! O menino come pão."},
+   {"opcoes": ["txt:NA CAMA GATA A DORME.", "txt:A GATA DORME NA CAMA.", "txt:DORME A NA GATA CAMA."], "certa": 1, "reforco": "Isso! A gata dorme na cama."},
+   {"opcoes": ["txt:BOLO DE GOSTO EU.", "txt:GOSTO EU BOLO DE.", "txt:EU GOSTO DE BOLO."], "certa": 2, "reforco": "Isso! Eu gosto de bolo."},
+   {"opcoes": ["txt:O SOL É QUENTE.", "txt:QUENTE SOL O É.", "txt:É SOL QUENTE O."], "certa": 0, "reforco": "Isso! O sol é quente."}
+  ]
+ },
+ {
+  "id": "por-67-04",
+  "categoria": "portugues",
+  "perfil": "6-7",
+  "mecanica": "ligar",
+  "titulo": "Frase e figura",
+  "figura": "emoji:🕯️",
+  "figuraNome": "da vela",
+  "instrucao": "Leia cada frase e ligue à figura certa.",
+  "dica": "Toque na frase para ouvir.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:O PEIXE NADA.", {"v": "emoji:🐟", "nome": "peixe"}], ["txt:A ABELHA VOA.", {"v": "emoji:🐝", "nome": "abelha"}], ["txt:O GALO CANTA.", {"v": "emoji:🐓", "nome": "galo"}], ["txt:O SAPO PULA.", {"v": "emoji:🐸", "nome": "sapo"}]], "reforco": "Muito bem! Você leu todas as frases!"},
+   {"pares": [["txt:A CHUVA CAI.", {"v": "emoji:🌧️", "nome": "chuva"}], ["txt:O SOL BRILHA.", {"v": "emoji:☀️", "nome": "sol"}], ["txt:A FLOR ABRIU.", {"v": "emoji:🌸", "nome": "flor"}], ["txt:A VELA ACENDEU.", {"v": "emoji:🕯️", "nome": "vela"}]], "reforco": "Muito bem! Você leu todas as frases!"}
+  ]
+ },
+ {
+  "id": "por-67-05",
+  "categoria": "portugues",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Maiúscula e ponto",
+  "figura": "emoji:✏️",
+  "figuraNome": "do lápis",
+  "instrucao": "Toque na frase escrita do jeito certo.",
+  "dica": "A frase começa com letra maiúscula e termina com ponto.",
+  "revisar": "",
+  "rodadas": [
+   {"opcoes": ["txt:O gato dorme.", "txt:o gato dorme.", "txt:O gato dorme"], "certa": 0, "reforco": "Isso! Começa com maiúscula e termina com ponto!"},
+   {"opcoes": ["txt:a lua brilha.", "txt:A lua brilha.", "txt:A lua brilha"], "certa": 1, "reforco": "Isso! Começa com maiúscula e termina com ponto!"},
+   {"opcoes": ["txt:Eu gosto de bolo", "txt:eu gosto de bolo.", "txt:Eu gosto de bolo."], "certa": 2, "reforco": "Isso! Começa com maiúscula e termina com ponto!"}
+  ]
+ },
+ {
+  "id": "por-67-06",
+  "categoria": "portugues",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Um ou muitos?",
+  "figura": "emoji:🐟",
+  "figuraNome": "do peixe",
+  "instrucao": "Leia a palavra e toque na figura que combina: um só ou mais de um.",
+  "dica": "Muitas palavras ganham um S no fim quando são mais de um: gato, gatos.",
+  "revisar": "",
+  "rodadas": [
+   {"estimulo": ["txt:GATOS"], "opcoes": [{"v": "grupo:🐱:1", "nome": "um gato"}, {"v": "grupo:🐱:3", "nome": "três gatos"}], "certa": 1, "reforco": "Isso! Gatos: mais de um gato!"},
+   {"estimulo": ["txt:FLOR"], "opcoes": [{"v": "grupo:🌸:1", "nome": "uma flor"}, {"v": "grupo:🌸:3", "nome": "três flores"}], "certa": 0, "reforco": "Isso! Flor: uma só!"},
+   {"estimulo": ["txt:PEIXES"], "opcoes": [{"v": "grupo:🐟:1", "nome": "um peixe"}, {"v": "grupo:🐟:4", "nome": "quatro peixes"}], "certa": 1, "reforco": "Isso! Peixes: mais de um peixe!"},
+   {"estimulo": ["txt:BOLA"], "opcoes": [{"v": "grupo:⚽:1", "nome": "uma bola"}, {"v": "grupo:⚽:2", "nome": "duas bolas"}], "certa": 0, "reforco": "Isso! Bola: uma só!"}
+  ]
+ },
+ {
+  "id": "por-67-07",
+  "categoria": "portugues",
+  "perfil": "6-7",
+  "mecanica": "classificar",
+  "titulo": "Animal ou objeto?",
+  "figura": "emoji:🐾",
+  "figuraNome": "das pegadas",
+  "instrucao": "Leia cada palavra e arraste para o cesto certo: animais ou objetos.",
+  "dica": "Pense: isso é um bicho ou uma coisa?",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "emoji:🐾", "nome": "animais", "legenda": "animais"}, {"v": "emoji:📦", "nome": "objetos", "legenda": "objetos"}], "itens": [{"v": "txt:GATO", "g": 0}, {"v": "txt:SAPO", "g": 0}, {"v": "txt:PATO", "g": 0}, {"v": "txt:MESA", "g": 1}, {"v": "txt:BOLA", "g": 1}, {"v": "txt:CAMA", "g": 1}], "reforco": "Muito bem! Você leu e separou todas!"},
+   {"grupos": [{"v": "emoji:🐾", "nome": "animais", "legenda": "animais"}, {"v": "emoji:📦", "nome": "objetos", "legenda": "objetos"}], "itens": [{"v": "txt:VACA", "g": 0}, {"v": "txt:LOBO", "g": 0}, {"v": "txt:FOCA", "g": 0}, {"v": "txt:DADO", "g": 1}, {"v": "txt:SINO", "g": 1}, {"v": "txt:MALA", "g": 1}], "reforco": "Muito bem! Você leu e separou todas!"}
+  ]
+ },
+ {
+  "id": "por-67-08",
+  "categoria": "portugues",
+  "perfil": "6-7",
+  "mecanica": "memoria",
+  "titulo": "Memória das rimas",
+  "figura": "emoji:🪟",
+  "figuraNome": "da janela",
+  "instrucao": "Vire duas cartas. Encontre as palavras que rimam.",
+  "dica": "Palavras que rimam terminam com o mesmo som, como gato e pato.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:GATO", "txt:PATO"], ["txt:BOLA", "txt:COLA"], ["txt:MÃO", "txt:PÃO"], ["txt:VELA", "txt:JANELA"]], "reforco": "Você achou todas as rimas!"}
+  ]
+ },
+ {
+  "id": "por-67-09",
+  "categoria": "portugues",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Quantas palavras?",
+  "figura": "emoji:🐸",
+  "figuraNome": "do sapo",
+  "instrucao": "Leia a frase e conte quantas palavras ela tem.",
+  "dica": "Cada palavra fica separada por um espacinho. Conte com o dedo.",
+  "revisar": "",
+  "rodadas": [
+   {"estimulo": ["txt:O SAPO PULA."], "opcoes": ["num:2", "num:3", "num:4", "num:5"], "certa": 1, "conferir": "palavras", "reforco": "Isso! O, sapo, pula: três palavras!"},
+   {"estimulo": ["txt:A VACA COME CAPIM."], "opcoes": ["num:2", "num:3", "num:4", "num:5"], "certa": 2, "conferir": "palavras", "reforco": "Isso! Quatro palavras!"},
+   {"estimulo": ["txt:O SOL BRILHA."], "opcoes": ["num:2", "num:3", "num:4", "num:5"], "certa": 1, "conferir": "palavras", "reforco": "Isso! Três palavras!"},
+   {"estimulo": ["txt:EU GOSTO DE BOLO DE MILHO."], "opcoes": ["num:3", "num:4", "num:5", "num:6"], "certa": 3, "conferir": "palavras", "reforco": "Isso! Seis palavras!"}
+  ]
+ },
+ {
+  "id": "por-67-10",
+  "categoria": "portugues",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Leia e responda",
+  "figura": "emoji:🎈",
+  "figuraNome": "do balão",
+  "instrucao": "Leia a frase e toque na figura que responde à pergunta.",
+  "dica": "Leia a frase de novo. Se precisar, toque nela para ouvir.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "De que cor é a bola?", "estimulo": ["txt:A BOLA É VERMELHA."], "opcoes": [{"v": "forma:circulo:azul", "nome": "azul"}, {"v": "forma:circulo:vermelho", "nome": "vermelha"}, {"v": "forma:circulo:verde", "nome": "verde"}], "certa": 1, "reforco": "Isso! A bola é vermelha."},
+   {"fala": "Quantos balões a Lia tem?", "estimulo": ["txt:LIA TEM TRÊS BALÕES."], "opcoes": [{"v": "grupo:🎈:1", "nome": "um"}, {"v": "grupo:🎈:5", "nome": "cinco"}, {"v": "grupo:🎈:3", "nome": "três"}], "certa": 2, "reforco": "Isso! Lia tem três balões."},
+   {"fala": "Onde o sapo pulou?", "estimulo": ["txt:O SAPO PULOU NO LAGO."], "opcoes": [{"v": "ilu:agua", "nome": "no lago"}, {"v": "ilu:terra", "nome": "no chão"}, {"v": "ilu:ceu", "nome": "no céu"}], "certa": 0, "reforco": "Isso! O sapo pulou no lago."}
+  ]
+ },
+ {
+  "id": "por-8-01",
+  "categoria": "portugues",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Lia e o girassol",
+  "figura": "emoji:🌻",
+  "figuraNome": "do girassol",
+  "instrucao": "Leia o texto e responda à pergunta. Toque no texto para ouvir.",
+  "dica": "Volte ao texto e procure a parte que fala disso.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "O que Lia plantou?", "estimulo": ["txt:Lia plantou uma semente de girassol. Todo dia, ela regava a terra. Depois de alguns dias, nasceu um broto verde."], "opcoes": ["txt:uma semente de girassol", "txt:uma árvore", "txt:um pé de feijão"], "certa": 0, "reforco": "Isso! Lia plantou uma semente de girassol."},
+   {"fala": "O que Lia fazia todo dia?", "estimulo": ["txt:Lia plantou uma semente de girassol. Todo dia, ela regava a terra. Depois de alguns dias, nasceu um broto verde."], "opcoes": ["txt:colhia flores", "txt:regava a terra", "txt:pintava a casa"], "certa": 1, "reforco": "Isso! Todo dia ela regava a terra."},
+   {"fala": "O que nasceu depois de alguns dias?", "estimulo": ["txt:Lia plantou uma semente de girassol. Todo dia, ela regava a terra. Depois de alguns dias, nasceu um broto verde."], "opcoes": ["txt:uma maçã", "txt:um passarinho", "txt:um broto verde"], "certa": 2, "reforco": "Isso! Nasceu um broto verde."}
+  ]
+ },
+ {
+  "id": "por-8-02",
+  "categoria": "portugues",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "O passeio de Téo",
+  "figura": "emoji:🏰",
+  "figuraNome": "do castelo",
+  "instrucao": "Leia o texto e responda à pergunta. Toque no texto para ouvir.",
+  "dica": "Volte ao texto e procure a parte que fala disso.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Com quem Téo foi à praia?", "estimulo": ["txt:Téo foi à praia com o avô. Eles fizeram um castelo de areia. Uma onda grande levou o castelo, e os dois deram muita risada."], "opcoes": ["txt:com o avô", "txt:com a mãe", "txt:com o cachorro"], "certa": 0, "reforco": "Isso! Téo foi com o avô."},
+   {"fala": "O que eles fizeram na areia?", "estimulo": ["txt:Téo foi à praia com o avô. Eles fizeram um castelo de areia. Uma onda grande levou o castelo, e os dois deram muita risada."], "opcoes": ["txt:um bolo", "txt:um castelo de areia", "txt:um barco"], "certa": 1, "reforco": "Isso! Um castelo de areia."},
+   {"fala": "O que levou o castelo?", "estimulo": ["txt:Téo foi à praia com o avô. Eles fizeram um castelo de areia. Uma onda grande levou o castelo, e os dois deram muita risada."], "opcoes": ["txt:o vento", "txt:um cachorro", "txt:uma onda grande"], "certa": 2, "reforco": "Isso! Uma onda grande."},
+   {"fala": "Como Téo e o avô reagiram?", "estimulo": ["txt:Téo foi à praia com o avô. Eles fizeram um castelo de areia. Uma onda grande levou o castelo, e os dois deram muita risada."], "opcoes": ["txt:deram muita risada", "txt:choraram", "txt:foram embora bravos"], "certa": 0, "reforco": "Isso! Os dois deram muita risada."}
+  ]
+ },
+ {
+  "id": "por-8-03",
+  "categoria": "portugues",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Qual é o sinal?",
+  "figura": "emoji:❓",
+  "figuraNome": "do ponto de interrogação",
+  "instrucao": "Leia a frase e toque no sinal de pontuação que completa.",
+  "dica": "Pergunta termina com ponto de interrogação. Susto, alegria e pedido de ajuda pedem ponto de exclamação. Uma frase que só conta algo termina com ponto final.",
+  "revisar": "",
+  "rodadas": [
+   {"estimulo": ["txt:Você gosta de sorvete__"], "opcoes": [{"v": "txt:.", "nome": "ponto final"}, {"v": "txt:?", "nome": "ponto de interrogação"}], "certa": 1, "reforco": "Isso! É uma pergunta: ponto de interrogação."},
+   {"estimulo": ["txt:Oba__ Ganhei um presente!"], "opcoes": [{"v": "txt:!", "nome": "ponto de exclamação"}, {"v": "txt:?", "nome": "ponto de interrogação"}], "certa": 0, "reforco": "Isso! Oba mostra alegria: ponto de exclamação."},
+   {"estimulo": ["txt:Meu gato se chama Tico__"], "opcoes": [{"v": "txt:.", "nome": "ponto final"}, {"v": "txt:?", "nome": "ponto de interrogação"}], "certa": 0, "reforco": "Isso! A frase só conta algo: ponto final."},
+   {"estimulo": ["txt:Onde está o meu sapato__"], "opcoes": [{"v": "txt:?", "nome": "ponto de interrogação"}, {"v": "txt:.", "nome": "ponto final"}], "certa": 0, "reforco": "Isso! Onde... é uma pergunta."},
+   {"estimulo": ["txt:Socorro__"], "opcoes": [{"v": "txt:?", "nome": "ponto de interrogação"}, {"v": "txt:!", "nome": "ponto de exclamação"}], "certa": 1, "reforco": "Isso! Pedido de ajuda: ponto de exclamação."}
+  ]
+ },
+ {
+  "id": "por-8-04",
+  "categoria": "portugues",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Escrita certa",
+  "figura": "emoji:🖊️",
+  "figuraNome": "da caneta",
+  "instrucao": "Olhe a figura e toque na palavra escrita do jeito certo.",
+  "dica": "Pense em palavras parecidas que você já sabe escrever.",
+  "revisar": "",
+  "rodadas": [
+   {"estimulo": [{"v": "emoji:🏠", "nome": "casa"}], "opcoes": ["txt:casa", "txt:caza", "txt:kasa"], "certa": 0, "reforco": "Isso! Casa se escreve com S."},
+   {"estimulo": [{"v": "emoji:🌧️", "nome": "chuva"}], "opcoes": ["txt:xuva", "txt:chuva"], "certa": 1, "reforco": "Isso! Chuva se escreve com CH."},
+   {"estimulo": [{"v": "emoji:🦒", "nome": "girafa"}], "opcoes": ["txt:jirafa", "txt:girafa"], "certa": 1, "reforco": "Isso! Girafa se escreve com G."},
+   {"estimulo": [{"v": "emoji:🐕", "nome": "cachorro"}], "opcoes": ["txt:cachorro", "txt:cachoro", "txt:caxorro"], "certa": 0, "reforco": "Isso! Cachorro tem CH e RR."},
+   {"estimulo": [{"v": "emoji:🐦", "nome": "pássaro"}], "opcoes": ["txt:pásaro", "txt:pássaro", "txt:passaro"], "certa": 1, "reforco": "Isso! Pássaro tem acento e SS."}
+  ]
+ },
+ {
+  "id": "por-8-05",
+  "categoria": "portugues",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Ordem alfabética",
+  "figura": "emoji:📚",
+  "figuraNome": "dos livros",
+  "instrucao": "Toque na palavra que vem primeiro na ordem alfabética.",
+  "dica": "Compare a primeira letra. Se for igual, compare a segunda, e assim por diante.",
+  "revisar": "",
+  "rodadas": [
+   {"opcoes": ["txt:BOLA", "txt:ABELHA", "txt:CASA"], "certa": 1, "reforco": "Isso! A vem antes de B e de C."},
+   {"opcoes": ["txt:MACACO", "txt:PATO", "txt:GATO"], "certa": 2, "reforco": "Isso! G vem antes de M e de P."},
+   {"opcoes": ["txt:UVA", "txt:SAPO", "txt:RATO"], "certa": 2, "reforco": "Isso! R vem antes de S e de U."},
+   {"opcoes": ["txt:CAMA", "txt:CASA", "txt:CAJU"], "certa": 2, "reforco": "Isso! Todas começam com CA. Na terceira letra, J vem antes de M e de S."}
+  ]
+ },
+ {
+  "id": "por-8-06",
+  "categoria": "portugues",
+  "perfil": "8",
+  "mecanica": "ligar",
+  "titulo": "Sinônimos e antônimos",
+  "figura": "emoji:🤝",
+  "figuraNome": "do aperto de mãos",
+  "instrucao": "Leia as palavras e ligue os pares.",
+  "dica": "Sinônimos querem dizer a mesma coisa. Antônimos querem dizer o contrário.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Ligue as palavras que querem dizer a mesma coisa.", "pares": [["txt:ALEGRE", "txt:FELIZ"], ["txt:BONITO", "txt:LINDO"], ["txt:RÁPIDO", "txt:VELOZ"], ["txt:COMEÇO", "txt:INÍCIO"]], "reforco": "Muito bem! São sinônimos."},
+   {"fala": "Agora ligue as palavras de sentido contrário.", "pares": [["txt:ALTO", "txt:BAIXO"], ["txt:CHEIO", "txt:VAZIO"], ["txt:LIMPO", "txt:SUJO"], ["txt:PERTO", "txt:LONGE"]], "reforco": "Muito bem! São antônimos."}
+  ]
+ },
+ {
+  "id": "por-8-07",
+  "categoria": "portugues",
+  "perfil": "8",
+  "mecanica": "classificar",
+  "titulo": "Ação ou coisa?",
+  "figura": "emoji:🏃",
+  "figuraNome": "da corrida",
+  "instrucao": "Leia cada palavra e arraste para o cesto certo: palavras de ação ou nomes de coisas.",
+  "dica": "Palavra de ação é algo que a gente faz: correr, pular. Nome de coisa é o que a gente pode pegar ou ver.",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "emoji:🏃", "nome": "palavras de ação", "legenda": "ação"}, {"v": "emoji:📦", "nome": "nomes de coisas", "legenda": "coisas"}], "itens": [{"v": "txt:CORRER", "g": 0}, {"v": "txt:PULAR", "g": 0}, {"v": "txt:COMER", "g": 0}, {"v": "txt:MESA", "g": 1}, {"v": "txt:LIVRO", "g": 1}, {"v": "txt:SAPATO", "g": 1}], "reforco": "Muito bem! Correr, pular e comer são ações."},
+   {"grupos": [{"v": "emoji:🏃", "nome": "palavras de ação", "legenda": "ação"}, {"v": "emoji:📦", "nome": "nomes de coisas", "legenda": "coisas"}], "itens": [{"v": "txt:DORMIR", "g": 0}, {"v": "txt:CANTAR", "g": 0}, {"v": "txt:NADAR", "g": 0}, {"v": "txt:PANELA", "g": 1}, {"v": "txt:JANELA", "g": 1}, {"v": "txt:CADEIRA", "g": 1}], "reforco": "Muito bem!"}
+  ]
+ },
+ {
+  "id": "por-8-08",
+  "categoria": "portugues",
+  "perfil": "8",
+  "mecanica": "montar",
+  "titulo": "Monte a frase",
+  "figura": "emoji:🐦",
+  "figuraNome": "do passarinho",
+  "instrucao": "Toque nas palavras na ordem certa para montar a frase.",
+  "dica": "A frase começa com letra maiúscula e termina com o sinal de pontuação.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Monte a frase: O pássaro canta na árvore.", "imagem": {"v": "emoji:🐦", "nome": "O pássaro canta na árvore."}, "palavra": "O pássaro canta na árvore.", "alvo": ["O", "pássaro", "canta", "na", "árvore."], "extras": ["nada"], "reforco": "Isso! O pássaro canta na árvore."},
+   {"fala": "Monte a frase: Ana leu um livro novo.", "imagem": {"v": "emoji:📕", "nome": "Ana leu um livro novo."}, "palavra": "Ana leu um livro novo.", "alvo": ["Ana", "leu", "um", "livro", "novo."], "extras": ["comeu"], "reforco": "Isso! Ana leu um livro novo."},
+   {"fala": "Monte a pergunta: Amanhã vai chover?", "imagem": {"v": "emoji:🌧️", "nome": "Amanhã vai chover?"}, "palavra": "Amanhã vai chover?", "alvo": ["Amanhã", "vai", "chover?"], "extras": ["ontem"], "reforco": "Isso! Amanhã vai chover? É uma pergunta."}
+  ]
+ },
+ {
+  "id": "por-8-09",
+  "categoria": "portugues",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Casinha e casarão",
+  "figura": "emoji:🏠",
+  "figuraNome": "da casinha",
+  "instrucao": "Escute a pergunta e toque na palavra certa.",
+  "dica": "Diminutivo deixa a palavra pequena, como casinha. Aumentativo deixa grande, como casarão.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Qual é o diminutivo de casa?", "opcoes": ["txt:casinha", "txt:casarão", "txt:casas"], "certa": 0, "reforco": "Isso! Casinha."},
+   {"fala": "Qual é o aumentativo de carro?", "opcoes": ["txt:carrinho", "txt:carrão", "txt:carros"], "certa": 1, "reforco": "Isso! Carrão."},
+   {"fala": "Qual é o diminutivo de flor?", "opcoes": ["txt:flores", "txt:florista", "txt:florzinha"], "certa": 2, "reforco": "Isso! Florzinha."},
+   {"fala": "Qual é o aumentativo de cachorro?", "opcoes": ["txt:cachorrão", "txt:cachorrinho", "txt:cachorros"], "certa": 0, "reforco": "Isso! Cachorrão."}
+  ]
+ },
+ {
+  "id": "por-8-10",
+  "categoria": "portugues",
+  "perfil": "8",
+  "mecanica": "memoria",
+  "titulo": "Memória dos contrários",
+  "figura": "emoji:⚖️",
+  "figuraNome": "da balança",
+  "instrucao": "Vire duas cartas. Encontre as palavras de sentido contrário.",
+  "dica": "Pense no oposto de cada palavra.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:DIA", "txt:NOITE"], ["txt:QUENTE", "txt:FRIO"], ["txt:ABRIR", "txt:FECHAR"], ["txt:SUBIR", "txt:DESCER"], ["txt:CEDO", "txt:TARDE"]], "reforco": "Você achou todos os contrários!"}
+  ]
+ }
+]

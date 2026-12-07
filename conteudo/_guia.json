@@ -1,0 +1,31 @@
+{
+ "o_que_e": "Conteúdo do jogo. Pode ser revisado e editado sem programar: cada atividade tem os campos abaixo e uma lista de rodadas.",
+ "campos_da_atividade": {
+  "id": "identificador único (categoria-perfil-número)",
+  "categoria": "uma das 9 categorias",
+  "perfil": "4-5, 6-7 ou 8",
+  "mecanica": "tocar, classificar, ligar, memoria, montar, tracar, contar, sequencia ou programar",
+  "titulo": "nome curto (aparece para o adulto)",
+  "figura": "figurinha ganha ao concluir",
+  "figuraNome": "como a figurinha é anunciada",
+  "instrucao": "instrução falada padrão",
+  "dica": "dica falada após dois erros seguidos",
+  "revisar": "observação para revisão (vazio = sem pendência)",
+  "aula": "opcional: aulinha antes da primeira rodada. fala = o que o Léo diz; exemplo = uma rodada resolvida na animação (mesmos campos de uma rodada)"
+ },
+ "campos_da_rodada": {
+  "fala": "instrução falada desta rodada (substitui a padrão)",
+  "reforco": "elogio específico ao acertar",
+  "dica": "dica desta rodada",
+  "estimulo/opcoes/certa": "tocar: o que se vê, as opções e o número da opção certa (contando do zero)",
+  "grupos/itens": "classificar: cestos e itens (g = número do cesto)",
+  "pares": "ligar e memória: pares de elementos",
+  "alvo/extras/dadas/palavra": "montar: peças na ordem certa, peças a mais, posições já preenchidas, palavra falada",
+  "forma": "traçar: letra ou número",
+  "grupos/sinal/opcoes/certa (contar)": "objetos, sinal + ou −, opções e o valor certo",
+  "itens/opcoes/certa (sequencia)": "a vaga é marcada com ?",
+  "grade/inicio/objetivo/obstaculos/max/repetir": "programar o caminho"
+ },
+ "elementos_visuais": "emoji:🐶 · txt:BOLA · num:23 · ilu:onca · forma:circulo:azul (também losango, estrela) · grupo:🍎:5 · relogio:3:30 · dinheiro:n5,m1 · dezena:2:3 · mundo:africa (esquema dos continentes, :n mostra os nomes) · regioes:norte (esquema das regiões do Brasil) · sistema:3 (Sistema Solar em fila, fora de escala: a 3ª posição com \"?\"; sistema:3:v mostra o planeta; sistema: todos). Um elemento pode ser objeto {v, nome, legenda}: nome é o que a voz fala; legenda é texto sob a imagem (só a partir de 6 anos). Figuras da versão 2: peca:estrela:azul:mods (mods separados por vírgula: p, m ou t0.6 para o tamanho; r90 gira; x espelha; listras, bolinhas ou vazado) · sombra:estrela · metade:coracao:rosa:e · matriz:2|figura|figura|figura|? · balanca:figura;figura|figura|e (e, d ou =) · blocos:21/11:cor · monstro:verde:2:chifres,dentes · dado:5. mundo e regioes agora mostram mapas reais; astro mostra foto quando houver.",
+ "ingles": "Na categoria Inglês, palavras e frases em inglês ficam entre chaves dentro da fala em português: \"Toque no {cat}.\" A voz fala cada trecho no seu idioma."
+}

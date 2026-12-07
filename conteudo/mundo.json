@@ -1,0 +1,522 @@
+[
+ {
+  "id": "mun-45-01",
+  "categoria": "mundo",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Animais da África",
+  "figura": "emoji:🦒",
+  "figuraNome": "da girafa",
+  "instrucao": "Escute e toque no animal que vive no lugar pintado no mapa.",
+  "dica": "O lugar colorido no mapa é um continente. Pense: esse animal vive lá?",
+  "revisar": "O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"fala": "Este lugar colorido é a África. Toque no animal que vive na África.", "estimulo": ["mundo:africa"], "opcoes": [{"v": "emoji:🦒", "nome": "girafa"}, {"v": "emoji:🐼", "nome": "panda"}, {"v": "emoji:🦘", "nome": "canguru"}], "certa": 0, "reforco": "Isso! A girafa vive na África."},
+   {"fala": "Na África vive um animal com listras pretas e brancas. Toque nele.", "estimulo": ["mundo:africa"], "opcoes": [{"v": "emoji:🦓", "nome": "zebra"}, {"v": "emoji:🐨", "nome": "coala"}, {"v": "emoji:🐧", "nome": "pinguim"}], "certa": 0, "reforco": "Isso! A zebra vive na África."},
+   {"fala": "Mais um animal da África. Toque no hipopótamo.", "estimulo": ["mundo:africa"], "opcoes": [{"v": "emoji:🦛", "nome": "hipopótamo"}, {"v": "emoji:🦙", "nome": "lhama"}, {"v": "emoji:🐼", "nome": "panda"}], "certa": 0, "reforco": "Isso! O hipopótamo vive nos rios e lagos da África."}
+  ]
+ },
+ {
+  "id": "mun-45-02",
+  "categoria": "mundo",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Animais da Ásia",
+  "figura": "emoji:🐼",
+  "figuraNome": "do panda",
+  "instrucao": "Escute e toque no animal que vive no lugar pintado no mapa.",
+  "dica": "O lugar colorido no mapa é a Ásia. Pense: esse animal vive lá?",
+  "revisar": "O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"fala": "Este lugar colorido é a Ásia. Toque no animal que vive na Ásia.", "estimulo": ["mundo:asia"], "opcoes": [{"v": "emoji:🐼", "nome": "panda"}, {"v": "emoji:🦒", "nome": "girafa"}, {"v": "emoji:🦘", "nome": "canguru"}], "certa": 0, "reforco": "Isso! O panda vive na Ásia, na China."},
+   {"fala": "Na Ásia vive um gato bem grande, com listras. Toque nele.", "estimulo": ["mundo:asia"], "opcoes": [{"v": "emoji:🐅", "nome": "tigre"}, {"v": "emoji:🦙", "nome": "lhama"}, {"v": "emoji:🐨", "nome": "coala"}], "certa": 0, "reforco": "Isso! O tigre vive na Ásia."},
+   {"fala": "Toque no orangotango, um macaco grande e alaranjado que vive na Ásia.", "estimulo": ["mundo:asia"], "opcoes": [{"v": "emoji:🦧", "nome": "orangotango"}, {"v": "emoji:🐧", "nome": "pinguim"}, {"v": "emoji:🦘", "nome": "canguru"}], "certa": 0, "reforco": "Isso! O orangotango vive nas florestas da Ásia."}
+  ]
+ },
+ {
+  "id": "mun-45-03",
+  "categoria": "mundo",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Quem vive onde?",
+  "figura": "emoji:🦘",
+  "figuraNome": "do canguru",
+  "instrucao": "Escute e toque no animal que vive no lugar pintado no mapa.",
+  "dica": "Canguru e coala vivem na Oceania. Muitos pinguins vivem na Antártida. A lhama vive na América do Sul.",
+  "revisar": "O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"fala": "Este lugar colorido é a Oceania. Toque no animal que vive na Oceania.", "estimulo": ["mundo:oceania"], "opcoes": [{"v": "emoji:🦘", "nome": "canguru"}, {"v": "emoji:🦒", "nome": "girafa"}, {"v": "emoji:🐼", "nome": "panda"}], "certa": 0, "reforco": "Isso! O canguru vive na Austrália, na Oceania."},
+   {"fala": "Este é um lugar gelado, a Antártida. Toque no animal que vive lá.", "estimulo": ["mundo:antartida"], "opcoes": [{"v": "emoji:🐧", "nome": "pinguim"}, {"v": "emoji:🦒", "nome": "girafa"}, {"v": "emoji:🐅", "nome": "tigre"}], "certa": 0, "reforco": "Isso! Muitos pinguins vivem na Antártida."},
+   {"fala": "Este lugar colorido é a América do Sul, onde fica o Brasil. Toque no animal que vive na América do Sul.", "estimulo": ["mundo:america-sul"], "opcoes": [{"v": "emoji:🦙", "nome": "lhama"}, {"v": "emoji:🐼", "nome": "panda"}, {"v": "emoji:🦘", "nome": "canguru"}], "certa": 0, "reforco": "Isso! A lhama vive nas montanhas da América do Sul."},
+   {"fala": "Mais um animal da Oceania. Toque no coala.", "estimulo": ["mundo:oceania"], "opcoes": [{"v": "emoji:🐨", "nome": "coala"}, {"v": "emoji:🦓", "nome": "zebra"}, {"v": "emoji:🐧", "nome": "pinguim"}], "certa": 0, "reforco": "Isso! O coala vive na Austrália e come folhas de eucalipto."}
+  ]
+ },
+ {
+  "id": "mun-45-04",
+  "categoria": "mundo",
+  "perfil": "4-5",
+  "mecanica": "ligar",
+  "titulo": "Cada animal no seu lugar",
+  "figura": "emoji:🦓",
+  "figuraNome": "da zebra",
+  "instrucao": "Ligue cada animal ao lugar onde ele vive. Arraste o dedo do animal até o mapa.",
+  "dica": "Girafa e zebra: África. Panda: Ásia. Canguru: Oceania. Pinguim: Antártida. Lhama: América do Sul.",
+  "revisar": "O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:🦒", "nome": "girafa"}, "mundo:africa"], [{"v": "emoji:🐼", "nome": "panda"}, "mundo:asia"], [{"v": "emoji:🦘", "nome": "canguru"}, "mundo:oceania"]], "reforco": "Muito bem! Girafa na África, panda na Ásia e canguru na Oceania!"},
+   {"pares": [[{"v": "emoji:🐧", "nome": "pinguim"}, "mundo:antartida"], [{"v": "emoji:🦙", "nome": "lhama"}, "mundo:america-sul"], [{"v": "emoji:🦓", "nome": "zebra"}, "mundo:africa"]], "reforco": "Muito bem! Pinguim na Antártida, lhama na América do Sul e zebra na África!"}
+  ]
+ },
+ {
+  "id": "mun-45-05",
+  "categoria": "mundo",
+  "perfil": "4-5",
+  "mecanica": "memoria",
+  "titulo": "Memória das bandeiras",
+  "figura": "emoji:🇯🇵",
+  "figuraNome": "da bandeira do Japão",
+  "instrucao": "Vire duas cartas e encontre as bandeiras iguais.",
+  "dica": "Olhe as cores e as formas de cada bandeira.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], [{"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}], [{"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}, {"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}]], "reforco": "Você achou todas as bandeiras iguais!"},
+   {"pares": [[{"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}, {"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}], [{"v": "emoji:🇫🇷", "nome": "bandeira da França"}, {"v": "emoji:🇫🇷", "nome": "bandeira da França"}], [{"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}]], "reforco": "Você achou todas as bandeiras iguais!"}
+  ]
+ },
+ {
+  "id": "mun-45-06",
+  "categoria": "mundo",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Formas e cores das bandeiras",
+  "figura": "emoji:🇨🇦",
+  "figuraNome": "da bandeira do Canadá",
+  "instrucao": "Escute a pista e toque na bandeira certa.",
+  "dica": "Procure a cor e a forma que eu falei.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque na bandeira que tem uma bola vermelha no meio.", "opcoes": [{"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇫🇷", "nome": "bandeira da França"}], "certa": 0, "reforco": "Isso! É a bandeira do Japão."},
+   {"fala": "Toque na bandeira que tem uma folha vermelha.", "opcoes": [{"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, {"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}], "certa": 0, "reforco": "Isso! É a bandeira do Canadá."},
+   {"fala": "Toque na bandeira que tem um losango amarelo.", "opcoes": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, {"v": "emoji:🇫🇷", "nome": "bandeira da França"}], "certa": 0, "reforco": "Isso! É a bandeira do Brasil."},
+   {"fala": "Toque na bandeira que tem muitas estrelas e listras.", "opcoes": [{"v": "emoji:🇺🇸", "nome": "bandeira dos Estados Unidos"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, {"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}], "certa": 0, "reforco": "Isso! É a bandeira dos Estados Unidos."}
+  ]
+ },
+ {
+  "id": "mun-45-07",
+  "categoria": "mundo",
+  "perfil": "4-5",
+  "mecanica": "classificar",
+  "titulo": "Cada um no seu continente",
+  "figura": "emoji:🐅",
+  "figuraNome": "do tigre",
+  "instrucao": "Arraste cada animal para o lugar onde ele vive. Toque no mapa para ouvir o nome.",
+  "dica": "Girafa, zebra e hipopótamo vivem na África. Panda, tigre e orangotango vivem na Ásia.",
+  "revisar": "O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"grupos": ["mundo:africa", "mundo:asia"], "itens": [{"v": "emoji:🦒", "nome": "girafa", "g": 0}, {"v": "emoji:🦓", "nome": "zebra", "g": 0}, {"v": "emoji:🦛", "nome": "hipopótamo", "g": 0}, {"v": "emoji:🐼", "nome": "panda", "g": 1}, {"v": "emoji:🐅", "nome": "tigre", "g": 1}, {"v": "emoji:🦧", "nome": "orangotango", "g": 1}], "reforco": "Muito bem! Cada animal no seu continente!"},
+   {"grupos": ["mundo:africa", "mundo:america-sul"], "itens": [{"v": "emoji:🦍", "nome": "gorila", "g": 0}, {"v": "emoji:🦒", "nome": "girafa", "g": 0}, {"v": "emoji:🦓", "nome": "zebra", "g": 0}, {"v": "emoji:🦙", "nome": "lhama", "g": 1}, {"v": "ilu:tucano", "nome": "tucano", "g": 1}, {"v": "emoji:🦥", "nome": "preguiça", "g": 1}], "dica": "Gorila, girafa e zebra vivem na África. Lhama, tucano e preguiça vivem na América do Sul.", "reforco": "Muito bem! África e América do Sul!"}
+  ]
+ },
+ {
+  "id": "mun-45-08",
+  "categoria": "mundo",
+  "perfil": "4-5",
+  "mecanica": "sequencia",
+  "titulo": "Bandeiras em fila",
+  "figura": "emoji:🇮🇹",
+  "figuraNome": "da bandeira da Itália",
+  "instrucao": "Olhe a fila de bandeiras e toque na que vem depois.",
+  "dica": "As bandeiras se repetem sempre na mesma ordem.",
+  "revisar": "",
+  "rodadas": [
+   {"itens": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, "?"], "opcoes": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, {"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}], "certa": 0, "reforco": "Isso! Brasil, Japão, Brasil, Japão... e Brasil!"},
+   {"itens": [{"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}, {"v": "emoji:🇫🇷", "nome": "bandeira da França"}, {"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}, {"v": "emoji:🇫🇷", "nome": "bandeira da França"}, "?"], "opcoes": [{"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}, {"v": "emoji:🇫🇷", "nome": "bandeira da França"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}], "certa": 0, "reforco": "Isso! Itália, França, Itália, França... e Itália!"},
+   {"itens": [{"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}, {"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, {"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}, {"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}, "?"], "opcoes": [{"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, {"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}], "certa": 0, "reforco": "Isso! Duas do Canadá, uma do Japão!"}
+  ]
+ },
+ {
+  "id": "mun-45-09",
+  "categoria": "mundo",
+  "perfil": "4-5",
+  "mecanica": "programar",
+  "titulo": "Pinguim no gelo",
+  "figura": "emoji:🐧",
+  "figuraNome": "do pinguim",
+  "instrucao": "Toque nas setas para levar o pinguim até o gelo. Depois toque no botão verde.",
+  "dica": "Escolha uma seta de cada vez e veja para onde o pinguim vai.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Leve o pinguim até o gelo. Toque nas setas e depois no botão verde.", "grade": [3, 3], "inicio": [0, 1], "objetivo": [2, 1], "personagem": {"v": "emoji:🐧", "nome": "pinguim"}, "alvo": {"v": "emoji:🧊", "nome": "gelo"}, "max": 3, "reforco": "Isso! O pinguim chegou no gelo!"},
+   {"fala": "Cuidado com a pedra! Mostre o caminho com as setas.", "grade": [3, 3], "inicio": [0, 0], "objetivo": [1, 2], "obstaculos": [[1, 1]], "personagem": {"v": "emoji:🐧", "nome": "pinguim"}, "alvo": {"v": "emoji:🧊", "nome": "gelo"}, "obstaculo": "emoji:🪨", "max": 3, "reforco": "Isso! Você desviou da pedra!"},
+   {"fala": "Mais um caminho. Toque nas setas.", "grade": [3, 3], "inicio": [2, 2], "objetivo": [0, 1], "obstaculos": [[1, 1]], "personagem": {"v": "emoji:🐧", "nome": "pinguim"}, "alvo": {"v": "emoji:🧊", "nome": "gelo"}, "obstaculo": "emoji:🪨", "max": 3, "reforco": "Isso! O pinguim chegou!"}
+  ]
+ },
+ {
+  "id": "mun-45-10",
+  "categoria": "mundo",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Onde cada um vive",
+  "figura": "emoji:🏜️",
+  "figuraNome": "do deserto",
+  "instrucao": "Escute onde o animal vive e toque no lugar certo.",
+  "dica": "Pense: esse lugar é gelado, seco ou cheio de árvores?",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Muitos pinguins vivem onde tem muito gelo. Toque no gelo.", "estimulo": [{"v": "emoji:🐧", "nome": "pinguim"}], "opcoes": [{"v": "emoji:🧊", "nome": "gelo"}, {"v": "emoji:🏜️", "nome": "deserto"}, {"v": "emoji:🌳", "nome": "árvore"}], "certa": 0, "reforco": "Isso! Muitos pinguins vivem no gelo e nadam na água gelada."},
+   {"fala": "O dromedário vive no deserto, onde quase não chove. Toque no deserto.", "estimulo": [{"v": "emoji:🐪", "nome": "dromedário"}], "opcoes": [{"v": "emoji:🏜️", "nome": "deserto"}, {"v": "emoji:🧊", "nome": "gelo"}, {"v": "emoji:🏔️", "nome": "montanha"}], "certa": 0, "reforco": "Isso! O dromedário vive no deserto."},
+   {"fala": "O macaco vive nas árvores da floresta. Toque na árvore.", "estimulo": [{"v": "emoji:🐒", "nome": "macaco"}], "opcoes": [{"v": "emoji:🌳", "nome": "árvore"}, {"v": "emoji:🏜️", "nome": "deserto"}, {"v": "emoji:🧊", "nome": "gelo"}], "certa": 0, "reforco": "Isso! O macaco sobe nas árvores."},
+   {"fala": "A lhama vive nas montanhas. Toque na montanha.", "estimulo": [{"v": "emoji:🦙", "nome": "lhama"}], "opcoes": [{"v": "emoji:🏔️", "nome": "montanha"}, {"v": "emoji:🏜️", "nome": "deserto"}, {"v": "emoji:🌳", "nome": "árvore"}], "certa": 0, "reforco": "Isso! A lhama vive nas montanhas da América do Sul."}
+  ]
+ },
+ {
+  "id": "mun-67-01",
+  "categoria": "mundo",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Que continente é este?",
+  "figura": "emoji:🌍",
+  "figuraNome": "do globo",
+  "instrucao": "Olhe o lugar colorido no mapa e toque no nome do continente.",
+  "dica": "Toque nos nomes para ouvir. A África fica no meio do mapa; a Ásia é bem grande e fica à direita.",
+  "revisar": "O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"estimulo": ["mundo:africa"], "opcoes": ["txt:ÁFRICA", "txt:ÁSIA", "txt:EUROPA"], "certa": 0, "reforco": "Isso! Esta é a África."},
+   {"estimulo": ["mundo:asia"], "opcoes": ["txt:ÁSIA", "txt:OCEANIA", "txt:ÁFRICA"], "certa": 0, "reforco": "Isso! Esta é a Ásia."},
+   {"estimulo": ["mundo:europa"], "opcoes": ["txt:EUROPA", "txt:ÁFRICA", "txt:OCEANIA"], "certa": 0, "reforco": "Isso! Esta é a Europa."},
+   {"estimulo": ["mundo:oceania"], "opcoes": ["txt:OCEANIA", "txt:ÁSIA", "txt:ANTÁRTIDA"], "certa": 0, "reforco": "Isso! A Oceania tem a Austrália e muitas ilhas."},
+   {"estimulo": ["mundo:antartida"], "opcoes": ["txt:ANTÁRTIDA", "txt:EUROPA", "txt:ÁFRICA"], "certa": 0, "reforco": "Isso! A Antártida é coberta de gelo."}
+  ]
+ },
+ {
+  "id": "mun-67-02",
+  "categoria": "mundo",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Os oceanos",
+  "figura": "emoji:🌊",
+  "figuraNome": "da onda",
+  "instrucao": "Olhe o oceano destacado no mapa e toque no nome dele.",
+  "dica": "O Atlântico fica entre a América e a África. O Pacífico fica do outro lado da América. O Índico fica embaixo da Ásia. O Ártico fica lá em cima, no norte.",
+  "revisar": "O número de oceanos e o nome do oceano ao redor da Antártida (Antártico ou Austral) variam conforme a fonte; validar com o pedagogo.  O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"estimulo": ["mundo:oc-atlantico"], "opcoes": ["txt:ATLÂNTICO", "txt:PACÍFICO", "txt:ÍNDICO"], "certa": 0, "reforco": "Isso! O Oceano Atlântico banha o litoral do Brasil."},
+   {"estimulo": ["mundo:oc-pacifico"], "opcoes": ["txt:PACÍFICO", "txt:ÍNDICO", "txt:ATLÂNTICO"], "certa": 0, "reforco": "Isso! O Pacífico é o maior oceano."},
+   {"estimulo": ["mundo:oc-indico"], "opcoes": ["txt:ÍNDICO", "txt:ATLÂNTICO", "txt:PACÍFICO"], "certa": 0, "reforco": "Isso! O Oceano Índico fica entre a África, a Ásia e a Oceania."},
+   {"estimulo": ["mundo:oc-artico"], "opcoes": ["txt:ÁRTICO", "txt:ÍNDICO", "txt:PACÍFICO"], "certa": 0, "reforco": "Isso! O Ártico fica no norte, perto do Polo Norte."}
+  ]
+ },
+ {
+  "id": "mun-67-03",
+  "categoria": "mundo",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Perguntas sobre o mundo",
+  "figura": "emoji:🧭",
+  "figuraNome": "da bússola",
+  "instrucao": "Escute a pergunta e toque no mapa certo.",
+  "dica": "Toque em cada mapa para ouvir o nome do lugar pintado.",
+  "revisar": "O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"fala": "Em qual continente fica o Brasil?", "opcoes": ["mundo:america-sul", "mundo:africa", "mundo:europa"], "certa": 0, "reforco": "Isso! O Brasil fica na América do Sul."},
+   {"fala": "Qual oceano banha o litoral do Brasil?", "opcoes": ["mundo:oc-atlantico", "mundo:oc-pacifico", "mundo:oc-indico"], "certa": 0, "reforco": "Isso! O litoral do Brasil é banhado pelo Oceano Atlântico."},
+   {"fala": "Qual continente é quase todo coberto de gelo?", "opcoes": ["mundo:antartida", "mundo:africa", "mundo:oceania"], "certa": 0, "reforco": "Isso! A Antártida é quase toda coberta de gelo."},
+   {"fala": "Qual é o maior oceano do mundo?", "opcoes": ["mundo:oc-pacifico", "mundo:oc-atlantico", "mundo:oc-artico"], "certa": 0, "reforco": "Isso! O Pacífico é o maior oceano do mundo."}
+  ]
+ },
+ {
+  "id": "mun-67-04",
+  "categoria": "mundo",
+  "perfil": "6-7",
+  "mecanica": "ligar",
+  "titulo": "Bandeira e país",
+  "figura": "emoji:🇦🇷",
+  "figuraNome": "da bandeira da Argentina",
+  "instrucao": "Ligue cada bandeira ao nome do país. Toque no nome para ouvir.",
+  "dica": "O Brasil tem um losango amarelo; o Japão, uma bola vermelha; o Canadá, uma folha vermelha.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, "txt:BRASIL"], [{"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, "txt:ARGENTINA"], [{"v": "emoji:🇵🇹", "nome": "bandeira de Portugal"}, "txt:PORTUGAL"], [{"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, "txt:JAPÃO"]], "reforco": "Muito bem! Você ligou todas as bandeiras!"},
+   {"pares": [[{"v": "emoji:🇫🇷", "nome": "bandeira da França"}, "txt:FRANÇA"], [{"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}, "txt:ITÁLIA"], [{"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}, "txt:CANADÁ"], [{"v": "emoji:🇲🇽", "nome": "bandeira do México"}, "txt:MÉXICO"]], "reforco": "Muito bem! Você ligou todas as bandeiras!"}
+  ]
+ },
+ {
+  "id": "mun-67-05",
+  "categoria": "mundo",
+  "perfil": "6-7",
+  "mecanica": "memoria",
+  "titulo": "Memória dos países",
+  "figura": "emoji:🇵🇹",
+  "figuraNome": "da bandeira de Portugal",
+  "instrucao": "Vire duas cartas. Encontre a bandeira e o nome do país.",
+  "dica": "Escute o nome quando a carta virar e lembre onde ela estava.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, "txt:BRASIL"], [{"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, "txt:JAPÃO"], [{"v": "emoji:🇵🇹", "nome": "bandeira de Portugal"}, "txt:PORTUGAL"], [{"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, "txt:ARGENTINA"]], "reforco": "Você achou todos os pares!"},
+   {"pares": [[{"v": "emoji:🇨🇳", "nome": "bandeira da China"}, "txt:CHINA"], [{"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}, "txt:ITÁLIA"], [{"v": "emoji:🇺🇸", "nome": "bandeira dos Estados Unidos"}, "txt:ESTADOS UNIDOS"], [{"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}, "txt:CANADÁ"]], "reforco": "Você achou todos os pares!"}
+  ]
+ },
+ {
+  "id": "mun-67-06",
+  "categoria": "mundo",
+  "perfil": "6-7",
+  "mecanica": "classificar",
+  "titulo": "Animais pelo mundo",
+  "figura": "emoji:🐨",
+  "figuraNome": "do coala",
+  "instrucao": "Arraste cada animal para o continente onde ele vive. Toque no mapa para ouvir o nome.",
+  "dica": "Girafa e zebra: África. Panda e tigre: Ásia. Canguru e coala: Oceania.",
+  "revisar": "O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"grupos": ["mundo:africa", "mundo:asia", "mundo:oceania"], "itens": [{"v": "emoji:🦒", "nome": "girafa", "g": 0}, {"v": "emoji:🦓", "nome": "zebra", "g": 0}, {"v": "emoji:🐼", "nome": "panda", "g": 1}, {"v": "emoji:🐅", "nome": "tigre", "g": 1}, {"v": "emoji:🦘", "nome": "canguru", "g": 2}, {"v": "emoji:🐨", "nome": "coala", "g": 2}], "reforco": "Muito bem! África, Ásia e Oceania!"},
+   {"grupos": ["mundo:america-sul", "mundo:africa", "mundo:antartida"], "itens": [{"v": "emoji:🦙", "nome": "lhama", "g": 0}, {"v": "ilu:tucano", "nome": "tucano", "g": 0}, {"v": "emoji:🦥", "nome": "preguiça", "g": 0}, {"v": "emoji:🦍", "nome": "gorila", "g": 1}, {"v": "emoji:🦛", "nome": "hipopótamo", "g": 1}, {"v": "emoji:🐧", "nome": "pinguim", "g": 2}], "dica": "Lhama, tucano e preguiça: América do Sul. Gorila e hipopótamo: África. Pinguim: Antártida.", "reforco": "Muito bem! Cada animal no seu lugar!"}
+  ]
+ },
+ {
+  "id": "mun-67-07",
+  "categoria": "mundo",
+  "perfil": "6-7",
+  "mecanica": "montar",
+  "titulo": "Nomes de países",
+  "figura": "emoji:🇨🇱",
+  "figuraNome": "da bandeira do Chile",
+  "instrucao": "Monte o nome do país com as sílabas. Toque nas peças na ordem certa.",
+  "dica": "Fale o nome devagar e escute cada pedacinho.",
+  "revisar": "Divisão silábica com ditongo crescente no fim (I-tá-lia, Tó-quio, Vi-tó-ria): confirmar a convenção com o pedagogo.",
+  "rodadas": [
+   {"fala": "Monte o nome deste país: Japão.", "imagem": {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, "palavra": "Japão", "alvo": ["JA", "PÃO"], "extras": ["PA"], "reforco": "Isso! JA, PÃO: Japão!"},
+   {"fala": "Monte o nome deste país: Chile.", "imagem": {"v": "emoji:🇨🇱", "nome": "bandeira do Chile"}, "palavra": "Chile", "alvo": ["CHI", "LE"], "extras": ["LA"], "reforco": "Isso! CHI, LE: Chile!"},
+   {"fala": "Monte o nome deste país: Peru.", "imagem": {"v": "emoji:🇵🇪", "nome": "bandeira do Peru"}, "palavra": "Peru", "alvo": ["PE", "RU"], "extras": ["RO"], "reforco": "Isso! PE, RU: Peru!"},
+   {"fala": "Monte o nome deste país: México.", "imagem": {"v": "emoji:🇲🇽", "nome": "bandeira do México"}, "palavra": "México", "alvo": ["MÉ", "XI", "CO"], "extras": ["CA"], "reforco": "Isso! MÉ, XI, CO: México!"},
+   {"fala": "Monte o nome deste país: Itália.", "imagem": {"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}, "palavra": "Itália", "alvo": ["I", "TÁ", "LIA"], "extras": ["LO"], "reforco": "Isso! I, TÁ, LIA: Itália!"}
+  ]
+ },
+ {
+  "id": "mun-67-08",
+  "categoria": "mundo",
+  "perfil": "6-7",
+  "mecanica": "programar",
+  "titulo": "Viagem de avião",
+  "figura": "emoji:✈️",
+  "figuraNome": "do avião",
+  "instrucao": "Toque nas setas para levar o avião até a bandeira. Depois toque no botão verde.",
+  "dica": "Desvie das nuvens e escolha uma seta de cada vez.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Leve o avião até o Japão.", "grade": [4, 3], "inicio": [0, 2], "objetivo": [3, 0], "obstaculos": [[1, 1], [2, 1]], "personagem": {"v": "emoji:✈️", "nome": "avião"}, "alvo": {"v": "emoji:🇯🇵", "nome": "bandeira do Japão"}, "obstaculo": "emoji:☁️", "max": 5, "reforco": "Isso! O avião chegou ao Japão!"},
+   {"fala": "Agora leve o avião até a Itália.", "grade": [4, 3], "inicio": [3, 2], "objetivo": [0, 0], "obstaculos": [[1, 1], [2, 0]], "personagem": {"v": "emoji:✈️", "nome": "avião"}, "alvo": {"v": "emoji:🇮🇹", "nome": "bandeira da Itália"}, "obstaculo": "emoji:☁️", "max": 5, "reforco": "Isso! O avião chegou à Itália!"},
+   {"fala": "Leve o avião até a Argentina.", "grade": [4, 3], "inicio": [0, 0], "objetivo": [3, 2], "obstaculos": [[1, 0], [2, 2]], "personagem": {"v": "emoji:✈️", "nome": "avião"}, "alvo": {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, "obstaculo": "emoji:☁️", "max": 5, "reforco": "Isso! O avião chegou à Argentina!"}
+  ]
+ },
+ {
+  "id": "mun-67-09",
+  "categoria": "mundo",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Em que continente fica?",
+  "figura": "emoji:🇦🇴",
+  "figuraNome": "da bandeira de Angola",
+  "instrucao": "Escute o continente e toque na bandeira do país que fica lá. Toque nas bandeiras para ouvir os nomes.",
+  "dica": "Argentina: América do Sul. Portugal: Europa. Japão: Ásia. Angola: África. Austrália: Oceania.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Qual destes países fica na América do Sul?", "opcoes": [{"v": "emoji:🇦🇷", "nome": "bandeira da Argentina", "legenda": "Argentina"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão", "legenda": "Japão"}, {"v": "emoji:🇫🇷", "nome": "bandeira da França", "legenda": "França"}], "certa": 0, "reforco": "Isso! A Argentina fica na América do Sul e é vizinha do Brasil."},
+   {"fala": "Qual destes países fica na Europa?", "opcoes": [{"v": "emoji:🇵🇹", "nome": "bandeira de Portugal", "legenda": "Portugal"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil", "legenda": "Brasil"}, {"v": "emoji:🇨🇳", "nome": "bandeira da China", "legenda": "China"}], "certa": 0, "reforco": "Isso! Portugal fica na Europa."},
+   {"fala": "Qual destes países fica na Ásia?", "opcoes": [{"v": "emoji:🇯🇵", "nome": "bandeira do Japão", "legenda": "Japão"}, {"v": "emoji:🇮🇹", "nome": "bandeira da Itália", "legenda": "Itália"}, {"v": "emoji:🇲🇽", "nome": "bandeira do México", "legenda": "México"}], "certa": 0, "reforco": "Isso! O Japão fica na Ásia."},
+   {"fala": "Qual destes países fica na África?", "opcoes": [{"v": "emoji:🇦🇴", "nome": "bandeira de Angola", "legenda": "Angola"}, {"v": "emoji:🇨🇦", "nome": "bandeira do Canadá", "legenda": "Canadá"}, {"v": "emoji:🇦🇺", "nome": "bandeira da Austrália", "legenda": "Austrália"}], "certa": 0, "reforco": "Isso! Angola fica na África. Lá também se fala português."},
+   {"fala": "Qual destes países fica na Oceania?", "opcoes": [{"v": "emoji:🇦🇺", "nome": "bandeira da Austrália", "legenda": "Austrália"}, {"v": "emoji:🇵🇹", "nome": "bandeira de Portugal", "legenda": "Portugal"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina", "legenda": "Argentina"}], "certa": 0, "reforco": "Isso! A Austrália fica na Oceania."}
+  ]
+ },
+ {
+  "id": "mun-67-10",
+  "categoria": "mundo",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Onde se fala português?",
+  "figura": "emoji:🇲🇿",
+  "figuraNome": "da bandeira de Moçambique",
+  "instrucao": "Escute e toque na bandeira do país onde se fala português.",
+  "dica": "O português é a língua do Brasil, de Portugal e também de países da África, como Angola e Moçambique.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Em qual destes países se fala português?", "opcoes": [{"v": "emoji:🇵🇹", "nome": "bandeira de Portugal", "legenda": "Portugal"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão", "legenda": "Japão"}, {"v": "emoji:🇫🇷", "nome": "bandeira da França", "legenda": "França"}], "certa": 0, "reforco": "Isso! Em Portugal se fala português, como no Brasil."},
+   {"fala": "E agora? Em qual destes países se fala português?", "opcoes": [{"v": "emoji:🇦🇴", "nome": "bandeira de Angola", "legenda": "Angola"}, {"v": "emoji:🇨🇳", "nome": "bandeira da China", "legenda": "China"}, {"v": "emoji:🇩🇪", "nome": "bandeira da Alemanha", "legenda": "Alemanha"}], "certa": 0, "reforco": "Isso! Em Angola, na África, também se fala português."},
+   {"fala": "Mais uma: em qual destes países se fala português?", "opcoes": [{"v": "emoji:🇲🇿", "nome": "bandeira de Moçambique", "legenda": "Moçambique"}, {"v": "emoji:🇮🇹", "nome": "bandeira da Itália", "legenda": "Itália"}, {"v": "emoji:🇺🇸", "nome": "bandeira dos Estados Unidos", "legenda": "Estados Unidos"}], "certa": 0, "reforco": "Isso! Em Moçambique também se fala português."}
+  ]
+ },
+ {
+  "id": "mun-8-01",
+  "categoria": "mundo",
+  "perfil": "8",
+  "mecanica": "classificar",
+  "titulo": "Países por continente",
+  "figura": "emoji:🇩🇪",
+  "figuraNome": "da bandeira da Alemanha",
+  "instrucao": "Leia o nome de cada país e arraste para o seu continente.",
+  "dica": "Toque na bandeira para ouvir o nome do país.",
+  "revisar": "O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"grupos": ["txt:AMÉRICA DO SUL", "txt:EUROPA", "txt:ÁSIA"], "itens": [{"v": "emoji:🇨🇱", "nome": "bandeira do Chile", "legenda": "Chile", "g": 0}, {"v": "emoji:🇵🇪", "nome": "bandeira do Peru", "legenda": "Peru", "g": 0}, {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai", "legenda": "Uruguai", "g": 0}, {"v": "emoji:🇪🇸", "nome": "bandeira da Espanha", "legenda": "Espanha", "g": 1}, {"v": "emoji:🇩🇪", "nome": "bandeira da Alemanha", "legenda": "Alemanha", "g": 1}, {"v": "emoji:🇫🇷", "nome": "bandeira da França", "legenda": "França", "g": 1}, {"v": "emoji:🇨🇳", "nome": "bandeira da China", "legenda": "China", "g": 2}, {"v": "emoji:🇮🇳", "nome": "bandeira da Índia", "legenda": "Índia", "g": 2}, {"v": "emoji:🇰🇷", "nome": "bandeira da Coreia do Sul", "legenda": "Coreia do Sul", "g": 2}], "reforco": "Muito bem! Cada país no seu continente!"},
+   {"grupos": ["txt:ÁFRICA", "txt:OCEANIA", "txt:AMÉRICA DO NORTE"], "itens": [{"v": "emoji:🇳🇬", "nome": "bandeira da Nigéria", "legenda": "Nigéria", "g": 0}, {"v": "emoji:🇰🇪", "nome": "bandeira do Quênia", "legenda": "Quênia", "g": 0}, {"v": "emoji:🇦🇴", "nome": "bandeira de Angola", "legenda": "Angola", "g": 0}, {"v": "emoji:🇦🇺", "nome": "bandeira da Austrália", "legenda": "Austrália", "g": 1}, {"v": "emoji:🇳🇿", "nome": "bandeira da Nova Zelândia", "legenda": "Nova Zelândia", "g": 1}, {"v": "emoji:🇫🇯", "nome": "bandeira de Fiji", "legenda": "Fiji", "g": 1}, {"v": "emoji:🇨🇦", "nome": "bandeira do Canadá", "legenda": "Canadá", "g": 2}, {"v": "emoji:🇺🇸", "nome": "bandeira dos Estados Unidos", "legenda": "Estados Unidos", "g": 2}, {"v": "emoji:🇲🇽", "nome": "bandeira do México", "legenda": "México", "g": 2}], "reforco": "Muito bem! Cada país no seu continente!"}
+  ]
+ },
+ {
+  "id": "mun-8-02",
+  "categoria": "mundo",
+  "perfil": "8",
+  "mecanica": "ligar",
+  "titulo": "País e capital",
+  "figura": "emoji:🗼",
+  "figuraNome": "da Torre de Tóquio",
+  "instrucao": "Ligue cada país à sua capital. Toque nos nomes para ouvir.",
+  "dica": "A capital é a cidade onde fica o governo do país.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:🇵🇹", "nome": "bandeira de Portugal", "legenda": "Portugal"}, "txt:LISBOA"], [{"v": "emoji:🇫🇷", "nome": "bandeira da França", "legenda": "França"}, "txt:PARIS"], [{"v": "emoji:🇮🇹", "nome": "bandeira da Itália", "legenda": "Itália"}, "txt:ROMA"], [{"v": "emoji:🇪🇸", "nome": "bandeira da Espanha", "legenda": "Espanha"}, "txt:MADRI"]], "reforco": "Muito bem! Lisboa, Paris, Roma e Madri!"},
+   {"pares": [[{"v": "emoji:🇯🇵", "nome": "bandeira do Japão", "legenda": "Japão"}, "txt:TÓQUIO"], [{"v": "emoji:🇨🇳", "nome": "bandeira da China", "legenda": "China"}, "txt:PEQUIM"], [{"v": "emoji:🇦🇷", "nome": "bandeira da Argentina", "legenda": "Argentina"}, "txt:BUENOS AIRES"], [{"v": "emoji:🇨🇱", "nome": "bandeira do Chile", "legenda": "Chile"}, "txt:SANTIAGO"]], "reforco": "Muito bem! Tóquio, Pequim, Buenos Aires e Santiago!"},
+   {"pares": [[{"v": "emoji:🇨🇦", "nome": "bandeira do Canadá", "legenda": "Canadá"}, "txt:OTTAWA"], [{"v": "emoji:🇺🇸", "nome": "bandeira dos Estados Unidos", "legenda": "Estados Unidos"}, "txt:WASHINGTON"], [{"v": "emoji:🇦🇺", "nome": "bandeira da Austrália", "legenda": "Austrália"}, "txt:CAMBERRA"], [{"v": "emoji:🇲🇽", "nome": "bandeira do México", "legenda": "México"}, "txt:CIDADE DO MÉXICO"]], "reforco": "Muito bem! Você conhece muitas capitais!"}
+  ]
+ },
+ {
+  "id": "mun-8-03",
+  "categoria": "mundo",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Qual é a capital?",
+  "figura": "emoji:🗺️",
+  "figuraNome": "do mapa-múndi",
+  "instrucao": "Leia a pergunta, escute e toque na capital certa.",
+  "dica": "Cuidado: nem sempre a cidade mais famosa é a capital.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Qual é a capital da Austrália?", "estimulo": [{"v": "emoji:🇦🇺", "nome": "bandeira da Austrália", "legenda": "Austrália"}], "opcoes": ["txt:CAMBERRA", "txt:SYDNEY", "txt:MELBOURNE", "txt:WELLINGTON"], "certa": 0, "reforco": "Isso! A capital da Austrália é Camberra, e não Sydney!"},
+   {"fala": "Qual é a capital do Canadá?", "estimulo": [{"v": "emoji:🇨🇦", "nome": "bandeira do Canadá", "legenda": "Canadá"}], "opcoes": ["txt:OTTAWA", "txt:TORONTO", "txt:MONTREAL", "txt:VANCOUVER"], "certa": 0, "reforco": "Isso! A capital do Canadá é Ottawa."},
+   {"fala": "Qual é a capital dos Estados Unidos?", "estimulo": [{"v": "emoji:🇺🇸", "nome": "bandeira dos Estados Unidos", "legenda": "Estados Unidos"}], "opcoes": ["txt:WASHINGTON", "txt:NOVA YORK", "txt:LOS ANGELES", "txt:CHICAGO"], "certa": 0, "reforco": "Isso! A capital dos Estados Unidos é Washington."},
+   {"fala": "Qual é a capital da Argentina?", "estimulo": [{"v": "emoji:🇦🇷", "nome": "bandeira da Argentina", "legenda": "Argentina"}], "opcoes": ["txt:BUENOS AIRES", "txt:SANTIAGO", "txt:LIMA", "txt:MONTEVIDÉU"], "certa": 0, "reforco": "Isso! A capital da Argentina é Buenos Aires."},
+   {"fala": "Qual é a capital do Japão?", "estimulo": [{"v": "emoji:🇯🇵", "nome": "bandeira do Japão", "legenda": "Japão"}], "opcoes": ["txt:TÓQUIO", "txt:PEQUIM", "txt:SEUL", "txt:NOVA DÉLHI"], "certa": 0, "reforco": "Isso! A capital do Japão é Tóquio."}
+  ]
+ },
+ {
+  "id": "mun-8-04",
+  "categoria": "mundo",
+  "perfil": "8",
+  "mecanica": "memoria",
+  "titulo": "Vizinhos e capitais",
+  "figura": "emoji:🇺🇾",
+  "figuraNome": "da bandeira do Uruguai",
+  "instrucao": "Vire duas cartas. Encontre o país e a sua capital.",
+  "dica": "Todos estes países são vizinhos do Brasil, na América do Sul.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai", "legenda": "Uruguai"}, "txt:MONTEVIDÉU"], [{"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai", "legenda": "Paraguai"}, "txt:ASSUNÇÃO"], [{"v": "emoji:🇵🇪", "nome": "bandeira do Peru", "legenda": "Peru"}, "txt:LIMA"], [{"v": "emoji:🇨🇴", "nome": "bandeira da Colômbia", "legenda": "Colômbia"}, "txt:BOGOTÁ"], [{"v": "emoji:🇻🇪", "nome": "bandeira da Venezuela", "legenda": "Venezuela"}, "txt:CARACAS"], [{"v": "emoji:🇦🇷", "nome": "bandeira da Argentina", "legenda": "Argentina"}, "txt:BUENOS AIRES"]], "reforco": "Você achou todos os pares!"},
+   {"pares": [[{"v": "emoji:🇬🇾", "nome": "bandeira da Guiana", "legenda": "Guiana"}, "txt:GEORGETOWN"], [{"v": "emoji:🇸🇷", "nome": "bandeira do Suriname", "legenda": "Suriname"}, "txt:PARAMARIBO"], [{"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai", "legenda": "Uruguai"}, "txt:MONTEVIDÉU"], [{"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai", "legenda": "Paraguai"}, "txt:ASSUNÇÃO"]], "reforco": "Você achou todos os pares!"}
+  ]
+ },
+ {
+  "id": "mun-8-05",
+  "categoria": "mundo",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Em qual continente?",
+  "figura": "emoji:🇰🇪",
+  "figuraNome": "da bandeira do Quênia",
+  "instrucao": "Leia o nome do país e toque no nome do continente onde ele fica.",
+  "dica": "Toque nos nomes para ouvir. Lembre do mapa-múndi.",
+  "revisar": "O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"fala": "Em qual continente fica o Quênia?", "estimulo": [{"v": "emoji:🇰🇪", "nome": "bandeira do Quênia", "legenda": "Quênia"}], "opcoes": ["txt:ÁFRICA", "txt:ÁSIA", "txt:AMÉRICA DO SUL"], "certa": 0, "reforco": "Isso! O Quênia fica na África."},
+   {"fala": "Em qual continente fica a Índia?", "estimulo": [{"v": "emoji:🇮🇳", "nome": "bandeira da Índia", "legenda": "Índia"}], "opcoes": ["txt:ÁSIA", "txt:ÁFRICA", "txt:EUROPA"], "certa": 0, "reforco": "Isso! A Índia fica na Ásia."},
+   {"fala": "Em qual continente fica a Alemanha?", "estimulo": [{"v": "emoji:🇩🇪", "nome": "bandeira da Alemanha", "legenda": "Alemanha"}], "opcoes": ["txt:EUROPA", "txt:ÁSIA", "txt:OCEANIA"], "certa": 0, "reforco": "Isso! A Alemanha fica na Europa."},
+   {"fala": "Em qual continente fica a Nova Zelândia?", "estimulo": [{"v": "emoji:🇳🇿", "nome": "bandeira da Nova Zelândia", "legenda": "Nova Zelândia"}], "opcoes": ["txt:OCEANIA", "txt:EUROPA", "txt:AMÉRICA DO NORTE"], "certa": 0, "reforco": "Isso! A Nova Zelândia fica na Oceania."},
+   {"fala": "Em que parte da América fica o México?", "estimulo": [{"v": "emoji:🇲🇽", "nome": "bandeira do México", "legenda": "México"}], "opcoes": ["txt:AMÉRICA DO NORTE", "txt:AMÉRICA DO SUL", "txt:ÁFRICA"], "certa": 0, "reforco": "Isso! O México fica na América do Norte."}
+  ]
+ },
+ {
+  "id": "mun-8-06",
+  "categoria": "mundo",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Os oceanos no mapa",
+  "figura": "emoji:🐋",
+  "figuraNome": "da baleia",
+  "instrucao": "Leia a pergunta, olhe o mapa e toque no oceano certo.",
+  "dica": "Use o mapa: o nome de cada oceano está escrito sobre o mar.",
+  "revisar": "O número de oceanos e o nome do oceano ao redor da Antártida (Antártico ou Austral) variam conforme a fonte; validar com o pedagogo.  O número de continentes varia de 5 a 7 conforme a convenção; o esquema mostra a América em duas partes (do Norte e do Sul). Decidir a convenção com o pedagogo.",
+  "rodadas": [
+   {"fala": "Qual oceano fica entre a América, a Europa e a África?", "estimulo": ["mundo::n"], "opcoes": ["txt:ATLÂNTICO", "txt:PACÍFICO", "txt:ÍNDICO", "txt:ÁRTICO"], "certa": 0, "reforco": "Isso! O Atlântico fica entre a América, a Europa e a África."},
+   {"fala": "Qual oceano fica entre a Ásia e a América?", "estimulo": ["mundo::n"], "opcoes": ["txt:PACÍFICO", "txt:ATLÂNTICO", "txt:ÍNDICO", "txt:ÁRTICO"], "certa": 0, "reforco": "Isso! O Pacífico fica entre a Ásia e a América."},
+   {"fala": "Qual oceano fica entre a África, a Ásia e a Oceania?", "estimulo": ["mundo::n"], "opcoes": ["txt:ÍNDICO", "txt:ATLÂNTICO", "txt:PACÍFICO", "txt:ÁRTICO"], "certa": 0, "reforco": "Isso! Esse é o Oceano Índico."},
+   {"fala": "Qual oceano fica perto do Polo Norte?", "estimulo": ["mundo::n"], "opcoes": ["txt:ÁRTICO", "txt:ÍNDICO", "txt:ATLÂNTICO", "txt:PACÍFICO"], "certa": 0, "reforco": "Isso! O Oceano Ártico fica perto do Polo Norte."}
+  ]
+ },
+ {
+  "id": "mun-8-07",
+  "categoria": "mundo",
+  "perfil": "8",
+  "mecanica": "montar",
+  "titulo": "Capitais em sílabas",
+  "figura": "emoji:🏙️",
+  "figuraNome": "da cidade",
+  "instrucao": "Monte o nome da capital com as sílabas. Toque nas peças na ordem certa.",
+  "dica": "Fale o nome devagar e escute cada pedacinho.",
+  "revisar": "Divisão silábica com ditongo crescente no fim (I-tá-lia, Tó-quio, Vi-tó-ria): confirmar a convenção com o pedagogo.",
+  "rodadas": [
+   {"fala": "Monte o nome da capital de Portugal: Lisboa.", "imagem": {"v": "emoji:🇵🇹", "nome": "bandeira de Portugal", "legenda": "Portugal"}, "palavra": "Lisboa", "alvo": ["LIS", "BO", "A"], "extras": ["BA"], "reforco": "Isso! Lisboa!"},
+   {"fala": "Monte o nome da capital da França: Paris.", "imagem": {"v": "emoji:🇫🇷", "nome": "bandeira da França", "legenda": "França"}, "palavra": "Paris", "alvo": ["PA", "RIS"], "extras": ["RES"], "reforco": "Isso! Paris!"},
+   {"fala": "Monte o nome da capital do Peru: Lima.", "imagem": {"v": "emoji:🇵🇪", "nome": "bandeira do Peru", "legenda": "Peru"}, "palavra": "Lima", "alvo": ["LI", "MA"], "extras": ["MO"], "reforco": "Isso! Lima!"},
+   {"fala": "Monte o nome da capital do Japão: Tóquio.", "imagem": {"v": "emoji:🇯🇵", "nome": "bandeira do Japão", "legenda": "Japão"}, "palavra": "Tóquio", "alvo": ["TÓ", "QUIO"], "extras": ["QUE"], "reforco": "Isso! Tóquio!"},
+   {"fala": "Monte o nome da capital do Chile: Santiago.", "imagem": {"v": "emoji:🇨🇱", "nome": "bandeira do Chile", "legenda": "Chile"}, "palavra": "Santiago", "alvo": ["SAN", "TI", "A", "GO"], "extras": ["TO"], "reforco": "Isso! Santiago!"}
+  ]
+ },
+ {
+  "id": "mun-8-08",
+  "categoria": "mundo",
+  "perfil": "8",
+  "mecanica": "grade",
+  "titulo": "Sudoku das bandeiras",
+  "figura": "emoji:🇵🇾",
+  "figuraNome": "da bandeira do Paraguai",
+  "instrucao": "Complete a grade: cada linha, cada coluna e cada quadrado tem as quatro bandeiras, sem repetir.",
+  "dica": "Procure uma linha ou coluna que já tem três bandeiras e descubra qual falta.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Estas são as bandeiras do Brasil, da Argentina, do Uruguai e do Paraguai, os países que criaram o Mercosul. Complete a grade.", "grade": [[{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, "", {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, ""], ["", {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}, "", {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}], [{"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, "", {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}, ""], ["", {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, "", {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}]], "solucao": [[{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}], [{"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}], [{"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}, {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}], [{"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}, {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}]], "opcoes": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}], "reforco": "Isso! Você completou o sudoku das bandeiras!"},
+   {"fala": "Agora uma grade com mais espaços vazios.", "grade": [["", "", {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}], ["", {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}, "", ""], ["", {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, "", {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}], [{"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}, "", {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, ""]], "solucao": [[{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}], [{"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}], [{"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}, {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}], [{"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}, {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}]], "opcoes": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina"}, {"v": "emoji:🇺🇾", "nome": "bandeira do Uruguai"}, {"v": "emoji:🇵🇾", "nome": "bandeira do Paraguai"}], "reforco": "Isso! Que raciocínio!"}
+  ]
+ },
+ {
+  "id": "mun-8-09",
+  "categoria": "mundo",
+  "perfil": "8",
+  "mecanica": "programar",
+  "titulo": "Volta ao mundo",
+  "figura": "emoji:🧳",
+  "figuraNome": "da mala",
+  "instrucao": "Toque nas setas para levar o avião até a bandeira. Para repetir uma seta, toque no bloco dela. Depois toque no botão verde.",
+  "dica": "Conte quantas casas o avião precisa andar em cada direção e use a repetição.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Leve o avião até a Austrália. Use poucos blocos: você pode repetir uma seta.", "grade": [5, 4], "inicio": [0, 0], "objetivo": [4, 3], "obstaculos": [[2, 0], [2, 1], [2, 2]], "personagem": {"v": "emoji:✈️", "nome": "avião"}, "alvo": {"v": "emoji:🇦🇺", "nome": "bandeira da Austrália"}, "obstaculo": "emoji:☁️", "max": 5, "repetir": true, "reforco": "Isso! O avião chegou à Austrália!"},
+   {"fala": "Agora leve o avião até o Canadá.", "grade": [5, 5], "inicio": [4, 4], "objetivo": [0, 0], "obstaculos": [[1, 1], [2, 1], [3, 1], [1, 3], [2, 3], [3, 3]], "personagem": {"v": "emoji:✈️", "nome": "avião"}, "alvo": {"v": "emoji:🇨🇦", "nome": "bandeira do Canadá"}, "obstaculo": "emoji:☁️", "max": 5, "repetir": true, "reforco": "Isso! O avião chegou ao Canadá!"},
+   {"fala": "Um caminho em zigue-zague até a Índia, com até cinco blocos.", "grade": [5, 5], "inicio": [0, 4], "objetivo": [4, 0], "obstaculos": [[1, 4], [1, 3], [1, 2], [3, 0], [3, 1], [3, 2]], "personagem": {"v": "emoji:✈️", "nome": "avião"}, "alvo": {"v": "emoji:🇮🇳", "nome": "bandeira da Índia"}, "obstaculo": "emoji:☁️", "max": 5, "repetir": true, "reforco": "Isso! Que viagem!"}
+  ]
+ },
+ {
+  "id": "mun-8-10",
+  "categoria": "mundo",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Recordes do mundo",
+  "figura": "emoji:🏆",
+  "figuraNome": "do troféu",
+  "instrucao": "Leia a pergunta e toque na bandeira certa. Toque nas bandeiras para ouvir os nomes.",
+  "dica": "Pense no tamanho de cada país no mapa.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Qual é o maior país do mundo em tamanho?", "opcoes": [{"v": "emoji:🇷🇺", "nome": "bandeira da Rússia", "legenda": "Rússia"}, {"v": "emoji:🇧🇷", "nome": "bandeira do Brasil", "legenda": "Brasil"}, {"v": "emoji:🇨🇳", "nome": "bandeira da China", "legenda": "China"}, {"v": "emoji:🇺🇸", "nome": "bandeira dos Estados Unidos", "legenda": "Estados Unidos"}], "certa": 0, "reforco": "Isso! A Rússia é o maior país do mundo."},
+   {"fala": "Qual é o maior país da América do Sul?", "opcoes": [{"v": "emoji:🇧🇷", "nome": "bandeira do Brasil", "legenda": "Brasil"}, {"v": "emoji:🇦🇷", "nome": "bandeira da Argentina", "legenda": "Argentina"}, {"v": "emoji:🇵🇪", "nome": "bandeira do Peru", "legenda": "Peru"}, {"v": "emoji:🇨🇴", "nome": "bandeira da Colômbia", "legenda": "Colômbia"}], "certa": 0, "reforco": "Isso! O Brasil é o maior país da América do Sul."},
+   {"fala": "Qual é o menor país do mundo?", "opcoes": [{"v": "emoji:🇻🇦", "nome": "bandeira do Vaticano", "legenda": "Vaticano"}, {"v": "emoji:🇮🇹", "nome": "bandeira da Itália", "legenda": "Itália"}, {"v": "emoji:🇵🇹", "nome": "bandeira de Portugal", "legenda": "Portugal"}, {"v": "emoji:🇯🇵", "nome": "bandeira do Japão", "legenda": "Japão"}], "certa": 0, "reforco": "Isso! O Vaticano é o menor país do mundo. Ele fica dentro da cidade de Roma."},
+   {"fala": "Qual destes países tem o formato parecido com uma bota?", "opcoes": [{"v": "emoji:🇮🇹", "nome": "bandeira da Itália", "legenda": "Itália"}, {"v": "emoji:🇫🇷", "nome": "bandeira da França", "legenda": "França"}, {"v": "emoji:🇪🇸", "nome": "bandeira da Espanha", "legenda": "Espanha"}, {"v": "emoji:🇩🇪", "nome": "bandeira da Alemanha", "legenda": "Alemanha"}], "certa": 0, "reforco": "Isso! A Itália parece uma bota."}
+  ]
+ }
+]

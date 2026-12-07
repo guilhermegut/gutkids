@@ -1,0 +1,541 @@
+[
+ {
+  "id": "alf-45-01",
+  "categoria": "alfabetizacao",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Começa igual",
+  "figura": "emoji:⚽",
+  "figuraNome": "da bola",
+  "instrucao": "Escute a palavra e toque na figura que começa com o mesmo pedacinho.",
+  "dica": "Fale devagar o comecinho das duas palavras.",
+  "revisar": "Conferir se a voz sintética pronuncia bem as sílabas isoladas (bo, ma, pa, ga); se não, gravar áudio.",
+  "rodadas": [
+   {"fala": "Bola. Bo, bo, bola. Qual figura começa com bo, como bola?", "estimulo": [{"v": "emoji:⚽", "nome": "bola"}], "opcoes": [{"v": "emoji:👢", "nome": "bota"}, {"v": "emoji:🐱", "nome": "gato"}, {"v": "emoji:☀️", "nome": "sol"}], "certa": 0, "reforco": "Isso! Bo de bola, bo de bota!", "dica": "Escute: bo-la, bo-ta. As duas começam com bo."},
+   {"fala": "Macaco. Ma, ma, macaco. Qual figura começa com ma?", "estimulo": [{"v": "emoji:🐒", "nome": "macaco"}], "opcoes": [{"v": "emoji:🧳", "nome": "mala"}, {"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🍇", "nome": "uva"}], "certa": 0, "reforco": "Isso! Ma de macaco, ma de mala!", "dica": "Escute: ma-ca-co, ma-la. As duas começam com ma."},
+   {"fala": "Pato. Pa, pa, pato. Qual figura começa com pa?", "estimulo": [{"v": "emoji:🦆", "nome": "pato"}], "opcoes": [{"v": "emoji:🤡", "nome": "palhaço"}, {"v": "emoji:🐸", "nome": "sapo"}, {"v": "emoji:🌙", "nome": "lua"}], "certa": 0, "reforco": "Isso! Pa de pato, pa de palhaço!", "dica": "Escute: pa-to, pa-lha-ço. As duas começam com pa."},
+   {"fala": "Gato. Ga, ga, gato. Qual figura começa com ga?", "estimulo": [{"v": "emoji:🐱", "nome": "gato"}], "opcoes": [{"v": "emoji:🐔", "nome": "galinha"}, {"v": "emoji:🐟", "nome": "peixe"}, {"v": "emoji:🎈", "nome": "balão"}], "certa": 0, "reforco": "Isso! Ga de gato, ga de galinha!", "dica": "Escute: ga-to, ga-li-nha. As duas começam com ga."}
+  ]
+ },
+ {
+  "id": "alf-45-02",
+  "categoria": "alfabetizacao",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Começa igual 2",
+  "figura": "emoji:🐸",
+  "figuraNome": "do sapo",
+  "instrucao": "Escute a palavra e toque na figura que começa com o mesmo pedacinho.",
+  "dica": "Fale devagar o comecinho das duas palavras.",
+  "revisar": "Conferir a pronúncia das sílabas isoladas (sa, va, ca, lu) pela voz sintética.",
+  "rodadas": [
+   {"fala": "Sapo. Sa, sa, sapo. Qual figura começa com sa?", "estimulo": [{"v": "emoji:🐸", "nome": "sapo"}], "opcoes": [{"v": "emoji:👞", "nome": "sapato"}, {"v": "emoji:🐮", "nome": "vaca"}, {"v": "emoji:🍌", "nome": "banana"}], "certa": 0, "reforco": "Isso! Sa de sapo, sa de sapato!", "dica": "Escute: sa-po, sa-pa-to."},
+   {"fala": "Vaca. Va, va, vaca. Qual figura começa com va?", "estimulo": [{"v": "emoji:🐄", "nome": "vaca"}], "opcoes": [{"v": "emoji:🧹", "nome": "vassoura"}, {"v": "emoji:🦁", "nome": "leão"}, {"v": "emoji:🥚", "nome": "ovo"}], "certa": 0, "reforco": "Isso! Va de vaca, va de vassoura!", "dica": "Escute: va-ca, va-ssou-ra."},
+   {"fala": "Casa. Ca, ca, casa. Qual figura começa com ca?", "estimulo": [{"v": "emoji:🏠", "nome": "casa"}], "opcoes": [{"v": "emoji:🐫", "nome": "camelo"}, {"v": "emoji:🌸", "nome": "flor"}, {"v": "emoji:🐭", "nome": "rato"}], "certa": 0, "reforco": "Isso! Ca de casa, ca de camelo!", "dica": "Escute: ca-sa, ca-me-lo."},
+   {"fala": "Luva. Lu, lu, luva. Qual figura começa com lu?", "estimulo": [{"v": "emoji:🧤", "nome": "luva"}], "opcoes": [{"v": "emoji:🌙", "nome": "lua"}, {"v": "emoji:🐝", "nome": "abelha"}, {"v": "emoji:🧀", "nome": "queijo"}], "certa": 0, "reforco": "Isso! Lu de luva, lu de lua!", "dica": "Escute: lu-va, lu-a."}
+  ]
+ },
+ {
+  "id": "alf-45-03",
+  "categoria": "alfabetizacao",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Rimas com ão",
+  "figura": "emoji:🍞",
+  "figuraNome": "do pão",
+  "instrucao": "Escute a palavra e toque na figura que termina com o mesmo som. É uma rima!",
+  "dica": "Fale as palavras e escute o finalzinho.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Pão. Qual figura rima com pão?", "estimulo": [{"v": "emoji:🍞", "nome": "pão"}], "opcoes": [{"v": "emoji:✋", "nome": "mão"}, {"v": "emoji:🐱", "nome": "gato"}, {"v": "emoji:🌳", "nome": "árvore"}], "certa": 0, "reforco": "Isso! Pão rima com mão!", "dica": "Escute: pão, mão. Terminam com ão."},
+   {"fala": "Leão. Qual figura rima com leão?", "estimulo": [{"v": "emoji:🦁", "nome": "leão"}], "opcoes": [{"v": "emoji:🎈", "nome": "balão"}, {"v": "emoji:🍌", "nome": "banana"}, {"v": "emoji:⭐", "nome": "estrela"}], "certa": 0, "reforco": "Isso! Leão rima com balão!", "dica": "Escute: leão, balão. Terminam com ão."},
+   {"fala": "Avião. Qual figura rima com avião?", "estimulo": [{"v": "emoji:✈️", "nome": "avião"}], "opcoes": [{"v": "emoji:🧼", "nome": "sabão"}, {"v": "emoji:🐸", "nome": "sapo"}, {"v": "emoji:🧤", "nome": "luva"}], "certa": 0, "reforco": "Isso! Avião rima com sabão!", "dica": "Escute: avião, sabão. Terminam com ão."}
+  ]
+ },
+ {
+  "id": "alf-45-04",
+  "categoria": "alfabetizacao",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Rimas divertidas",
+  "figura": "emoji:🐱",
+  "figuraNome": "do gato",
+  "instrucao": "Escute a palavra e toque na figura que rima com ela.",
+  "dica": "Fale as palavras e escute o finalzinho.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Gato. Qual figura rima com gato?", "estimulo": [{"v": "emoji:🐱", "nome": "gato"}], "opcoes": [{"v": "emoji:🦆", "nome": "pato"}, {"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🌙", "nome": "lua"}], "certa": 0, "reforco": "Isso! Gato rima com pato!", "dica": "Escute: gato, pato. Terminam com ato."},
+   {"fala": "Bola. Qual figura rima com bola?", "estimulo": [{"v": "emoji:⚽", "nome": "bola"}], "opcoes": [{"v": "emoji:🏫", "nome": "escola"}, {"v": "emoji:🐟", "nome": "peixe"}, {"v": "emoji:🎲", "nome": "dado"}], "certa": 0, "reforco": "Isso! Bola rima com escola!", "dica": "Escute: bola, escola. Terminam com ola."},
+   {"fala": "Janela. Qual figura rima com janela?", "estimulo": [{"v": "emoji:🪟", "nome": "janela"}], "opcoes": [{"v": "emoji:🕯️", "nome": "vela"}, {"v": "emoji:🐄", "nome": "vaca"}, {"v": "emoji:🚌", "nome": "ônibus"}], "certa": 0, "reforco": "Isso! Janela rima com vela!", "dica": "Escute: janela, vela. Terminam com ela."},
+   {"fala": "Sapato. Qual figura rima com sapato?", "estimulo": [{"v": "emoji:👞", "nome": "sapato"}], "opcoes": [{"v": "emoji:🐭", "nome": "rato"}, {"v": "emoji:🍇", "nome": "uva"}, {"v": "emoji:🧢", "nome": "boné"}], "certa": 0, "reforco": "Isso! Sapato rima com rato!", "dica": "Escute: sapato, rato. Terminam com ato."}
+  ]
+ },
+ {
+  "id": "alf-45-05",
+  "categoria": "alfabetizacao",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Ache a vogal",
+  "figura": "emoji:🐝",
+  "figuraNome": "da abelha",
+  "instrucao": "Escute e toque na letra que eu falar.",
+  "dica": "Olhe bem o desenho de cada letra.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Toque na letra A, de abelha.", "opcoes": ["txt:A", "txt:O", "txt:I"], "certa": 0, "reforco": "Isso! Esta é a letra A, de abelha!", "dica": "A letra A parece um telhado com uma risquinha no meio."},
+   {"fala": "Toque na letra E, de elefante.", "opcoes": ["txt:E", "txt:U", "txt:A"], "certa": 0, "reforco": "Isso! Esta é a letra E, de elefante!", "dica": "A letra E tem uma reta em pé e três risquinhos deitados."},
+   {"fala": "Toque na letra I, de igreja.", "opcoes": ["txt:I", "txt:E", "txt:O"], "certa": 0, "reforco": "Isso! Esta é a letra I, de igreja!", "dica": "A letra I é uma reta em pé."},
+   {"fala": "Toque na letra O, de ovo.", "opcoes": ["txt:O", "txt:A", "txt:U"], "certa": 0, "reforco": "Isso! Esta é a letra O, de ovo!", "dica": "A letra O é redonda, como um ovo."},
+   {"fala": "Toque na letra U, de uva.", "opcoes": ["txt:U", "txt:I", "txt:E"], "certa": 0, "reforco": "Isso! Esta é a letra U, de uva!", "dica": "A letra U parece um copinho aberto em cima."}
+  ]
+ },
+ {
+  "id": "alf-45-06",
+  "categoria": "alfabetizacao",
+  "perfil": "4-5",
+  "mecanica": "tocar",
+  "titulo": "Começa com a vogal",
+  "figura": "emoji:🐘",
+  "figuraNome": "do elefante",
+  "instrucao": "Olhe a letra, escute o nome dela e toque na figura que começa com essa letra.",
+  "dica": "Fale o nome das figuras e escute o primeiro som.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Esta é a letra A. Qual figura começa com A?", "estimulo": [{"v": "txt:A", "nome": "letra A"}], "opcoes": [{"v": "emoji:🐝", "nome": "abelha"}, {"v": "emoji:🐶", "nome": "cachorro"}, {"v": "emoji:🌙", "nome": "lua"}], "certa": 0, "reforco": "Isso! A de abelha!"},
+   {"fala": "Esta é a letra E. Qual figura começa com E?", "estimulo": [{"v": "txt:E", "nome": "letra E"}], "opcoes": [{"v": "emoji:🐘", "nome": "elefante"}, {"v": "emoji:🐸", "nome": "sapo"}, {"v": "emoji:🧀", "nome": "queijo"}], "certa": 0, "reforco": "Isso! E de elefante!"},
+   {"fala": "Esta é a letra I. Qual figura começa com I?", "estimulo": [{"v": "txt:I", "nome": "letra I"}], "opcoes": [{"v": "emoji:⛪", "nome": "igreja"}, {"v": "emoji:🐄", "nome": "vaca"}, {"v": "emoji:🎈", "nome": "balão"}], "certa": 0, "reforco": "Isso! I de igreja!"},
+   {"fala": "Esta é a letra O. Qual figura começa com O?", "estimulo": [{"v": "txt:O", "nome": "letra O"}], "opcoes": [{"v": "emoji:🥚", "nome": "ovo"}, {"v": "emoji:🍌", "nome": "banana"}, {"v": "emoji:🐟", "nome": "peixe"}], "certa": 0, "reforco": "Isso! O de ovo!"},
+   {"fala": "Esta é a letra U. Qual figura começa com U?", "estimulo": [{"v": "txt:U", "nome": "letra U"}], "opcoes": [{"v": "emoji:🍇", "nome": "uva"}, {"v": "emoji:🐭", "nome": "rato"}, {"v": "emoji:⚽", "nome": "bola"}], "certa": 0, "reforco": "Isso! U de uva!"}
+  ]
+ },
+ {
+  "id": "alf-45-07",
+  "categoria": "alfabetizacao",
+  "perfil": "4-5",
+  "mecanica": "ligar",
+  "titulo": "Letra e figura",
+  "figura": "emoji:🥚",
+  "figuraNome": "do ovo",
+  "instrucao": "Ligue cada letra à figura que começa com ela. Arraste o dedo da letra até a figura.",
+  "dica": "Fale o nome da figura e escute o primeiro som.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [[{"v": "txt:A", "nome": "letra A"}, {"v": "emoji:🐝", "nome": "abelha"}], [{"v": "txt:O", "nome": "letra O"}, {"v": "emoji:🥚", "nome": "ovo"}], [{"v": "txt:U", "nome": "letra U"}, {"v": "emoji:🐻", "nome": "urso"}]], "reforco": "Muito bem! A de abelha, O de ovo, U de urso!"},
+   {"pares": [[{"v": "txt:E", "nome": "letra E"}, {"v": "emoji:🐘", "nome": "elefante"}], [{"v": "txt:I", "nome": "letra I"}, {"v": "emoji:⛪", "nome": "igreja"}], [{"v": "txt:A", "nome": "letra A"}, {"v": "emoji:✈️", "nome": "avião"}]], "reforco": "Muito bem! E de elefante, I de igreja, A de avião!"},
+   {"pares": [[{"v": "txt:O", "nome": "letra O"}, {"v": "emoji:👁️", "nome": "olho"}], [{"v": "txt:U", "nome": "letra U"}, {"v": "emoji:🦄", "nome": "unicórnio"}], [{"v": "txt:E", "nome": "letra E"}, {"v": "emoji:⭐", "nome": "estrela"}]], "reforco": "Muito bem! O de olho, U de unicórnio, E de estrela!"}
+  ]
+ },
+ {
+  "id": "alf-45-08",
+  "categoria": "alfabetizacao",
+  "perfil": "4-5",
+  "mecanica": "classificar",
+  "titulo": "Separe pela letra",
+  "figura": "emoji:🌳",
+  "figuraNome": "da árvore",
+  "instrucao": "Arraste cada figura para o cesto da letra com que ela começa.",
+  "dica": "Fale o nome da figura e escute o primeiro som.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Arraste as figuras que começam com A para o cesto do A, e as que começam com O para o cesto do O.", "grupos": [{"v": "txt:A", "nome": "letra A"}, {"v": "txt:O", "nome": "letra O"}], "itens": [{"v": "emoji:🐝", "nome": "abelha", "g": 0}, {"v": "emoji:✈️", "nome": "avião", "g": 0}, {"v": "emoji:🌳", "nome": "árvore", "g": 0}, {"v": "emoji:🥚", "nome": "ovo", "g": 1}, {"v": "emoji:👁️", "nome": "olho", "g": 1}, {"v": "emoji:🚌", "nome": "ônibus", "g": 1}], "reforco": "Muito bem! Tudo no lugar certo!"},
+   {"fala": "Arraste as figuras que começam com E para o cesto do E, e as que começam com U para o cesto do U.", "grupos": [{"v": "txt:E", "nome": "letra E"}, {"v": "txt:U", "nome": "letra U"}], "itens": [{"v": "emoji:🐘", "nome": "elefante", "g": 0}, {"v": "emoji:⭐", "nome": "estrela", "g": 0}, {"v": "emoji:🪥", "nome": "escova", "g": 0}, {"v": "emoji:🍇", "nome": "uva", "g": 1}, {"v": "emoji:🐻", "nome": "urso", "g": 1}, {"v": "emoji:🦄", "nome": "unicórnio", "g": 1}], "reforco": "Muito bem! Tudo no lugar certo!"}
+  ]
+ },
+ {
+  "id": "alf-45-09",
+  "categoria": "alfabetizacao",
+  "perfil": "4-5",
+  "mecanica": "memoria",
+  "titulo": "Memória das vogais",
+  "figura": "emoji:🍇",
+  "figuraNome": "da uva",
+  "instrucao": "Vire duas cartas de cada vez e encontre as figuras iguais.",
+  "dica": "Tente lembrar onde estava cada figura.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [[{"v": "emoji:🐝", "nome": "abelha"}, {"v": "emoji:🐝", "nome": "abelha"}], [{"v": "emoji:🐘", "nome": "elefante"}, {"v": "emoji:🐘", "nome": "elefante"}], [{"v": "emoji:🍇", "nome": "uva"}, {"v": "emoji:🍇", "nome": "uva"}]], "reforco": "Você achou todos os pares!"},
+   {"pares": [[{"v": "emoji:🥚", "nome": "ovo"}, {"v": "emoji:🥚", "nome": "ovo"}], [{"v": "emoji:⛪", "nome": "igreja"}, {"v": "emoji:⛪", "nome": "igreja"}], [{"v": "emoji:🌳", "nome": "árvore"}, {"v": "emoji:🌳", "nome": "árvore"}]], "reforco": "Você achou todos os pares!"}
+  ]
+ },
+ {
+  "id": "alf-45-10",
+  "categoria": "alfabetizacao",
+  "perfil": "4-5",
+  "mecanica": "tracar",
+  "titulo": "Traçar as vogais",
+  "figura": "emoji:✏️",
+  "figuraNome": "do lápis",
+  "instrucao": "Trace a letra com o dedo. Comece na bolinha verde e siga a setinha.",
+  "dica": "Coloque o dedo na bolinha verde e vá devagar pelo caminho de pontinhos.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Trace a letra A, de abelha. Comece na bolinha verde.", "forma": "A", "imagem": {"v": "emoji:🐝", "nome": "A de abelha"}, "palavra": "A de abelha", "reforco": "Isso! Você escreveu a letra A!"},
+   {"fala": "Trace a letra E, de elefante. Comece na bolinha verde.", "forma": "E", "imagem": {"v": "emoji:🐘", "nome": "E de elefante"}, "palavra": "E de elefante", "reforco": "Isso! Você escreveu a letra E!"},
+   {"fala": "Trace a letra I, de igreja. Comece na bolinha verde.", "forma": "I", "imagem": {"v": "emoji:⛪", "nome": "I de igreja"}, "palavra": "I de igreja", "reforco": "Isso! Você escreveu a letra I!"},
+   {"fala": "Trace a letra O, de ovo. Comece na bolinha verde.", "forma": "O", "imagem": {"v": "emoji:🥚", "nome": "O de ovo"}, "palavra": "O de ovo", "reforco": "Isso! Você escreveu a letra O!"},
+   {"fala": "Trace a letra U, de uva. Comece na bolinha verde.", "forma": "U", "imagem": {"v": "emoji:🍇", "nome": "U de uva"}, "palavra": "U de uva", "reforco": "Isso! Você escreveu a letra U!"}
+  ]
+ },
+ {
+  "id": "alf-67-01",
+  "categoria": "alfabetizacao",
+  "perfil": "6-7",
+  "mecanica": "montar",
+  "titulo": "Monte a palavra",
+  "figura": "emoji:🦆",
+  "figuraNome": "do pato",
+  "instrucao": "Toque nas sílabas na ordem certa para montar o nome da figura.",
+  "dica": "Fale a palavra bem devagar e escute o primeiro pedacinho.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Monte a palavra bola.", "imagem": "emoji:⚽", "palavra": "bola", "alvo": ["BO", "LA"], "extras": ["PA"], "reforco": "Isso! BO, LA: bola!"},
+   {"fala": "Monte a palavra pato.", "imagem": "emoji:🦆", "palavra": "pato", "alvo": ["PA", "TO"], "extras": ["BO"], "reforco": "Isso! PA, TO: pato!"},
+   {"fala": "Monte a palavra dado.", "imagem": "emoji:🎲", "palavra": "dado", "alvo": ["DA", "DO"], "extras": ["LA"], "reforco": "Isso! DA, DO: dado!"},
+   {"fala": "Monte a palavra lua.", "imagem": "emoji:🌙", "palavra": "lua", "alvo": ["LU", "A"], "extras": ["VA"], "reforco": "Isso! LU, A: lua!"},
+   {"fala": "Monte a palavra sapo.", "imagem": "emoji:🐸", "palavra": "sapo", "alvo": ["SA", "PO"], "extras": ["CA"], "reforco": "Isso! SA, PO: sapo!"}
+  ]
+ },
+ {
+  "id": "alf-67-02",
+  "categoria": "alfabetizacao",
+  "perfil": "6-7",
+  "mecanica": "montar",
+  "titulo": "Palavras de três sílabas",
+  "figura": "emoji:🍿",
+  "figuraNome": "da pipoca",
+  "instrucao": "Toque nas sílabas na ordem certa para montar o nome da figura.",
+  "dica": "Bata uma palma em cada pedacinho da palavra e procure as sílabas.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Monte a palavra macaco.", "imagem": "emoji:🐒", "palavra": "macaco", "alvo": ["MA", "CA", "CO"], "extras": ["PA"], "reforco": "Isso! Macaco!"},
+   {"fala": "Monte a palavra banana.", "imagem": "emoji:🍌", "palavra": "banana", "alvo": ["BA", "NA", "NA"], "extras": ["MA"], "reforco": "Isso! Banana!"},
+   {"fala": "Monte a palavra sapato.", "imagem": "emoji:👞", "palavra": "sapato", "alvo": ["SA", "PA", "TO"], "extras": ["BO"], "reforco": "Isso! Sapato!"},
+   {"fala": "Monte a palavra tomate.", "imagem": "emoji:🍅", "palavra": "tomate", "alvo": ["TO", "MA", "TE"], "extras": ["LA"], "reforco": "Isso! Tomate!"},
+   {"fala": "Monte a palavra pipoca.", "imagem": "emoji:🍿", "palavra": "pipoca", "alvo": ["PI", "PO", "CA"], "extras": ["DA"], "reforco": "Isso! Pipoca!"}
+  ]
+ },
+ {
+  "id": "alf-67-03",
+  "categoria": "alfabetizacao",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Com que sílaba começa?",
+  "figura": "emoji:🔔",
+  "figuraNome": "do sino",
+  "instrucao": "Olhe a figura e toque na sílaba com que o nome dela começa.",
+  "dica": "Fale o nome da figura e escute o primeiro pedacinho.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Gato. Com que sílaba começa gato?", "estimulo": [{"v": "emoji:🐱", "nome": "gato"}], "opcoes": ["txt:GA", "txt:PA", "txt:MA", "txt:BO"], "certa": 0, "reforco": "Isso! GA de gato!"},
+   {"fala": "Mala. Com que sílaba começa mala?", "estimulo": [{"v": "emoji:🧳", "nome": "mala"}], "opcoes": ["txt:MA", "txt:LA", "txt:BA", "txt:PE"], "certa": 0, "reforco": "Isso! MA de mala!"},
+   {"fala": "Pato. Com que sílaba começa pato?", "estimulo": [{"v": "emoji:🦆", "nome": "pato"}], "opcoes": ["txt:PA", "txt:BA", "txt:TA", "txt:GA"], "certa": 0, "reforco": "Isso! PA de pato!"},
+   {"fala": "Dado. Com que sílaba começa dado?", "estimulo": [{"v": "emoji:🎲", "nome": "dado"}], "opcoes": ["txt:DA", "txt:TA", "txt:PA", "txt:BO"], "certa": 0, "reforco": "Isso! DA de dado!"},
+   {"fala": "Sino. Com que sílaba começa sino?", "estimulo": [{"v": "emoji:🔔", "nome": "sino"}], "opcoes": ["txt:SI", "txt:NO", "txt:LI", "txt:PI"], "certa": 0, "reforco": "Isso! SI de sino!"}
+  ]
+ },
+ {
+  "id": "alf-67-04",
+  "categoria": "alfabetizacao",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Leia e encontre",
+  "figura": "emoji:🎂",
+  "figuraNome": "do bolo",
+  "instrucao": "Leia a palavra e toque na figura certa. Se precisar, toque na palavra para ouvir.",
+  "dica": "Leia sílaba por sílaba. Toque na palavra para ouvir.",
+  "revisar": "",
+  "rodadas": [
+   {"estimulo": ["txt:BOLO"], "opcoes": [{"v": "emoji:🎂", "nome": "bolo"}, {"v": "emoji:⚽", "nome": "bola"}, {"v": "emoji:🐮", "nome": "vaca"}, {"v": "emoji:🦆", "nome": "pato"}], "certa": 0, "reforco": "Isso! Bolo!", "dica": "BO, LO. Bolo termina com O."},
+   {"estimulo": ["txt:GALO"], "opcoes": [{"v": "emoji:🐓", "nome": "galo"}, {"v": "emoji:🐱", "nome": "gato"}, {"v": "emoji:🦆", "nome": "pato"}, {"v": "emoji:🐸", "nome": "sapo"}], "certa": 0, "reforco": "Isso! Galo!", "dica": "GA, LO. Galo, não gato."},
+   {"estimulo": ["txt:MALA"], "opcoes": [{"v": "emoji:🧳", "nome": "mala"}, {"v": "emoji:🍌", "nome": "banana"}, {"v": "emoji:🐒", "nome": "macaco"}, {"v": "emoji:🌙", "nome": "lua"}], "certa": 0, "reforco": "Isso! Mala!"},
+   {"estimulo": ["txt:FOCA"], "opcoes": [{"v": "emoji:🦭", "nome": "foca"}, {"v": "emoji:🐸", "nome": "sapo"}, {"v": "emoji:🐟", "nome": "peixe"}, {"v": "emoji:🐄", "nome": "vaca"}], "certa": 0, "reforco": "Isso! Foca!"},
+   {"estimulo": ["txt:VELA"], "opcoes": [{"v": "emoji:🕯️", "nome": "vela"}, {"v": "emoji:⭐", "nome": "estrela"}, {"v": "emoji:🐄", "nome": "vaca"}, {"v": "emoji:🎈", "nome": "balão"}], "certa": 0, "reforco": "Isso! Vela!"}
+  ]
+ },
+ {
+  "id": "alf-67-05",
+  "categoria": "alfabetizacao",
+  "perfil": "6-7",
+  "mecanica": "ligar",
+  "titulo": "Palavra e figura",
+  "figura": "emoji:🪁",
+  "figuraNome": "da pipa",
+  "instrucao": "Leia cada palavra e ligue à figura certa.",
+  "dica": "Toque na palavra para ouvir e procure a figura.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:SAPO", {"v": "emoji:🐸", "nome": "sapo"}], ["txt:LUA", {"v": "emoji:🌙", "nome": "lua"}], ["txt:PIPA", {"v": "emoji:🪁", "nome": "pipa"}], ["txt:DADO", {"v": "emoji:🎲", "nome": "dado"}]], "reforco": "Muito bem! Você leu todas!"},
+   {"pares": [["txt:CAMA", {"v": "emoji:🛏️", "nome": "cama"}], ["txt:BOCA", {"v": "emoji:👄", "nome": "boca"}], ["txt:MOTO", {"v": "emoji:🏍️", "nome": "moto"}], ["txt:SINO", {"v": "emoji:🔔", "nome": "sino"}]], "reforco": "Muito bem! Você leu todas!"},
+   {"pares": [["txt:LOBO", {"v": "emoji:🐺", "nome": "lobo"}], ["txt:FADA", {"v": "emoji:🧚", "nome": "fada"}], ["txt:PENA", {"v": "emoji:🪶", "nome": "pena"}], ["txt:BULE", {"v": "emoji:🫖", "nome": "bule"}]], "reforco": "Muito bem! Você leu todas!"}
+  ]
+ },
+ {
+  "id": "alf-67-06",
+  "categoria": "alfabetizacao",
+  "perfil": "6-7",
+  "mecanica": "montar",
+  "titulo": "Complete a palavra",
+  "figura": "emoji:🍅",
+  "figuraNome": "do tomate",
+  "instrucao": "Falta um pedacinho da palavra. Toque na sílaba que completa o nome da figura.",
+  "dica": "Fale a palavra devagar e escute qual pedacinho está faltando.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Complete a palavra gato.", "imagem": "emoji:🐱", "palavra": "gato", "alvo": ["GA", "TO"], "dadas": [0], "extras": ["PO", "LA"], "reforco": "Isso! Gato!"},
+   {"fala": "Complete a palavra pato.", "imagem": "emoji:🦆", "palavra": "pato", "alvo": ["PA", "TO"], "dadas": [1], "extras": ["GA", "BA"], "reforco": "Isso! Pato!"},
+   {"fala": "Complete a palavra macaco.", "imagem": "emoji:🐒", "palavra": "macaco", "alvo": ["MA", "CA", "CO"], "dadas": [0, 2], "extras": ["PA", "LA"], "reforco": "Isso! Macaco!"},
+   {"fala": "Complete a palavra tomate.", "imagem": "emoji:🍅", "palavra": "tomate", "alvo": ["TO", "MA", "TE"], "dadas": [0, 1], "extras": ["TA", "PE"], "reforco": "Isso! Tomate!"},
+   {"fala": "Complete a palavra mala.", "imagem": "emoji:🧳", "palavra": "mala", "alvo": ["MA", "LA"], "dadas": [1], "extras": ["PA", "BA"], "reforco": "Isso! Mala!"}
+  ]
+ },
+ {
+  "id": "alf-67-07",
+  "categoria": "alfabetizacao",
+  "perfil": "6-7",
+  "mecanica": "classificar",
+  "titulo": "Separe pela sílaba",
+  "figura": "emoji:🐋",
+  "figuraNome": "da baleia",
+  "instrucao": "Arraste cada figura para o cesto da sílaba com que o nome dela começa.",
+  "dica": "Fale o nome da figura e escute o primeiro pedacinho.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Arraste para o cesto BA as figuras que começam com BA, e para o cesto CA as que começam com CA.", "grupos": ["txt:BA", "txt:CA"], "itens": [{"v": "emoji:🍌", "nome": "banana", "g": 0}, {"v": "emoji:🍬", "nome": "bala", "g": 0}, {"v": "emoji:🐋", "nome": "baleia", "g": 0}, {"v": "emoji:🏠", "nome": "casa", "g": 1}, {"v": "emoji:🐐", "nome": "cabra", "g": 1}, {"v": "emoji:🛏️", "nome": "cama", "g": 1}], "reforco": "Muito bem! Tudo no lugar certo!"},
+   {"fala": "Arraste para o cesto PA as figuras que começam com PA, e para o cesto MA as que começam com MA.", "grupos": ["txt:PA", "txt:MA"], "itens": [{"v": "emoji:🦆", "nome": "pato", "g": 0}, {"v": "emoji:🤡", "nome": "palhaço", "g": 0}, {"v": "emoji:🦚", "nome": "pavão", "g": 0}, {"v": "emoji:🐒", "nome": "macaco", "g": 1}, {"v": "emoji:🧳", "nome": "mala", "g": 1}, {"v": "emoji:🍎", "nome": "maçã", "g": 1}], "reforco": "Muito bem! Tudo no lugar certo!"}
+  ]
+ },
+ {
+  "id": "alf-67-08",
+  "categoria": "alfabetizacao",
+  "perfil": "6-7",
+  "mecanica": "memoria",
+  "titulo": "Memória de palavras",
+  "figura": "emoji:🌙",
+  "figuraNome": "da lua",
+  "instrucao": "Vire duas cartas de cada vez. Encontre a palavra e a figura que combinam.",
+  "dica": "Tente lembrar onde estava cada carta.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:SAPO", {"v": "emoji:🐸", "nome": "sapo"}], ["txt:BOLO", {"v": "emoji:🎂", "nome": "bolo"}], ["txt:LUA", {"v": "emoji:🌙", "nome": "lua"}], ["txt:PATO", {"v": "emoji:🦆", "nome": "pato"}]], "reforco": "Você achou todos os pares!"},
+   {"pares": [["txt:GATO", {"v": "emoji:🐱", "nome": "gato"}], ["txt:VACA", {"v": "emoji:🐄", "nome": "vaca"}], ["txt:SINO", {"v": "emoji:🔔", "nome": "sino"}], ["txt:MALA", {"v": "emoji:🧳", "nome": "mala"}]], "reforco": "Você achou todos os pares!"}
+  ]
+ },
+ {
+  "id": "alf-67-09",
+  "categoria": "alfabetizacao",
+  "perfil": "6-7",
+  "mecanica": "tocar",
+  "titulo": "Quantas sílabas?",
+  "figura": "emoji:🦋",
+  "figuraNome": "da borboleta",
+  "instrucao": "Fale o nome da figura batendo uma palma em cada pedacinho. Quantas sílabas tem?",
+  "dica": "Conte as palmas devagar.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Macaco. Bata uma palma em cada pedacinho. Quantas sílabas tem macaco?", "estimulo": [{"v": "emoji:🐒", "nome": "macaco"}], "opcoes": ["num:2", "num:3", "num:4"], "certa": 1, "reforco": "Isso! Ma, ca, co: três sílabas!", "dica": "Escute: ma... ca... co. Conte as palmas."},
+   {"fala": "Lua. Bata uma palma em cada pedacinho. Quantas sílabas tem lua?", "estimulo": [{"v": "emoji:🌙", "nome": "lua"}], "opcoes": ["num:1", "num:2", "num:3"], "certa": 1, "reforco": "Isso! Lu, a: duas sílabas!", "dica": "Escute: lu... a. Conte as palmas."},
+   {"fala": "Sol. Bata uma palma em cada pedacinho. Quantas sílabas tem sol?", "estimulo": [{"v": "emoji:☀️", "nome": "sol"}], "opcoes": ["num:1", "num:2", "num:3"], "certa": 0, "reforco": "Isso! Sol tem uma sílaba só!", "dica": "Escute: sol. Uma palma só."},
+   {"fala": "Borboleta. Bata uma palma em cada pedacinho. Quantas sílabas tem borboleta?", "estimulo": [{"v": "emoji:🦋", "nome": "borboleta"}], "opcoes": ["num:2", "num:3", "num:4"], "certa": 2, "reforco": "Isso! Bor, bo, le, ta: quatro sílabas!", "dica": "Escute: bor... bo... le... ta. Conte as palmas."}
+  ]
+ },
+ {
+  "id": "alf-67-10",
+  "categoria": "alfabetizacao",
+  "perfil": "6-7",
+  "mecanica": "montar",
+  "titulo": "Monte com letras",
+  "figura": "emoji:☀️",
+  "figuraNome": "do sol",
+  "instrucao": "Toque nas letras na ordem certa para escrever o nome da figura.",
+  "dica": "Fale a palavra devagar e pense em qual letra vem primeiro.",
+  "revisar": "A voz lê o nome da letra (esse, ó, ele), não o som; confirmar se isso atende à proposta pedagógica.",
+  "rodadas": [
+   {"fala": "Escreva a palavra sol.", "imagem": "emoji:☀️", "palavra": "sol", "alvo": ["S", "O", "L"], "extras": ["A"], "reforco": "Isso! S, O, L: sol!"},
+   {"fala": "Escreva a palavra lua.", "imagem": "emoji:🌙", "palavra": "lua", "alvo": ["L", "U", "A"], "extras": ["E"], "reforco": "Isso! L, U, A: lua!"},
+   {"fala": "Escreva a palavra mel.", "imagem": "emoji:🍯", "palavra": "mel", "alvo": ["M", "E", "L"], "extras": ["O"], "reforco": "Isso! M, E, L: mel!"},
+   {"fala": "Escreva a palavra uva.", "imagem": "emoji:🍇", "palavra": "uva", "alvo": ["U", "V", "A"], "extras": ["O"], "reforco": "Isso! U, V, A: uva!"}
+  ]
+ },
+ {
+  "id": "alf-8-01",
+  "categoria": "alfabetizacao",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "CH, LH ou NH?",
+  "figura": "emoji:🔑",
+  "figuraNome": "da chave",
+  "instrucao": "Olhe a figura e toque no par de letras que completa a palavra.",
+  "dica": "Fale a palavra devagar e escute o som que está faltando.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Chave. Que par de letras completa a palavra chave?", "estimulo": [{"v": "emoji:🔑", "nome": "chave"}, {"v": "txt:__AVE", "nome": "chave"}], "opcoes": ["txt:CH", "txt:LH", "txt:NH"], "certa": 0, "reforco": "Isso! Chave se escreve com CH!"},
+   {"fala": "Abelha. Que par de letras completa a palavra abelha?", "estimulo": [{"v": "emoji:🐝", "nome": "abelha"}, {"v": "txt:ABE__A", "nome": "abelha"}], "opcoes": ["txt:CH", "txt:LH", "txt:NH"], "certa": 1, "reforco": "Isso! Abelha se escreve com LH!"},
+   {"fala": "Galinha. Que par de letras completa a palavra galinha?", "estimulo": [{"v": "emoji:🐔", "nome": "galinha"}, {"v": "txt:GALI__A", "nome": "galinha"}], "opcoes": ["txt:CH", "txt:LH", "txt:NH"], "certa": 2, "reforco": "Isso! Galinha se escreve com NH!"},
+   {"fala": "Ovelha. Que par de letras completa a palavra ovelha?", "estimulo": [{"v": "emoji:🐑", "nome": "ovelha"}, {"v": "txt:OVE__A", "nome": "ovelha"}], "opcoes": ["txt:CH", "txt:LH", "txt:NH"], "certa": 1, "reforco": "Isso! Ovelha se escreve com LH!"},
+   {"fala": "Minhoca. Que par de letras completa a palavra minhoca?", "estimulo": [{"v": "emoji:🪱", "nome": "minhoca"}, {"v": "txt:MI__OCA", "nome": "minhoca"}], "opcoes": ["txt:CH", "txt:LH", "txt:NH"], "certa": 2, "reforco": "Isso! Minhoca se escreve com NH!"}
+  ]
+ },
+ {
+  "id": "alf-8-02",
+  "categoria": "alfabetizacao",
+  "perfil": "8",
+  "mecanica": "classificar",
+  "titulo": "Separe os dígrafos",
+  "figura": "emoji:🐔",
+  "figuraNome": "da galinha",
+  "instrucao": "Arraste cada figura para o cesto do par de letras que aparece no nome dela.",
+  "dica": "Fale o nome da figura e escute: é som de CH, de LH ou de NH?",
+  "revisar": "",
+  "rodadas": [
+   {"grupos": [{"v": "txt:CH", "nome": "cê agá"}, {"v": "txt:LH", "nome": "ele agá"}, {"v": "txt:NH", "nome": "ene agá"}], "itens": [{"v": "emoji:🔑", "nome": "chave", "g": 0}, {"v": "emoji:🍫", "nome": "chocolate", "g": 0}, {"v": "emoji:🩴", "nome": "chinelo", "g": 0}, {"v": "emoji:🐝", "nome": "abelha", "g": 1}, {"v": "emoji:🐰", "nome": "coelho", "g": 1}, {"v": "emoji:🌽", "nome": "milho", "g": 1}, {"v": "emoji:🕷️", "nome": "aranha", "g": 2}, {"v": "emoji:🐔", "nome": "galinha", "g": 2}, {"v": "emoji:🪹", "nome": "ninho", "g": 2}], "reforco": "Muito bem! Todos no lugar certo!"},
+   {"grupos": [{"v": "txt:CH", "nome": "cê agá"}, {"v": "txt:LH", "nome": "ele agá"}, {"v": "txt:NH", "nome": "ene agá"}], "itens": [{"v": "emoji:🎩", "nome": "chapéu", "g": 0}, {"v": "emoji:🌧️", "nome": "chuva", "g": 0}, {"v": "emoji:🤡", "nome": "palhaço", "g": 1}, {"v": "emoji:🐑", "nome": "ovelha", "g": 1}, {"v": "emoji:🪱", "nome": "minhoca", "g": 2}, {"v": "emoji:🚛", "nome": "caminhão", "g": 2}], "reforco": "Muito bem! Todos no lugar certo!"}
+  ]
+ },
+ {
+  "id": "alf-8-03",
+  "categoria": "alfabetizacao",
+  "perfil": "8",
+  "mecanica": "montar",
+  "titulo": "Palavras com dígrafos",
+  "figura": "emoji:🎩",
+  "figuraNome": "do chapéu",
+  "instrucao": "Toque nas sílabas na ordem certa para escrever o nome da figura.",
+  "dica": "Bata uma palma em cada sílaba e preste atenção no par de letras.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Escreva a palavra chapéu.", "imagem": "emoji:🎩", "palavra": "chapéu", "alvo": ["CHA", "PÉU"], "extras": ["LHA"], "reforco": "Isso! Chapéu!"},
+   {"fala": "Escreva a palavra abelha.", "imagem": "emoji:🐝", "palavra": "abelha", "alvo": ["A", "BE", "LHA"], "extras": ["NHA"], "reforco": "Isso! Abelha!"},
+   {"fala": "Escreva a palavra galinha.", "imagem": "emoji:🐔", "palavra": "galinha", "alvo": ["GA", "LI", "NHA"], "extras": ["LHA"], "reforco": "Isso! Galinha!"},
+   {"fala": "Escreva a palavra coelho.", "imagem": "emoji:🐰", "palavra": "coelho", "alvo": ["CO", "E", "LHO"], "extras": ["NHO"], "reforco": "Isso! Coelho!"},
+   {"fala": "Escreva a palavra minhoca.", "imagem": "emoji:🪱", "palavra": "minhoca", "alvo": ["MI", "NHO", "CA"], "extras": ["LHO"], "reforco": "Isso! Minhoca!"}
+  ]
+ },
+ {
+  "id": "alf-8-04",
+  "categoria": "alfabetizacao",
+  "perfil": "8",
+  "mecanica": "montar",
+  "titulo": "Sílabas com duas consoantes",
+  "figura": "emoji:🦓",
+  "figuraNome": "da zebra",
+  "instrucao": "Toque nas sílabas na ordem certa para escrever o nome da figura.",
+  "dica": "Escute bem: algumas sílabas têm duas consoantes juntas, como BRA e GRE.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Escreva a palavra zebra.", "imagem": "emoji:🦓", "palavra": "zebra", "alvo": ["ZE", "BRA"], "extras": ["BA"], "reforco": "Isso! Ze, bra: zebra!"},
+   {"fala": "Escreva a palavra tigre.", "imagem": "emoji:🐅", "palavra": "tigre", "alvo": ["TI", "GRE"], "extras": ["GE"], "reforco": "Isso! Ti, gre: tigre!"},
+   {"fala": "Escreva a palavra cobra.", "imagem": "emoji:🐍", "palavra": "cobra", "alvo": ["CO", "BRA"], "extras": ["BA"], "reforco": "Isso! Co, bra: cobra!"},
+   {"fala": "Escreva a palavra livro.", "imagem": "emoji:📕", "palavra": "livro", "alvo": ["LI", "VRO"], "extras": ["VO"], "reforco": "Isso! Li, vro: livro!"},
+   {"fala": "Escreva a palavra bicicleta.", "imagem": "emoji:🚲", "palavra": "bicicleta", "alvo": ["BI", "CI", "CLE", "TA"], "extras": ["CE"], "reforco": "Isso! Bicicleta!"},
+   {"fala": "Escreva a palavra presente.", "imagem": "emoji:🎁", "palavra": "presente", "alvo": ["PRE", "SEN", "TE"], "extras": ["PE"], "reforco": "Isso! Presente!"}
+  ]
+ },
+ {
+  "id": "alf-8-05",
+  "categoria": "alfabetizacao",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "R ou RR? S ou SS?",
+  "figura": "emoji:🚗",
+  "figuraNome": "do carro",
+  "instrucao": "Olhe a figura e toque nas letras que completam a palavra.",
+  "dica": "Entre duas vogais, o som forte do R se escreve com RR, e o som de S se escreve com SS.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Carro. Completa com R ou com RR?", "estimulo": [{"v": "emoji:🚗", "nome": "carro"}, {"v": "txt:CA__O", "nome": "carro"}], "opcoes": ["txt:R", "txt:RR"], "certa": 1, "reforco": "Isso! Carro tem RR!"},
+   {"fala": "Rato. Completa com R ou com RR?", "estimulo": [{"v": "emoji:🐭", "nome": "rato"}, {"v": "txt:__ATO", "nome": "rato"}], "opcoes": ["txt:R", "txt:RR"], "certa": 0, "reforco": "Isso! No começo da palavra, o R já tem som forte!", "dica": "Nenhuma palavra começa com RR."},
+   {"fala": "Pássaro. Completa com S ou com SS?", "estimulo": [{"v": "emoji:🐦", "nome": "pássaro"}, {"v": "txt:PÁ__ARO", "nome": "pássaro"}], "opcoes": ["txt:S", "txt:SS"], "certa": 1, "reforco": "Isso! Pássaro tem SS!"},
+   {"fala": "Camiseta. Completa com S ou com SS?", "estimulo": [{"v": "emoji:👕", "nome": "camiseta"}, {"v": "txt:CAMI__ETA", "nome": "camiseta"}], "opcoes": ["txt:S", "txt:SS"], "certa": 0, "reforco": "Isso! Entre vogais, um S só tem som de Z: camiseta!", "dica": "Escute: cami-ZE-ta. Esse som de Z se escreve com um S só."},
+   {"fala": "Cachorro. Completa com R ou com RR?", "estimulo": [{"v": "emoji:🐕", "nome": "cachorro"}, {"v": "txt:CACHO__O", "nome": "cachorro"}], "opcoes": ["txt:R", "txt:RR"], "certa": 1, "reforco": "Isso! Cachorro tem RR!"}
+  ]
+ },
+ {
+  "id": "alf-8-06",
+  "categoria": "alfabetizacao",
+  "perfil": "8",
+  "mecanica": "ligar",
+  "titulo": "Leia e ligue",
+  "figura": "emoji:🚆",
+  "figuraNome": "do trem",
+  "instrucao": "Leia cada palavra e ligue à figura certa.",
+  "dica": "Leia sílaba por sílaba. Toque na palavra para ouvir.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:TREM", {"v": "emoji:🚆", "nome": "trem"}], ["txt:FLOR", {"v": "emoji:🌼", "nome": "flor"}], ["txt:PRAIA", {"v": "emoji:🏖️", "nome": "praia"}], ["txt:PRESENTE", {"v": "emoji:🎁", "nome": "presente"}]], "reforco": "Muito bem! Você leu todas!"},
+   {"pares": [["txt:GRILO", {"v": "emoji:🦗", "nome": "grilo"}], ["txt:TRATOR", {"v": "emoji:🚜", "nome": "trator"}], ["txt:BRÓCOLIS", {"v": "emoji:🥦", "nome": "brócolis"}], ["txt:TROFÉU", {"v": "emoji:🏆", "nome": "troféu"}]], "reforco": "Muito bem! Você leu todas!"},
+   {"pares": [["txt:DRAGÃO", {"v": "emoji:🐉", "nome": "dragão"}], ["txt:CLIPE", {"v": "emoji:📎", "nome": "clipe"}], ["txt:PLANETA", {"v": "emoji:🪐", "nome": "planeta"}], ["txt:TREVO", {"v": "emoji:🍀", "nome": "trevo"}]], "reforco": "Muito bem! Você leu todas!"}
+  ]
+ },
+ {
+  "id": "alf-8-07",
+  "categoria": "alfabetizacao",
+  "perfil": "8",
+  "mecanica": "memoria",
+  "titulo": "Memória das palavras",
+  "figura": "emoji:🪹",
+  "figuraNome": "do ninho",
+  "instrucao": "Vire duas cartas de cada vez. Encontre a palavra e a figura que combinam.",
+  "dica": "Tente lembrar onde estava cada carta.",
+  "revisar": "",
+  "rodadas": [
+   {"pares": [["txt:CHAVE", {"v": "emoji:🔑", "nome": "chave"}], ["txt:ABELHA", {"v": "emoji:🐝", "nome": "abelha"}], ["txt:NINHO", {"v": "emoji:🪹", "nome": "ninho"}], ["txt:CARRO", {"v": "emoji:🚗", "nome": "carro"}], ["txt:OSSO", {"v": "emoji:🦴", "nome": "osso"}]], "reforco": "Você achou todos os pares!"},
+   {"pares": [["txt:CHUVA", {"v": "emoji:🌧️", "nome": "chuva"}], ["txt:MILHO", {"v": "emoji:🌽", "nome": "milho"}], ["txt:ARANHA", {"v": "emoji:🕷️", "nome": "aranha"}], ["txt:PÁSSARO", {"v": "emoji:🐦", "nome": "pássaro"}], ["txt:QUEIJO", {"v": "emoji:🧀", "nome": "queijo"}]], "reforco": "Você achou todos os pares!"}
+  ]
+ },
+ {
+  "id": "alf-8-08",
+  "categoria": "alfabetizacao",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "Conte as sílabas",
+  "figura": "emoji:🚲",
+  "figuraNome": "da bicicleta",
+  "instrucao": "Fale o nome da figura batendo uma palma em cada sílaba. Quantas sílabas tem?",
+  "dica": "Fale devagar e conte as palmas.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Bicicleta. Quantas sílabas tem?", "estimulo": [{"v": "emoji:🚲", "nome": "bicicleta"}], "opcoes": ["num:1", "num:2", "num:3", "num:4"], "certa": 3, "reforco": "Isso! Bi, ci, cle, ta: quatro sílabas!", "dica": "Escute: bi... ci... cle... ta."},
+   {"fala": "Trem. Quantas sílabas tem?", "estimulo": [{"v": "emoji:🚆", "nome": "trem"}], "opcoes": ["num:1", "num:2", "num:3", "num:4"], "certa": 0, "reforco": "Isso! Trem tem uma sílaba só!", "dica": "Escute: trem. Uma palma só."},
+   {"fala": "Chocolate. Quantas sílabas tem?", "estimulo": [{"v": "emoji:🍫", "nome": "chocolate"}], "opcoes": ["num:1", "num:2", "num:3", "num:4"], "certa": 3, "reforco": "Isso! Cho, co, la, te: quatro sílabas!", "dica": "Escute: cho... co... la... te."},
+   {"fala": "Abelha. Quantas sílabas tem?", "estimulo": [{"v": "emoji:🐝", "nome": "abelha"}], "opcoes": ["num:1", "num:2", "num:3", "num:4"], "certa": 2, "reforco": "Isso! A, be, lha: três sílabas!", "dica": "Escute: a... be... lha."},
+   {"fala": "Zebra. Quantas sílabas tem?", "estimulo": [{"v": "emoji:🦓", "nome": "zebra"}], "opcoes": ["num:1", "num:2", "num:3", "num:4"], "certa": 1, "reforco": "Isso! Ze, bra: duas sílabas!", "dica": "Escute: ze... bra."}
+  ]
+ },
+ {
+  "id": "alf-8-09",
+  "categoria": "alfabetizacao",
+  "perfil": "8",
+  "mecanica": "montar",
+  "titulo": "Escreva com letras",
+  "figura": "emoji:🦗",
+  "figuraNome": "do grilo",
+  "instrucao": "Toque nas letras na ordem certa para escrever o nome da figura.",
+  "dica": "Fale a palavra bem devagar, som por som.",
+  "revisar": "",
+  "rodadas": [
+   {"fala": "Escreva a palavra trem.", "imagem": "emoji:🚆", "palavra": "trem", "alvo": ["T", "R", "E", "M"], "extras": ["A"], "reforco": "Isso! Trem!"},
+   {"fala": "Escreva a palavra flor.", "imagem": "emoji:🌼", "palavra": "flor", "alvo": ["F", "L", "O", "R"], "extras": ["U"], "reforco": "Isso! Flor!"},
+   {"fala": "Escreva a palavra grilo.", "imagem": "emoji:🦗", "palavra": "grilo", "alvo": ["G", "R", "I", "L", "O"], "extras": ["E"], "reforco": "Isso! Grilo!"},
+   {"fala": "Escreva a palavra praia.", "imagem": "emoji:🏖️", "palavra": "praia", "alvo": ["P", "R", "A", "I", "A"], "extras": ["E"], "reforco": "Isso! Praia!"}
+  ]
+ },
+ {
+  "id": "alf-8-10",
+  "categoria": "alfabetizacao",
+  "perfil": "8",
+  "mecanica": "tocar",
+  "titulo": "QU ou GU?",
+  "figura": "emoji:🚀",
+  "figuraNome": "do foguete",
+  "instrucao": "Olhe a figura e toque nas letras que completam a palavra.",
+  "dica": "Fale a palavra: o som é de QUE ou de GUE?",
+  "revisar": "Em quadro e guarda-chuva o U é pronunciado (não há dígrafo); confirmar se ficam nesta atividade de ortografia.",
+  "rodadas": [
+   {"fala": "Queijo. Completa com QU ou com GU?", "estimulo": [{"v": "emoji:🧀", "nome": "queijo"}, {"v": "txt:__EIJO", "nome": "queijo"}], "opcoes": ["txt:QU", "txt:GU"], "certa": 0, "reforco": "Isso! Queijo se escreve com QU!"},
+   {"fala": "Foguete. Completa com QU ou com GU?", "estimulo": [{"v": "emoji:🚀", "nome": "foguete"}, {"v": "txt:FO__ETE", "nome": "foguete"}], "opcoes": ["txt:QU", "txt:GU"], "certa": 1, "reforco": "Isso! Foguete se escreve com GU!"},
+   {"fala": "Guitarra. Completa com QU ou com GU?", "estimulo": [{"v": "emoji:🎸", "nome": "guitarra"}, {"v": "txt:__ITARRA", "nome": "guitarra"}], "opcoes": ["txt:QU", "txt:GU"], "certa": 1, "reforco": "Isso! Guitarra se escreve com GU!"},
+   {"fala": "Quadro. Completa com QU ou com GU?", "estimulo": [{"v": "emoji:🖼️", "nome": "quadro"}, {"v": "txt:__ADRO", "nome": "quadro"}], "opcoes": ["txt:QU", "txt:GU"], "certa": 0, "reforco": "Isso! Quadro se escreve com QU!"},
+   {"fala": "Guarda-chuva. Completa com QU ou com GU?", "estimulo": [{"v": "emoji:☂️", "nome": "guarda-chuva"}, {"v": "txt:__ARDA-CHUVA", "nome": "guarda-chuva"}], "opcoes": ["txt:QU", "txt:GU"], "certa": 1, "reforco": "Isso! Guarda-chuva se escreve com GU!"}
+  ]
+ }
+]
