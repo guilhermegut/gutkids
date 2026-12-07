@@ -96,7 +96,8 @@
   "licenca": "CC0",
   "fonte": "https://commons.wikimedia.org/wiki/File:Hydrochoerus_hydrochaeris_in_Petr%C3%B3polis,_Rio_de_Janeiro,_Brazil_09.jpg",
   "original": "Hydrochoerus hydrochaeris in Petrópolis, Rio de Janeiro, Brazil 09.jpg",
-  "recorte": "quadro"
+  "recorte": "quadro",
+  "posicao": "esquerda"
  },
  "ilu:tucano": {
   "arquivo": "f-ilu-tucano.webp",
@@ -105,7 +106,8 @@
   "licenca": "CC BY-SA 4.0",
   "fonte": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg",
   "original": "006 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent (cropped).jpg",
-  "recorte": "quadro"
+  "recorte": "quadro",
+  "posicao": "direita"
  },
  "ilu:tamandua": {
   "arquivo": "f-ilu-tamandua.webp",
@@ -141,7 +143,8 @@
   "licenca": "CC BY-SA 3.0",
   "fonte": "https://commons.wikimedia.org/wiki/File:Lobo_Guar%C3%A1_andando.jpg",
   "original": "Lobo Guará andando.jpg",
-  "recorte": "quadro"
+  "recorte": "quadro",
+  "posicao": "direita"
  },
  "ilu:tuiuiu": {
   "arquivo": "f-ilu-tuiuiu.webp",
@@ -169,5 +172,14 @@
   "fonte": "https://commons.wikimedia.org/wiki/File:Southern_Three_Banded_Armadillo_001-2.jpg",
   "original": "Southern Three Banded Armadillo 001-2.jpg",
   "recorte": "quadro"
+ },
+ "astro:terra": {
+  "arquivo": "f-astro-terra.webp",
+  "titulo": "Terra",
+  "autor": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+  "original": "The Earth seen from Apollo 17.jpg",
+  "recorte": "disco"
  }
 }
