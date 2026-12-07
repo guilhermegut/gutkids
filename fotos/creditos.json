@@ -1,0 +1,173 @@
+{
+ "astro:sol": {
+  "arquivo": "f-astro-sol.webp",
+  "titulo": "Sol",
+  "autor": "Burkhard Mücke",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Our_Sun_at_a_distance_of_150_Mio._km.jpg",
+  "original": "Our Sun at a distance of 150 Mio. km.jpg",
+  "recorte": "disco"
+ },
+ "astro:mercurio": {
+  "arquivo": "f-astro-mercurio.webp",
+  "titulo": "Mercúrio",
+  "autor": "NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington . Edited version of Image:Mercury in color - Prockter07.jpg by P",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg",
+  "original": "Mercury in color - Prockter07 centered.jpg",
+  "recorte": "disco"
+ },
+ "astro:venus": {
+  "arquivo": "f-astro-venus.webp",
+  "titulo": "Vênus",
+  "autor": "NASA/JPL-Caltech",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg",
+  "original": "PIA23791-Venus-RealAndEnhancedContrastViews-20200608 (cropped).jpg",
+  "recorte": "disco"
+ },
+ "astro:marte": {
+  "arquivo": "f-astro-marte.webp",
+  "titulo": "Marte",
+  "autor": "Kevin Gill from Los Angeles, CA, United States",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+  "original": "Mars - August 30 2021 - Flickr - Kevin M. Gill.png",
+  "recorte": "disco"
+ },
+ "astro:jupiter": {
+  "arquivo": "f-astro-jupiter.webp",
+  "titulo": "Júpiter",
+  "autor": "NASA/STSCI (S.T.A.R.S)",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
+  "original": "Jupiter OPAL 2024.png",
+  "recorte": "disco"
+ },
+ "astro:saturno": {
+  "arquivo": "f-astro-saturno.webp",
+  "titulo": "Saturno",
+  "autor": "NASA",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Saturn,_Four_Years_On,_by_ISS.tif",
+  "original": "Saturn, Four Years On, by ISS.tif",
+  "recorte": "disco"
+ },
+ "astro:urano": {
+  "arquivo": "f-astro-urano.webp",
+  "titulo": "Urano",
+  "autor": "Ardenau4",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png",
+  "original": "Uranus Voyager2 color calibrated.png",
+  "recorte": "disco"
+ },
+ "astro:netuno": {
+  "arquivo": "f-astro-netuno.webp",
+  "titulo": "Netuno",
+  "autor": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+  "original": "Neptune Voyager2 color calibrated.png",
+  "recorte": "disco"
+ },
+ "astro:plutao": {
+  "arquivo": "f-astro-plutao.webp",
+  "titulo": "Plutão",
+  "autor": "NASA/JHUAPL/SwRI",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Global_LORRI_mosaic_of_Pluto_in_true_colour.jpg",
+  "original": "Global LORRI mosaic of Pluto in true colour.jpg",
+  "recorte": "disco"
+ },
+ "ilu:onca": {
+  "arquivo": "f-ilu-onca.webp",
+  "titulo": "Onça-pintada",
+  "autor": "Charles J. Sharp",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_female_Piquiri_River_2.JPG",
+  "original": "Jaguar (Panthera onca palustris) female Piquiri River 2.JPG",
+  "recorte": "quadro"
+ },
+ "ilu:capivara": {
+  "arquivo": "f-ilu-capivara.webp",
+  "titulo": "Capivara",
+  "autor": "Wilfredo Rodríguez (Wilfredor)",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Hydrochoerus_hydrochaeris_in_Petr%C3%B3polis,_Rio_de_Janeiro,_Brazil_09.jpg",
+  "original": "Hydrochoerus hydrochaeris in Petrópolis, Rio de Janeiro, Brazil 09.jpg",
+  "recorte": "quadro"
+ },
+ "ilu:tucano": {
+  "arquivo": "f-ilu-tucano.webp",
+  "titulo": "Tucano",
+  "autor": "Giles Laurent",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg",
+  "original": "006 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent (cropped).jpg",
+  "recorte": "quadro"
+ },
+ "ilu:tamandua": {
+  "arquivo": "f-ilu-tamandua.webp",
+  "titulo": "Tamanduá-bandeira",
+  "autor": "Malene Thyssen",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg",
+  "original": "Myresluger2.jpg",
+  "recorte": "quadro"
+ },
+ "ilu:arara": {
+  "arquivo": "f-ilu-arara.webp",
+  "titulo": "Arara-azul",
+  "autor": "Leonardo Ramos",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Arara_Azul_no_Pantanal.jpg",
+  "original": "Arara Azul no Pantanal.jpg",
+  "recorte": "quadro"
+ },
+ "ilu:mico": {
+  "arquivo": "f-ilu-mico.webp",
+  "titulo": "Mico-leão-dourado",
+  "autor": "Daderot",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Leontopithecus_rosalia_-_Copenhagen_Zoo_-_DSC09082.JPG",
+  "original": "Leontopithecus rosalia - Copenhagen Zoo - DSC09082.JPG",
+  "recorte": "quadro"
+ },
+ "ilu:lobo": {
+  "arquivo": "f-ilu-lobo.webp",
+  "titulo": "Lobo-guará",
+  "autor": "Jonathan Wilkins",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Lobo_Guar%C3%A1_andando.jpg",
+  "original": "Lobo Guará andando.jpg",
+  "recorte": "quadro"
+ },
+ "ilu:tuiuiu": {
+  "arquivo": "f-ilu-tuiuiu.webp",
+  "titulo": "Tuiuiú",
+  "autor": "Joao Carlos Medau from Campinas, Brazil",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Tuiui%C3%BA_(8496798280).jpg",
+  "original": "Tuiuiú (8496798280).jpg",
+  "recorte": "quadro"
+ },
+ "ilu:boto": {
+  "arquivo": "f-ilu-boto.webp",
+  "titulo": "Boto-cor-de-rosa",
+  "autor": "Oceancetaceen",
+  "licenca": "CC BY-SA 2.0 de",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Amazonas-Flussdelfin_Orinoko3.jpg",
+  "original": "Amazonas-Flussdelfin Orinoko3.jpg",
+  "recorte": "quadro"
+ },
+ "ilu:tatu": {
+  "arquivo": "f-ilu-tatu.webp",
+  "titulo": "Tatu-bola",
+  "autor": "Southern_Three_Banded_Armadillo_001.jpg : Ltshears derivative work: M AURILBERT (discuter)",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Southern_Three_Banded_Armadillo_001-2.jpg",
+  "original": "Southern Three Banded Armadillo 001-2.jpg",
+  "recorte": "quadro"
+ }
+}
