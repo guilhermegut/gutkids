@@ -1,0 +1,40 @@
+name: Baixar fotos (Wikimedia Commons)
+
+# Rode à mão: Actions → Baixar fotos → Run workflow.
+# Baixa as fotos de fotos/fontes.json que ainda não existem, confere a licença e grava os créditos.
+on:
+  workflow_dispatch:
+    inputs:
+      refazer:
+        description: 'Baixar de novo todas as fotos'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run fotos
+        env:
+          REFAZER: ${{ inputs.refazer && '1' || '' }}
+      - name: Guardar as fotos no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fotos public/fotos
+          git diff --cached --quiet || git commit -m "Fotos reais: novos arquivos e créditos"
+          git push
+      - name: Publicar o site com as fotos novas
+        run: gh workflow run pages.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
