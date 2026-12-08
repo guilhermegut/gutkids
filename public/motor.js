@@ -391,68 +391,65 @@ const Voz = {
 
 /* =====================================================================
    APRESENTAÇÃO — PERSONAGEM-GUIA, ÍCONES E CATEGORIAS
-   Mascote: o coelho Léo (original: pelo branco, orelha direita com a ponta dobrada), de corpo inteiro, acenando.
-   O lenço usa a cor da categoria. Os degradês r-coelho-* e r-leo-* ficam nas definições globais (33e).
+   Mascote: o coelho Léo (original: pelo branco, orelha direita com a ponta dobrada), de corpo inteiro, esguio, de orelhas grandes, acenando.
+   A bandana usa a cor da categoria. Os degradês r-coelho-* e r-leo-* ficam nas definições globais (33e).
    ===================================================================== */
-const LEO_T = '#A3978C';            // traço do pelo
+const LEO_T = '#9A8D82';            // traço do pelo
 const LEO_PELO = 'url(#r-coelho-pelo)';
-const LEO_OE = 'M46 38 C38 30 31 14 34 6 C36 0 44 0 47 6 C51 16 54 28 54 37Z';
-const LEO_OE_D = 'M46.6 33 C41 26 37.2 15 38.6 9.6 C39.6 6.6 43 6.6 44.3 9.6 C47 17 49.5 26 50 32.5Z';
-const LEO_OD = 'M66 37 C66 28 69 17 75 9 C78 4.5 84 4 87 8 C90 13 87 24 83 31 C80 36 77 38 75 39Z';
-const LEO_OD_D = 'M70.2 33 C70.2 26 73 18 77 12.6 C79 10 82 10 83 13 C84 18 81 25 78.5 30 C77 33 75 35 74 36Z';
-const LEO_OD_P = 'M77 9.5 C81 3 90 2 95 7 C98.5 10.5 99 17 96.5 22 C95 24 92.5 23 92 20.5 C90.5 16 87 13.2 82 13.8Z';
-const LEO_CAB = 'M60 30 C80 30 93 41 94 56 C95 60 97.5 61 99 63.5 C96.5 64.5 96 66 97 68.5 C94 68.5 93 70 93 72.5 C87 81 74 85 60 85 C46 85 33 81 27 72.5 C27 70 26 68.5 23 68.5 C24 66 23.5 64.5 21 63.5 C22.5 61 25 60 26 56 C27 41 40 30 60 30Z';
-const LEO_CORPO = 'M60 79 C74 79 82 90 82 101 C82 111 73 116 60 116 C47 116 38 111 38 101 C38 90 46 79 60 79Z';
-const LEO_olho = (x) => `<ellipse cx="${x}" cy="58" rx="8" ry="9.3" fill="#fff" stroke="rgba(120,108,98,.45)" stroke-width=".8"/><circle cx="${x + .6}" cy="59.4" r="6.1" fill="url(#r-leo-iris)"/><circle cx="${x + .6}" cy="59.4" r="3" fill="#141B33"/><circle cx="${x + 2.8}" cy="56.2" r="2.2" fill="#fff"/><circle cx="${x - 1.7}" cy="62.2" r="1" fill="#fff" opacity=".85"/>`;
+const LEO_OE = 'M49 45 C41 36 32 16 35 6 C37 -0.5 46 -0.5 49.5 6 C54 17 57 32 57 43Z';
+const LEO_OE_D = 'M49.6 39 C44 31 38.5 17 40 9.6 C41 6 45 6 46.5 9.6 C49.5 18 52.5 31 53 38.5Z';
+const LEO_OD = 'M63 43 C63 32 67 18 74 8 C77.5 3 84.5 2.5 87.5 7 C90.5 12.5 87.5 25 82.5 34 C79 40 75.5 44 73 45.5Z';
+const LEO_OD_D = 'M67.5 39 C67.5 30 71 19.5 76 12 C78.2 9 81.8 9 83 12.5 C84 18 81 26.5 77.6 33.5 C75.5 37.5 73.5 40.5 71.5 42Z';
+const LEO_OD_P = 'M76 8.5 C80.5 1.5 91 0.8 96.5 6.5 C100.5 10.5 101 18 98 23.5 C96.3 25.8 93.5 24.6 93 21.8 C91.5 16.5 87.5 13 82 13.6Z';
+const LEO_CAB = 'M60 40 C76 40 86 49 87 61 C88 64.5 90.5 65.5 92 68 C89.5 68.8 89 70.2 89.8 72.6 C87 72.4 86 73.8 85.8 76 C80.5 83 71 86.5 60 86.5 C49 86.5 39.5 83 34.2 76 C34 73.8 33 72.4 30.2 72.6 C31 70.2 30.5 68.8 28 68 C29.5 65.5 32 64.5 33 61 C34 49 44 40 60 40Z';
+const LEO_CORPO = 'M60 83 C69.5 83 75 91 75 101 C75 111 69 116.5 60 116.5 C51 116.5 45 111 45 101 C45 91 50.5 83 60 83Z';
+const LEO_BANDA = 'M43.5 86 C50 91 70 91 76.5 86 L77.6 90.4 C70 95.6 50 95.6 42.4 90.4Z';
+const LEO_PONTA = 'M50.5 92.6 C56 94.6 64 94.6 69.5 92.6 L60.6 104.6 C60.3 105 59.7 105 59.4 104.6Z';
+const LEO_olho = (x) => `<ellipse cx="${x}" cy="62" rx="6.3" ry="7.4" fill="#fff" stroke="rgba(110,98,88,.5)" stroke-width=".8"/><circle cx="${x + .5}" cy="63" r="4.7" fill="url(#r-leo-iris)"/><circle cx="${x + .5}" cy="63" r="2.4" fill="#10162B"/><circle cx="${x + 2.2}" cy="60.6" r="1.6" fill="#fff"/>`;
+const LEO_pe = (x, s) => `<ellipse cx="${x}" cy="114.4" rx="8.6" ry="4.9" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.1"/><path d="M${x + s * 3.2} 111.4 v3.2 M${x + s * 5.6} 112.2 v2.8" stroke="${LEO_T}" stroke-width="1" stroke-linecap="round" opacity=".7"/>`;
 const Mascote = {
   svg(classe) {
   return `<svg class="mascote ${classe || ''}" viewBox="0 0 120 120" aria-hidden="true">
-<g class="rabo"><circle cx="33.5" cy="109" r="6.2" fill="#fff" stroke="${LEO_T}" stroke-width="2"/><path d="M30 107 q1.8 -1.8 3.6 0 M31 111.6 q1.8 1.4 3.6 0" stroke="${LEO_T}" stroke-width="1" fill="none" stroke-linecap="round" opacity=".6"/></g>
+<g class="rabo"><circle cx="42" cy="109.5" r="5.2" fill="#fff" stroke="${LEO_T}" stroke-width="2"/></g>
 <g class="orelha-e">
  <path d="${LEO_OE}" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.2" stroke-linejoin="round"/>
  <path d="${LEO_OE_D}" fill="url(#r-leo-orelha)"/>
- <path d="M42 30 C39.5 23 38.6 16 39.6 11" stroke="rgba(255,255,255,.75)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+ <path d="M45 35 C42 27 40.4 18 41.2 12" stroke="rgba(255,255,255,.7)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
  <path d="${LEO_OE}" fill="url(#r-coelho-orelha)"/>
 </g>
 <g class="orelha-d">
  <path d="${LEO_OD}" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.2" stroke-linejoin="round"/>
  <path d="${LEO_OD_D}" fill="url(#r-leo-orelha)"/>
  <path d="${LEO_OD}" fill="url(#r-coelho-orelha)"/>
- <path d="${LEO_OD_P}" fill="#F3EEE9" stroke="${LEO_T}" stroke-width="2.2" stroke-linejoin="round"/>
- <path d="M83 8.5 C87 6.5 91.5 7.5 94 10.5" stroke="rgba(255,255,255,.8)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+ <path d="${LEO_OD_P}" fill="#F1ECE7" stroke="${LEO_T}" stroke-width="2.2" stroke-linejoin="round"/>
+ <path d="M82.5 7.6 C86.8 5.4 92 6.6 94.8 10" stroke="rgba(255,255,255,.8)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
 </g>
 <path d="${LEO_CORPO}" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.2"/>
-<ellipse cx="60" cy="103" rx="12.5" ry="10.5" fill="#fff"/>
+<ellipse cx="60" cy="103.5" rx="8.6" ry="9.4" fill="#fff"/>
 <path d="${LEO_CORPO}" fill="url(#r-coelho-vol)"/>
-<g class="pe"><ellipse cx="47.5" cy="113.5" rx="10.5" ry="6" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.1"/><ellipse cx="72.5" cy="113.5" rx="10.5" ry="6" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.1"/>
- <ellipse cx="46" cy="114.6" rx="3.6" ry="2.4" fill="#F4A9B4"/><circle cx="41.2" cy="111.4" r="1.1" fill="#F4A9B4"/><circle cx="44.6" cy="110.3" r="1.1" fill="#F4A9B4"/><circle cx="48.2" cy="110.3" r="1.1" fill="#F4A9B4"/>
- <ellipse cx="74" cy="114.6" rx="3.6" ry="2.4" fill="#F4A9B4"/><circle cx="71.8" cy="110.3" r="1.1" fill="#F4A9B4"/><circle cx="75.4" cy="110.3" r="1.1" fill="#F4A9B4"/><circle cx="78.8" cy="111.4" r="1.1" fill="#F4A9B4"/></g>
-<g class="braco-e"><path d="M45 88.5 C39 90 35.5 97 36.5 103 C37.3 107.2 42.6 107.8 44.6 104.2 C46.6 100.4 47.6 94.6 47.2 90Z" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.1" stroke-linejoin="round"/><path d="M39.2 103.6 v2.4 M42 104 v2.4" stroke="${LEO_T}" stroke-width="1" stroke-linecap="round" opacity=".7"/></g>
-<g class="braco-d"><path d="M75 91 C79 87.5 84 84 88.5 81.5 C93 79.5 97.5 83.5 95.5 88 C92.5 93 85.5 97 79 99Z" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.1" stroke-linejoin="round"/><path d="M90.5 81.6 l1.6 2.2 M93.3 82.6 l1 2.4" stroke="${LEO_T}" stroke-width="1" stroke-linecap="round" opacity=".7"/></g>
+<g class="pe">${LEO_pe(50.4, -1)}${LEO_pe(69.6, 1)}</g>
+<g class="braco-e"><path d="M49.6 90.6 C44.6 92.2 41.6 98.4 42.6 104 C43.3 107.6 47.6 108 49.2 105 C50.9 101.6 51.7 96 51.5 91.8Z" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.1" stroke-linejoin="round"/><path d="M45 104.2 v2.2 M47.4 104.6 v2.2" stroke="${LEO_T}" stroke-width="1" stroke-linecap="round" opacity=".7"/></g>
+<g class="braco-d"><path d="M70.2 92.6 C73.8 89.2 78.4 85.8 82.4 83.5 C86.3 81.7 90.2 85.1 88.6 89 C86 93.5 80 97.3 73.8 99.3Z" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.1" stroke-linejoin="round"/><path d="M84.2 83.5 l1.5 2 M86.8 84.4 l.9 2.2" stroke="${LEO_T}" stroke-width="1" stroke-linecap="round" opacity=".7"/></g>
 <g class="lenco">
- <path d="M70.5 91 L65.5 106.5 L71.5 103.8 L75.5 108.5 L77.5 92Z" style="fill:var(--cat,#FF6B4A)" stroke="rgba(0,0,0,.28)" stroke-width="1.2" stroke-linejoin="round"/>
- <path d="M70.5 91 L65.5 106.5 L71.5 103.8 L75.5 108.5 L77.5 92Z" fill="#000" opacity=".12"/>
- <path d="M39.5 83 C47 89.5 73 89.5 80.5 83 L82 89.5 C74 97 46 97 38 89.5Z" style="fill:var(--cat,#FF6B4A)" stroke="rgba(0,0,0,.28)" stroke-width="1.2" stroke-linejoin="round"/>
- <path d="M39.5 83 C47 89.5 73 89.5 80.5 83 L82 89.5 C74 97 46 97 38 89.5Z" fill="url(#r-leo-pano)"/>
- <g fill="#fff" opacity=".9"><circle cx="46" cy="90.4" r="1.2"/><circle cx="53" cy="92.6" r="1.2"/><circle cx="60.5" cy="93.2" r="1.2"/><circle cx="68" cy="92.6" r="1.2"/></g>
- <rect x="69.5" y="88.2" width="9" height="7.6" rx="3" style="fill:var(--cat,#FF6B4A)" stroke="rgba(0,0,0,.28)" stroke-width="1.2"/><rect x="69.5" y="88.2" width="9" height="7.6" rx="3" fill="url(#r-leo-pano)"/>
+ <path d="${LEO_PONTA}" style="fill:var(--cat,#FF6B4A)" stroke="rgba(0,0,0,.3)" stroke-width="1.2" stroke-linejoin="round"/><path d="${LEO_PONTA}" fill="#000" opacity=".1"/>
+ <path d="M54.4 96.4 L65.6 96.4" stroke="rgba(255,255,255,.75)" stroke-width="1.2" stroke-linecap="round"/><path d="M57 99.8 L63 99.8" stroke="rgba(255,255,255,.75)" stroke-width="1.2" stroke-linecap="round"/>
+ <path d="${LEO_BANDA}" style="fill:var(--cat,#FF6B4A)" stroke="rgba(0,0,0,.3)" stroke-width="1.2" stroke-linejoin="round"/><path d="${LEO_BANDA}" fill="url(#r-leo-pano)"/>
 </g>
-<ellipse cx="60" cy="85" rx="19" ry="3.6" fill="#3a2a1a" opacity=".16"/>
+<ellipse cx="60" cy="87.4" rx="14.5" ry="3" fill="#3a2a1a" opacity=".16"/>
 <path d="${LEO_CAB}" fill="${LEO_PELO}" stroke="${LEO_T}" stroke-width="2.3" stroke-linejoin="round"/>
-<path d="M51.5 33.5 Q53.5 25.5 58.5 30.5 Q61 22.5 66 31 Q69 28.5 70 34.5 Q60 37.5 51.5 33.5Z" fill="#fff" stroke="${LEO_T}" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M51.6 43.4 Q51.6 35.6 56.6 40.2 Q57.6 32.4 62.6 39.6 Q66 34.4 68.6 42.8 Q60 46.4 51.6 43.4Z" fill="#fff" stroke="${LEO_T}" stroke-width="1.6" stroke-linejoin="round"/>
 <path d="${LEO_CAB}" fill="url(#r-coelho-vol)"/>
-<ellipse cx="40" cy="42.5" rx="8.5" ry="4.2" fill="rgba(255,255,255,.85)" transform="rotate(-30 40 42.5)"/>
-<ellipse cx="34.5" cy="69" rx="8" ry="5.4" fill="url(#r-leo-rosa)"/><ellipse cx="85.5" cy="69" rx="8" ry="5.4" fill="url(#r-leo-rosa)"/>
-<g stroke="${LEO_T}" stroke-width="1.7" fill="none" stroke-linecap="round" opacity=".85"><path d="M40 43.6 Q45.5 40.2 51 42.6"/><path d="M69 42.6 Q74.5 40.2 80 43.6"/></g>
-<g class="olho-aberto">${LEO_olho(47)}${LEO_olho(73)}
- <g stroke="#1E2A4A" stroke-width="1.7" fill="none" stroke-linecap="round"><path d="M39 55 Q47 46.4 55 55"/><path d="M65 55 Q73 46.4 81 55"/></g></g>
-<g class="olho-fechado" stroke="#1E2A4A" stroke-width="3" fill="none" stroke-linecap="round"><path d="M39.5 59.5 Q47 65.5 54.5 59.5"/><path d="M65.5 59.5 Q73 65.5 80.5 59.5"/></g>
-<ellipse cx="53.6" cy="73.2" rx="7.8" ry="5.8" fill="#fff" stroke="rgba(150,138,126,.4)" stroke-width=".9"/><ellipse cx="66.4" cy="73.2" rx="7.8" ry="5.8" fill="#fff" stroke="rgba(150,138,126,.4)" stroke-width=".9"/>
-<g fill="${LEO_T}" opacity=".75"><circle cx="49.6" cy="72" r=".7"/><circle cx="51.8" cy="74.4" r=".7"/><circle cx="48.6" cy="75" r=".7"/><circle cx="70.4" cy="72" r=".7"/><circle cx="68.2" cy="74.4" r=".7"/><circle cx="71.4" cy="75" r=".7"/></g>
-<g stroke="${LEO_T}" stroke-width="1.1" stroke-linecap="round" opacity=".75"><path d="M44.5 71.5 L31.5 68.5 M44.5 74.8 L31.5 77"/><path d="M75.5 71.5 L88.5 68.5 M75.5 74.8 L88.5 77"/></g>
-<path d="M55.8 66.6 Q60 64.4 64.2 66.6 Q63 70.8 60 71.8 Q57 70.8 55.8 66.6Z" fill="#EE7F8F" stroke="#C95B6C" stroke-width="1"/><ellipse cx="58.6" cy="67.2" rx="1.6" ry=".8" fill="#fff" opacity=".7"/>
-<g class="boca-fechada"><path d="M57.7 75.2 h4.6 v3.2 a1 1 0 0 1 -1 1 h-2.6 a1 1 0 0 1 -1 -1Z" fill="#fff" stroke="rgba(120,108,98,.7)" stroke-width=".7"/><path d="M60 75.4 v3.6" stroke="rgba(120,108,98,.6)" stroke-width=".6"/><g stroke="#1E2A4A" stroke-width="2.3" fill="none" stroke-linecap="round"><path d="M60 71.8 V74.4"/><path d="M54 74.6 Q57 78.4 60 74.4 Q63 78.4 66 74.6"/></g></g>
-<g class="boca-aberta"><path d="M60 71.8 V74" stroke="#1E2A4A" stroke-width="2.2" stroke-linecap="round"/><path d="M53.2 74.6 Q60 86.5 66.8 74.6 Q60 76.4 53.2 74.6Z" fill="#7A2E2E" stroke="#1E2A4A" stroke-width="1" stroke-linejoin="round"/><rect x="57.6" y="75.3" width="2.3" height="3.2" rx=".6" fill="#fff"/><rect x="60.1" y="75.3" width="2.3" height="3.2" rx=".6" fill="#fff"/><path d="M57 80.8 Q60 83.2 63 80.8 Q60 79.2 57 80.8Z" fill="#F08A8A"/></g>
+<ellipse cx="43.5" cy="50.5" rx="6.6" ry="3.2" fill="rgba(255,255,255,.85)" transform="rotate(-34 43.5 50.5)"/>
+<g stroke="#7A6D62" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M43.6 52.6 Q49.4 50 55.4 52.8"/><path d="M64.6 52.8 Q70.6 50 76.4 52.6"/></g>
+<g class="olho-aberto">${LEO_olho(50)}${LEO_olho(70)}
+ <g stroke="#1E2A4A" stroke-width="1.7" fill="none" stroke-linecap="round"><path d="M43.8 59.6 Q50 53.8 56.2 59.6"/><path d="M63.8 59.6 Q70 53.8 76.2 59.6"/></g></g>
+<g class="olho-fechado" stroke="#1E2A4A" stroke-width="2.8" fill="none" stroke-linecap="round"><path d="M44 63.4 Q50 68 56 63.4"/><path d="M64 63.4 Q70 68 76 63.4"/></g>
+<ellipse cx="54.7" cy="76" rx="6.4" ry="4.8" fill="#fff" stroke="rgba(150,138,126,.4)" stroke-width=".9"/><ellipse cx="65.3" cy="76" rx="6.4" ry="4.8" fill="#fff" stroke="rgba(150,138,126,.4)" stroke-width=".9"/>
+<g fill="${LEO_T}" opacity=".75"><circle cx="51.6" cy="75" r=".6"/><circle cx="53.4" cy="77" r=".6"/><circle cx="50.8" cy="77.4" r=".6"/><circle cx="68.4" cy="75" r=".6"/><circle cx="66.6" cy="77" r=".6"/><circle cx="69.2" cy="77.4" r=".6"/></g>
+<g stroke="${LEO_T}" stroke-width="1.1" stroke-linecap="round" opacity=".75"><path d="M47.4 74.6 L36.6 72.2 M47.4 77.4 L36.6 79.2"/><path d="M72.6 74.6 L83.4 72.2 M72.6 77.4 L83.4 79.2"/></g>
+<path d="M56.6 70.2 Q60 68.4 63.4 70.2 Q62.4 73.6 60 74.4 Q57.6 73.6 56.6 70.2Z" fill="#D9808A" stroke="#A85561" stroke-width="1"/><ellipse cx="58.9" cy="70.7" rx="1.3" ry=".65" fill="#fff" opacity=".7"/>
+<g class="boca-fechada"><path d="M58 77.6 h4 v2.7 a.9 .9 0 0 1 -.9 .9 h-2.2 a.9 .9 0 0 1 -.9 -.9Z" fill="#fff" stroke="rgba(110,98,88,.7)" stroke-width=".7"/><path d="M60 77.8 v3.2" stroke="rgba(110,98,88,.6)" stroke-width=".6"/><g stroke="#1E2A4A" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M60 74.4 V77"/><path d="M55.2 77.4 Q57.6 80.4 60 77 Q63.2 81 67.8 76"/></g></g>
+<g class="boca-aberta"><path d="M60 74.4 V76.6" stroke="#1E2A4A" stroke-width="2" stroke-linecap="round"/><path d="M54.6 77.2 Q60 86.6 65.4 77.2 Q60 78.8 54.6 77.2Z" fill="#7A2E2E" stroke="#1E2A4A" stroke-width="1" stroke-linejoin="round"/><rect x="58" y="77.8" width="1.9" height="2.7" rx=".5" fill="#fff"/><rect x="60.1" y="77.8" width="1.9" height="2.7" rx=".5" fill="#fff"/><path d="M57.6 82 Q60 83.8 62.4 82 Q60 80.8 57.6 82Z" fill="#F08A8A"/></g>
 </svg>`;
   },
   el(classe) { return deSvg(this.svg(classe)); },
@@ -819,10 +816,9 @@ const DEFS_ARTE = `
 <radialGradient id="r-coelho-pelo" cx="42%" cy="30%" r="78%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#F8F5F2"/><stop offset="1" stop-color="#E3DCD4"/></radialGradient>
 <linearGradient id="r-coelho-orelha" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".10"/><stop offset=".45" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".16"/></linearGradient>
 <linearGradient id="r-coelho-vol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".75" stop-color="#3a2a1a" stop-opacity=".04"/><stop offset="1" stop-color="#3a2a1a" stop-opacity=".16"/></linearGradient>
-<radialGradient id="r-leo-iris" cx="42%" cy="34%" r="70%"><stop offset="0" stop-color="#5B7BE0"/><stop offset=".6" stop-color="#34449A"/><stop offset="1" stop-color="#1E2A4A"/></radialGradient>
-<linearGradient id="r-leo-orelha" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBC9CF"/><stop offset="1" stop-color="#EE93A4"/></linearGradient>
+<radialGradient id="r-leo-iris" cx="42%" cy="34%" r="70%"><stop offset="0" stop-color="#4C6FD6"/><stop offset=".6" stop-color="#2B3A86"/><stop offset="1" stop-color="#19223F"/></radialGradient>
+<linearGradient id="r-leo-orelha" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CDC4"/><stop offset="1" stop-color="#E39C96"/></linearGradient>
 <linearGradient id="r-leo-pano" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient>
-<radialGradient id="r-leo-rosa" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F7867A" stop-opacity=".75"/><stop offset="1" stop-color="#F7867A" stop-opacity="0"/></radialGradient>
 <radialGradient id="r-chao" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1b1208" stop-opacity=".32"/><stop offset=".6" stop-color="#1b1208" stop-opacity=".12"/><stop offset="1" stop-color="#1b1208" stop-opacity="0"/></radialGradient>
 <linearGradient id="r-volume" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset=".42" stop-color="#fff" stop-opacity="0"/><stop offset=".7" stop-color="#000" stop-opacity=".06"/><stop offset="1" stop-color="#000" stop-opacity=".30"/></linearGradient>
 <linearGradient id="r-volume-suave" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
