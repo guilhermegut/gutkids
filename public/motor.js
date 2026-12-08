@@ -3,7 +3,7 @@
    BASE — configuração, utilidades e armazenamento local
    ===================================================================== */
 const CONFIG = {
-  nome: 'GutKids', versao: '0.5 · etapa 3', chave: 'jogo_educativo_v1',
+  nome: 'Aprender brincando', versao: '0.5 · etapa 3', chave: 'jogo_educativo_v1',
   duracaoPadrao: 15, maxCriancas: 4, descansoMin: 60,
   faixas: { '4-5': '4–5 anos', '6-7': '6–7 anos', '8': '8 anos' }
 };
@@ -2833,7 +2833,6 @@ const Telas = {
       barra(espaco(), botaoCadeado()),
       rolagem(h('div', { class: 'centro' }, aberturaEl(),
         nome ? h('h1', { class: 'nome-app' }, nome) : null,
-        h('p', { class: 'subtitulo' }, 'Aprender brincando'),
         botao,
         h('p', { class: 'nota-adulto' }, 'Responsáveis: segurem o cadeado por 2 segundos para escolher a idade e as configurações.'))));
     App.instrucao = null;
@@ -3175,14 +3174,14 @@ const Responsaveis = {
     const liberar = h('button', { class: 'btn-texto' }, 'Liberar nova sessão agora');
     liberar.addEventListener('click', () => { Sessao.liberar(); r(); });
     const testar = h('button', { class: 'btn-texto' }, 'Ouvir exemplo');
-    testar.addEventListener('click', () => { Som.destravar(); Voz.destravar(); Voz.falar('Oi! Eu sou o Léo. Que bom te ver no GutKids. Vamos aprender brincando?'); });
+    testar.addEventListener('click', () => { Som.destravar(); Voz.destravar(); Voz.falar('Oi! Eu sou o Léo. Que bom te ver aqui. Vamos aprender brincando?'); });
     /* Escolha da voz: só as vozes naturais que o aparelho oferece (as caricatas ficam de fora). */
     const vozesPt = Voz.opcoes('pt-BR');
     const seletor = h('select', { class: 'seletor', 'aria-label': 'Voz em português' },
       h('option', { value: '' }, 'Automática' + (vozesPt[0] ? ` (${vozesPt[0].name})` : ' (padrão do aparelho)')),
       vozesPt.map(v => h('option', { value: v.voiceURI || v.name }, v.name)));
     seletor.value = cfg.vozNome && vozesPt.some(v => (v.voiceURI || v.name) === cfg.vozNome) ? cfg.vozNome : '';
-    seletor.addEventListener('change', () => { cfg.vozNome = seletor.value; salvar(true); Voz.escolher(); Voz.falar('Oi! Eu sou o Léo. Que bom te ver no GutKids. Vamos aprender brincando?'); });
+    seletor.addEventListener('change', () => { cfg.vozNome = seletor.value; salvar(true); Voz.escolher(); Voz.falar('Oi! Eu sou o Léo. Que bom te ver aqui. Vamos aprender brincando?'); });
     const notaVoz = Gravacoes.total
       ? `Narração gravada com voz sintética (modelo Kokoro-82M, licença Apache 2.0, voz "Alex"): ${Gravacoes.total} frases. A voz do aparelho, escolhida abaixo, só entra se alguma gravação faltar ou não carregar.`
       : 'A qualidade depende do aparelho: o Safari só oferece as vozes que já vêm instaladas. Vozes baixadas depois nos Ajustes podem não aparecer aqui.';
@@ -3314,7 +3313,7 @@ function resumoRodada(atv, rd) {
    Cada linha: arquivo (idioma + resumo do texto), idioma, tipo, texto e onde aparece.
    ===================================================================== */
 const FALAS_FIXAS = [
-  'Oi! Eu sou o Léo.', 'Oi! Vamos brincar?', 'Oi! Eu sou o Léo. Que bom te ver no GutKids. Vamos aprender brincando?',
+  'Oi! Eu sou o Léo.', 'Oi! Vamos brincar?', 'Oi! Eu sou o Léo. Que bom te ver aqui. Vamos aprender brincando?',
   'Quem vai brincar agora? Toque no seu bichinho.',
   'Escolha um jogo. Toque em uma figura.',
   'Escolha uma atividade. Quando terminar, você ganha a figurinha.',
