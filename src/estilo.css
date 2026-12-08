@@ -403,12 +403,15 @@ h1,h2,h3,p{margin:0}
 .mascote.falando .boca-aberta{display:inline;animation:boca .3s steps(1) infinite}
 .mascote.falando .boca-fechada{animation:boca .3s steps(1) infinite reverse}
 @keyframes boca{0%{opacity:1}50%{opacity:0}}
-.mascote .orelha-e{transform-origin:46px 52px;animation:orelha-e 3.4s ease-in-out infinite}
-.mascote .orelha-d{transform-origin:73px 52px;animation:orelha-d 3.4s ease-in-out infinite}
+.mascote .orelha-e{transform-origin:53px 44px;animation:orelha-e 3.4s ease-in-out infinite}
+.mascote .orelha-d{transform-origin:68px 44px;animation:orelha-d 3.4s ease-in-out infinite}
 @keyframes orelha-e{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
 @keyframes orelha-d{0%,100%{transform:rotate(3deg)}50%{transform:rotate(-2deg)}}
 .mascote.falando .orelha-d{animation-duration:1.2s}
 .mascote.feliz{animation:pular .6s}
+.mascote .braco-d{transform-origin:72px 96px}
+.mascote.feliz .braco-d{animation:aceno .3s ease-in-out 6 alternate}
+@keyframes aceno{from{transform:rotate(0)}to{transform:rotate(-16deg)}}
 .mascote.dormindo .olho-aberto{display:none}
 .mascote .olho-fechado{display:none}
 .mascote.dormindo .olho-fechado{display:inline}
