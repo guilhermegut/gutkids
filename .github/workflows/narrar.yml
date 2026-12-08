@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       filtro:
-        description: 'Só atividades que começam com (ex.: log). Vazio = todas'
+        description: 'Só atividades que começam com (ex.: log ou ast,por). Vazio = todas'
         required: false
         default: ''
       limite:
@@ -51,6 +51,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add narracao
           git diff --cached --quiet || git commit -m "Narração: falas gravadas na voz do Guilherme"
+          git pull --rebase origin main
           git push
       - name: Publicar o site com a narração nova
         if: success()

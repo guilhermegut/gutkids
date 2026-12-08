@@ -44,7 +44,8 @@ for (const k of Object.keys(manifesto.falas)) if (!noRoteiro.has(k)) delete mani
 /* O pacote de cada fala acompanha o roteiro atual, mesmo sem regravar. */
 for (const f of roteiro) if (manifesto.falas[f.arquivo]) manifesto.falas[f.arquivo].p = pacotesDaFala(f);
 
-const noFiltro = (f) => !FILTRO || f.ondes.some((o) => o.startsWith(FILTRO)) || pacotesDaFala(f).includes('comum');
+const FILTROS = FILTRO.split(',').map((x) => x.trim()).filter(Boolean);   // aceita vários prefixos: FILTRO=ast,por
+const noFiltro = (f) => !FILTROS.length || f.ondes.some((o) => FILTROS.some((p) => o.startsWith(p))) || pacotesDaFala(f).includes('comum');
 const faltam = roteiro.filter((f) => noFiltro(f) && (!gravados.has(f.arquivo) || (manifesto.falas[f.arquivo] || {}).voz !== assinatura));
 const agora = faltam.slice(0, LIMITE);
 const letras = (l) => l.reduce((n, f) => n + f.texto.length, 0);
