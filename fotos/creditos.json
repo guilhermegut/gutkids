@@ -181,5 +181,401 @@
   "fonte": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
   "original": "The Earth seen from Apollo 17.jpg",
   "recorte": "disco"
+ },
+ "lua:cheia": {
+  "arquivo": "f-lua-cheia.webp",
+  "titulo": "Lua cheia",
+  "autor": "Gregory H. Revera",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+  "original": "FullMoon2010.jpg",
+  "recorte": "disco"
+ },
+ "mapa:mundo": {
+  "arquivo": "f-mapa-mundo.webp",
+  "titulo": "Mapa-múndi de satélite (NASA Blue Marble)",
+  "autor": "Reto Stöckli/NASA GSFC (land surface, shallow water, clouds); Robert Simmon (ocean color, compositing, 3D globes, animation); MODIS Land Group; MODIS Science Da",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Land_shallow_topo_2048.jpg",
+  "original": "Land shallow topo 2048.jpg",
+  "recorte": "mapa"
+ },
+ "🐘": {
+  "arquivo": "f--1f418.webp",
+  "titulo": "Elefante",
+  "autor": "The author is nickandmel2006 on flickr",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Elephant_near_ndutu.jpg",
+  "original": "Elephant near ndutu.jpg",
+  "recorte": "quadro"
+ },
+ "🦁": {
+  "arquivo": "f--1f981.webp",
+  "titulo": "Leão",
+  "autor": "Giles Laurent",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+  "original": "020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg",
+  "recorte": "quadro"
+ },
+ "🐶": {
+  "arquivo": "f--1f436.webp",
+  "titulo": "Cachorro",
+  "autor": "gomagoti",
+  "licenca": "CC BY-SA 2.5",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Adult_male_German_shepherd_dog_standing_at_the_beach_(retouched).jpg",
+  "original": "Adult male German shepherd dog standing at the beach (retouched).jpg",
+  "recorte": "quadro"
+ },
+ "🐕": {
+  "arquivo": "f--1f415.webp",
+  "titulo": "Cachorro",
+  "autor": "gomagoti",
+  "licenca": "CC BY-SA 2.5",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Adult_male_German_shepherd_dog_standing_at_the_beach_(retouched).jpg",
+  "original": "Adult male German shepherd dog standing at the beach (retouched).jpg",
+  "recorte": "quadro"
+ },
+ "🐄": {
+  "arquivo": "f--1f404.webp",
+  "titulo": "Vaca",
+  "autor": "User Robert Merkel on en.wikipedia",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Hereford_bull_large.jpg",
+  "original": "Hereford bull large.jpg",
+  "recorte": "quadro"
+ },
+ "🐮": {
+  "arquivo": "f--1f42e.webp",
+  "titulo": "Vaca",
+  "autor": "User Robert Merkel on en.wikipedia",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Hereford_bull_large.jpg",
+  "original": "Hereford bull large.jpg",
+  "recorte": "quadro"
+ },
+ "🐔": {
+  "arquivo": "f--1f414.webp",
+  "titulo": "Galinha",
+  "autor": "Andrei Niemimäki from Turku, Finland",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
+  "original": "Male and female chicken sitting together.jpg",
+  "recorte": "quadro"
+ },
+ "🐓": {
+  "arquivo": "f--1f413.webp",
+  "titulo": "Galo",
+  "autor": "Andrei Niemimäki from Turku, Finland",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
+  "original": "Male and female chicken sitting together.jpg",
+  "recorte": "quadro"
+ },
+ "🐱": {
+  "arquivo": "f--1f431.webp",
+  "titulo": "Gato",
+  "autor": "Meekahoo",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Siamese_cat.jpg",
+  "original": "Siamese cat.jpg",
+  "recorte": "quadro"
+ },
+ "🐈": {
+  "arquivo": "f--1f408.webp",
+  "titulo": "Gato",
+  "autor": "Meekahoo",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Siamese_cat.jpg",
+  "original": "Siamese cat.jpg",
+  "recorte": "quadro"
+ },
+ "🐟": {
+  "arquivo": "f--1f41f.webp",
+  "titulo": "Peixe",
+  "autor": "Niall Crotty",
+  "licenca": "CC BY-SA 2.5",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Fresh_tilapia.jpg",
+  "original": "Fresh tilapia.jpg",
+  "recorte": "quadro"
+ },
+ "🐰": {
+  "arquivo": "f--1f430.webp",
+  "titulo": "Coelho",
+  "autor": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Tasmania_2.jpg",
+  "original": "Oryctolagus cuniculus Tasmania 2.jpg",
+  "recorte": "quadro"
+ },
+ "🐒": {
+  "arquivo": "f--1f412.webp",
+  "titulo": "Macaco",
+  "autor": "Sapajus_nigritus_6.jpg : Kenny Ross Sapajus_xanthosternos_3.JPG : Miguelrangeljr S._flavius_SP_Zoo_3.jpg : Miguelrangeljr Macaco-prego_Sapajus_libidinosus_2012_",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Robust_Tufted_Capuchins.jpg",
+  "original": "Robust Tufted Capuchins.jpg",
+  "recorte": "quadro"
+ },
+ "🐻": {
+  "arquivo": "f--1f43b.webp",
+  "titulo": "Urso",
+  "autor": "Marshmallow",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Brown_bear.jpg",
+  "original": "Brown bear.jpg",
+  "recorte": "quadro"
+ },
+ "🐝": {
+  "arquivo": "f--1f41d.webp",
+  "titulo": "Abelha",
+  "autor": "Ivar Leidus",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_-_Brassica_napus_-_Valingu.jpg",
+  "original": "Apis mellifera - Brassica napus - Valingu.jpg",
+  "recorte": "quadro"
+ },
+ "🦆": {
+  "arquivo": "f--1f986.webp",
+  "titulo": "Pato",
+  "autor": "This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 IS USM Lens",
+  "licenca": "CC BY-SA 2.5",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg",
+  "original": "Anas platyrhynchos male female quadrat.jpg",
+  "recorte": "quadro"
+ },
+ "🐑": {
+  "arquivo": "f--1f411.webp",
+  "titulo": "Ovelha",
+  "autor": "Keith Weller",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
+  "original": "Flock of sheep.jpg",
+  "recorte": "quadro"
+ },
+ "🐎": {
+  "arquivo": "f--1f40e.webp",
+  "titulo": "Cavalo",
+  "autor": "Nokota_Horses.jpg : François Marchal derivative work: Dana boomer ( talk )",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg",
+  "original": "Nokota Horses cropped.jpg",
+  "recorte": "quadro"
+ },
+ "🦅": {
+  "arquivo": "f--1f985.webp",
+  "titulo": "Águia",
+  "autor": "Giles Laurent",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+  "original": "015 Wild Golden Eagle in flight at Pfyn-Finges (Switzerland) Photo by Giles Laurent.jpg",
+  "recorte": "quadro"
+ },
+ "🦉": {
+  "arquivo": "f--1f989.webp",
+  "titulo": "Coruja",
+  "autor": "Wagner Machado Carlos Lemes from Goiânia, Brazil",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Athene_cunicularia_1_edited.JPG",
+  "original": "Athene cunicularia 1 edited.JPG",
+  "recorte": "quadro"
+ },
+ "🐧": {
+  "arquivo": "f--1f427.webp",
+  "titulo": "Pinguim",
+  "autor": "Denis Luyten",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2007_Snow-Hill-Island_Luyten-De-Hauwere-Emperor-Penguin-111.jpg",
+  "original": "2007 Snow-Hill-Island Luyten-De-Hauwere-Emperor-Penguin-111.jpg",
+  "recorte": "quadro"
+ },
+ "🐷": {
+  "arquivo": "f--1f437.webp",
+  "titulo": "Porco",
+  "autor": "XAttlexattle",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Suborder_Suina_8_species.jpg",
+  "original": "Suborder Suina 8 species.jpg",
+  "recorte": "quadro"
+ },
+ "🐖": {
+  "arquivo": "f--1f416.webp",
+  "titulo": "Porco",
+  "autor": "XAttlexattle",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Suborder_Suina_8_species.jpg",
+  "original": "Suborder Suina 8 species.jpg",
+  "recorte": "quadro"
+ },
+ "🐬": {
+  "arquivo": "f--1f42c.webp",
+  "titulo": "Golfinho",
+  "autor": "NASA",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
+  "original": "Tursiops truncatus 01-cropped.jpg",
+  "recorte": "quadro"
+ },
+ "🐦": {
+  "arquivo": "f--1f426.webp",
+  "titulo": "Passarinho",
+  "autor": "Rhododendrites",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg",
+  "original": "House sparrow male in Prospect Park (53532).jpg",
+  "recorte": "quadro"
+ },
+ "🦈": {
+  "arquivo": "f--1f988.webp",
+  "titulo": "Tubarão",
+  "autor": "Pterantula (Terry Goss) at en.wikipedia",
+  "licenca": "CC BY 2.5",
+  "fonte": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
+  "original": "White shark.jpg",
+  "recorte": "quadro"
+ },
+ "🦇": {
+  "arquivo": "f--1f987.webp",
+  "titulo": "Morcego",
+  "autor": "Uwe Schmidt",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Desmo-Flug-03.jpg",
+  "original": "Desmo-Flug-03.jpg",
+  "recorte": "quadro"
+ },
+ "🐌": {
+  "arquivo": "f--1f40c.webp",
+  "titulo": "Caracol",
+  "autor": "Geierunited",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Snail.jpg",
+  "original": "Snail.jpg",
+  "recorte": "quadro"
+ },
+ "🐭": {
+  "arquivo": "f--1f42d.webp",
+  "titulo": "Rato",
+  "autor": "Unknown author Unknown author (original) / Ilmari Karonen (editing)",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Mouse_white_background.jpg",
+  "original": "Mouse white background.jpg",
+  "recorte": "quadro"
+ },
+ "🐅": {
+  "arquivo": "f--1f405.webp",
+  "titulo": "Tigre",
+  "autor": "Hollingsworth, John and Karen, retouched by Zwoenitzer",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Panthera_tigris_tigris.jpg",
+  "original": "Panthera tigris tigris.jpg",
+  "recorte": "quadro"
+ },
+ "🦥": {
+  "arquivo": "f--1f9a5.webp",
+  "titulo": "Bicho-preguiça",
+  "autor": "Daniella Maraschiello",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Bicho-pregui%C3%A7a_3.jpg",
+  "original": "Bicho-preguiça 3.jpg",
+  "recorte": "quadro"
+ },
+ "🐙": {
+  "arquivo": "f--1f419.webp",
+  "titulo": "Polvo",
+  "autor": "albert kok",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg",
+  "original": "Octopus2.jpg",
+  "recorte": "quadro"
+ },
+ "🐳": {
+  "arquivo": "f--1f433.webp",
+  "titulo": "Baleia",
+  "autor": "autor não informado",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_underwater_shot.jpg",
+  "original": "Humpback Whale underwater shot.jpg",
+  "recorte": "quadro"
+ },
+ "🐡": {
+  "arquivo": "f--1f421.webp",
+  "titulo": "Baiacu",
+  "autor": "autor não informado",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Fugu_in_Tank.jpg",
+  "original": "Fugu in Tank.jpg",
+  "recorte": "quadro"
+ },
+ "🐺": {
+  "arquivo": "f--1f43a.webp",
+  "titulo": "Lobo",
+  "autor": "[1]",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:European_grey_wolf_in_Prague_zoo.jpg",
+  "original": "European grey wolf in Prague zoo.jpg",
+  "recorte": "quadro"
+ },
+ "🐊": {
+  "arquivo": "f--1f40a.webp",
+  "titulo": "Crocodilo",
+  "autor": "Dewet",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg",
+  "original": "NileCrocodile.jpg",
+  "recorte": "quadro"
+ },
+ "🦩": {
+  "arquivo": "f--1f9a9.webp",
+  "titulo": "Flamingo",
+  "autor": "Aaron Logan",
+  "licenca": "CC BY 1.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Lightmatter_flamingo2.jpg",
+  "original": "Lightmatter flamingo2.jpg",
+  "recorte": "quadro"
+ },
+ "🦢": {
+  "arquivo": "f--1f9a2.webp",
+  "titulo": "Cisne",
+  "autor": "Sanchezn",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:CygneVaires.jpg",
+  "original": "CygneVaires.jpg",
+  "recorte": "quadro"
+ },
+ "🐼": {
+  "arquivo": "f--1f43c.webp",
+  "titulo": "Panda",
+  "autor": "J. Patrick Fischer",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
+  "original": "Grosser Panda.JPG",
+  "recorte": "quadro"
+ },
+ "🐨": {
+  "arquivo": "f--1f428.webp",
+  "titulo": "Coala",
+  "autor": "Diliff",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+  "original": "Koala climbing tree.jpg",
+  "recorte": "quadro"
+ },
+ "🐫": {
+  "arquivo": "f--1f42b.webp",
+  "titulo": "Camelo",
+  "autor": "Scanned by User:LA2 in October 2005",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:LA2-NSRW-1-0370.jpg",
+  "original": "LA2-NSRW-1-0370.jpg",
+  "recorte": "quadro"
+ },
+ "🐍": {
+  "arquivo": "f--1f40d.webp",
+  "titulo": "Cobra",
+  "autor": "Cezar Paes",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Boaconstrictor.jpg",
+  "original": "Boaconstrictor.jpg",
+  "recorte": "quadro"
  }
 }
