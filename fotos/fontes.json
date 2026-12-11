@@ -181,10 +181,11 @@
     "Jersey (bovino)"
    ],
    "recorte": "quadro",
-   "versao": 2,
+   "versao": 3,
    "evitar": [
     "Hereford bull large.jpg"
-   ]
+   ],
+   "posicao": "direita"
   },
   {
    "chave": "🐮",
@@ -198,10 +199,11 @@
     "Jersey (bovino)"
    ],
    "recorte": "quadro",
-   "versao": 2,
+   "versao": 3,
    "evitar": [
     "Hereford bull large.jpg"
-   ]
+   ],
+   "posicao": "direita"
   },
   {
    "chave": "🦒",
@@ -253,12 +255,13 @@
    "chave": "🐥",
    "titulo": "Pintinho",
    "wikipedia": [
-    "Pintainho",
-    "Pinto (ave)",
-    "Pintinho"
+    "Pinto de um dia",
+    "Frango de corte",
+    "Chocadeira",
+    "Incubadora (avicultura)"
    ],
    "recorte": "quadro",
-   "versao": 2,
+   "versao": 3,
    "evitar": [
     "Male and female chicken sitting together.jpg"
    ]
@@ -407,34 +410,42 @@
    "chave": "🐷",
    "titulo": "Porco",
    "wikipedia": [
-    "Porco-doméstico",
-    "Suinocultura",
     "Sus scrofa domesticus",
     "Leitão",
     "Porco-piau",
+    "Porco-preto",
+    "Porco-ibérico",
+    "Landrace (suíno)",
+    "Large White",
+    "Duroc (suíno)",
     "Javali"
    ],
    "recorte": "quadro",
-   "versao": 2,
+   "versao": 3,
    "evitar": [
-    "Suborder Suina 8 species.jpg"
+    "Suborder Suina 8 species.jpg",
+    "Maler der Grabkammer des Sennudem 001.jpg"
    ]
   },
   {
    "chave": "🐖",
    "titulo": "Porco",
    "wikipedia": [
-    "Porco-doméstico",
-    "Suinocultura",
     "Sus scrofa domesticus",
     "Leitão",
     "Porco-piau",
+    "Porco-preto",
+    "Porco-ibérico",
+    "Landrace (suíno)",
+    "Large White",
+    "Duroc (suíno)",
     "Javali"
    ],
    "recorte": "quadro",
-   "versao": 2,
+   "versao": 3,
    "evitar": [
-    "Suborder Suina 8 species.jpg"
+    "Suborder Suina 8 species.jpg",
+    "Maler der Grabkammer des Sennudem 001.jpg"
    ]
   },
   {
@@ -453,17 +464,19 @@
    "chave": "🐜",
    "titulo": "Formiga",
    "wikipedia": [
-    "Saúva",
-    "Formiga-cortadeira",
-    "Atta (género)",
-    "Formiga-de-fogo",
     "Formiga-carpinteira",
-    "Camponotus"
+    "Camponotus",
+    "Formiga-de-fogo",
+    "Solenopsis invicta",
+    "Formica rufa",
+    "Formiga-argentina",
+    "Formiga-lava-pés"
    ],
    "recorte": "quadro",
-   "versao": 2,
+   "versao": 3,
    "evitar": [
-    "Meat eater ant feeding on honey02.jpg"
+    "Meat eater ant feeding on honey02.jpg",
+    "Atta.cephalotes.gamut.jpg"
    ]
   },
   {
@@ -602,13 +615,16 @@
    "chave": "🦘",
    "titulo": "Canguru",
    "wikipedia": [
-    "Canguru",
-    "Canguru-cinza-oriental",
-    "Canguru-cinzento-ocidental",
-    "Macropus"
+    "Macropus giganteus",
+    "Macropus rufus",
+    "Osphranter rufus",
+    "Wallaby",
+    "Macropus fuliginosus",
+    "Macropodidae",
+    "Canguru-arborícola"
    ],
    "recorte": "quadro",
-   "versao": 2,
+   "versao": 3,
    "evitar": [
     "Red kangaroo - melbourne zoo.jpg"
    ]
@@ -629,10 +645,11 @@
     "Camelus"
    ],
    "recorte": "quadro",
-   "versao": 2,
+   "versao": 3,
    "evitar": [
     "LA2-NSRW-1-0370.jpg"
-   ]
+   ],
+   "posicao": "esquerda"
   },
   {
    "chave": "🕷️",
