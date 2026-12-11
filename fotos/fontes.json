@@ -172,38 +172,96 @@
   {
    "chave": "🐄",
    "titulo": "Vaca",
-   "wikipedia": "Vaca",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Girolando",
+    "Holstein-Frísia",
+    "Vaca leiteira",
+    "Nelore",
+    "Gado leiteiro",
+    "Jersey (bovino)"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Hereford bull large.jpg"
+   ]
   },
   {
    "chave": "🐮",
    "titulo": "Vaca",
-   "wikipedia": "Vaca",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Girolando",
+    "Holstein-Frísia",
+    "Vaca leiteira",
+    "Nelore",
+    "Gado leiteiro",
+    "Jersey (bovino)"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Hereford bull large.jpg"
+   ]
   },
   {
    "chave": "🦒",
    "titulo": "Girafa",
-   "wikipedia": "Girafa",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Girafa-reticulada",
+    "Girafa-masai",
+    "Girafa-angolana",
+    "Girafa-do-norte",
+    "Girafa-do-sul",
+    "Giraffa"
+   ],
+   "recorte": "quadro",
+   "versao": 2
   },
   {
    "chave": "🐔",
    "titulo": "Galinha",
-   "wikipedia": "Galinha",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Galinha caipira",
+    "Galinha-poedeira",
+    "Rhode Island Red",
+    "Plymouth Rock (galinha)",
+    "Leghorn (galinha)",
+    "Galinha-d'angola"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Male and female chicken sitting together.jpg"
+   ]
   },
   {
    "chave": "🐓",
    "titulo": "Galo",
-   "wikipedia": "Galo",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Galo-banquiva",
+    "Gallus gallus",
+    "Galo de Barcelos",
+    "Galo-de-briga"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Male and female chicken sitting together.jpg"
+   ]
   },
   {
    "chave": "🐥",
    "titulo": "Pintinho",
-   "wikipedia": "Pinto",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Pintainho",
+    "Pinto (ave)",
+    "Pintinho"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Male and female chicken sitting together.jpg"
+   ]
   },
   {
    "chave": "🐱",
@@ -220,14 +278,31 @@
   {
    "chave": "🐟",
    "titulo": "Peixe",
-   "wikipedia": "Tilápia-do-nilo",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Peixe-dourado",
+    "Carassius auratus",
+    "Tucunaré",
+    "Carpa-comum",
+    "Lambari",
+    "Dourado (peixe)"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Fresh tilapia.jpg"
+   ]
   },
   {
    "chave": "🐠",
    "titulo": "Peixe-palhaço",
-   "wikipedia": "Peixe-palhaço",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Amphiprion ocellaris",
+    "Amphiprion percula",
+    "Amphiprion",
+    "Peixe-palhaço-comum"
+   ],
+   "recorte": "quadro",
+   "versao": 2
   },
   {
    "chave": "🐰",
@@ -238,14 +313,32 @@
   {
    "chave": "🐒",
    "titulo": "Macaco",
-   "wikipedia": "Macaco-prego",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Sapajus libidinosus",
+    "Macaco-prego-de-crista",
+    "Sapajus nigritus",
+    "Bugio",
+    "Macaco-aranha",
+    "Sapajus apella"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Robust Tufted Capuchins.jpg"
+   ]
   },
   {
    "chave": "🐢",
    "titulo": "Tartaruga",
-   "wikipedia": "Tartaruga-verde",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Jabuti-piranga",
+    "Jabuti",
+    "Tartaruga-de-pente",
+    "Tartaruga-cabeçuda",
+    "Tartaruga-gigante-de-aldabra"
+   ],
+   "recorte": "quadro",
+   "versao": 2
   },
   {
    "chave": "🐻",
@@ -262,8 +355,17 @@
   {
    "chave": "🦓",
    "titulo": "Zebra",
-   "wikipedia": "Zebra-da-planície",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Zebra",
+    "Zebra-de-grevy",
+    "Zebra-da-montanha",
+    "Equus quagga burchellii"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Plains Zebra Equus quagga.jpg"
+   ]
   },
   {
    "chave": "🦆",
@@ -304,14 +406,36 @@
   {
    "chave": "🐷",
    "titulo": "Porco",
-   "wikipedia": "Porco",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Porco-doméstico",
+    "Suinocultura",
+    "Sus scrofa domesticus",
+    "Leitão",
+    "Porco-piau",
+    "Javali"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Suborder Suina 8 species.jpg"
+   ]
   },
   {
    "chave": "🐖",
    "titulo": "Porco",
-   "wikipedia": "Porco",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Porco-doméstico",
+    "Suinocultura",
+    "Sus scrofa domesticus",
+    "Leitão",
+    "Porco-piau",
+    "Javali"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Suborder Suina 8 species.jpg"
+   ]
   },
   {
    "chave": "🐬",
@@ -328,14 +452,33 @@
   {
    "chave": "🐜",
    "titulo": "Formiga",
-   "wikipedia": "Formiga",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Saúva",
+    "Formiga-cortadeira",
+    "Atta (género)",
+    "Formiga-de-fogo",
+    "Formiga-carpinteira",
+    "Camponotus"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Meat eater ant feeding on honey02.jpg"
+   ]
   },
   {
    "chave": "🐸",
    "titulo": "Sapo",
-   "wikipedia": "Sapo-cururu",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Rã-touro-americana",
+    "Perereca",
+    "Sapo",
+    "Rhinella marina",
+    "Rã",
+    "Bufo bufo"
+   ],
+   "recorte": "quadro",
+   "versao": 2
   },
   {
    "chave": "🦈",
@@ -346,8 +489,18 @@
   {
    "chave": "🦋",
    "titulo": "Borboleta",
-   "wikipedia": "Borboleta-monarca",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Borboleta",
+    "Morpho",
+    "Papilio machaon",
+    "Borboleta-azul",
+    "Vanessa cardui"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Monarch Butterfly Danaus plexippus Male 2664px.jpg"
+   ]
   },
   {
    "chave": "🦇",
@@ -394,8 +547,17 @@
   {
    "chave": "🐡",
    "titulo": "Baiacu",
-   "wikipedia": "Baiacu",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Peixe-balão",
+    "Diodon holocanthus",
+    "Tetraodontidae",
+    "Baiacu-de-espinho"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Fugu in Tank.jpg"
+   ]
   },
   {
    "chave": "🐺",
@@ -412,8 +574,17 @@
   {
    "chave": "🦩",
    "titulo": "Flamingo",
-   "wikipedia": "Flamingo",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Flamingo-comum",
+    "Flamingo-americano",
+    "Phoenicopterus roseus",
+    "Flamingo-chileno"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Lightmatter flamingo2.jpg"
+   ]
   },
   {
    "chave": "🦢",
@@ -430,8 +601,17 @@
   {
    "chave": "🦘",
    "titulo": "Canguru",
-   "wikipedia": "Canguru-vermelho",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Canguru",
+    "Canguru-cinza-oriental",
+    "Canguru-cinzento-ocidental",
+    "Macropus"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "Red kangaroo - melbourne zoo.jpg"
+   ]
   },
   {
    "chave": "🐨",
@@ -442,14 +622,30 @@
   {
    "chave": "🐫",
    "titulo": "Camelo",
-   "wikipedia": "Camelo",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Camelo-bactriano",
+    "Dromedário",
+    "Camelus bactrianus",
+    "Camelus"
+   ],
+   "recorte": "quadro",
+   "versao": 2,
+   "evitar": [
+    "LA2-NSRW-1-0370.jpg"
+   ]
   },
   {
    "chave": "🕷️",
    "titulo": "Aranha",
-   "wikipedia": "Caranguejeira",
-   "recorte": "quadro"
+   "wikipedia": [
+    "Aranha",
+    "Aranha-armadeira",
+    "Nephila",
+    "Viúva-negra",
+    "Aranha-de-jardim-europeia"
+   ],
+   "recorte": "quadro",
+   "versao": 2
   },
   {
    "chave": "🐍",

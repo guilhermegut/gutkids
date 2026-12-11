@@ -1,6 +1,6 @@
 # Aprender brincando (GutKids)
 
-Jogo educativo em português do Brasil para crianças de 4 a 8 anos, jogado no iPad, com o coelho Léo. São 9 módulos (Alfabetização, Matemática, Animais, Português, Lógica, Astronomia, O mundo, O Brasil e Inglês), 3 faixas de idade (4–5, 6–7 e 8 anos), 270 atividades e 950 rodadas. A criança ouve a instrução, joga tocando, arrastando, ligando, traçando ou programando um caminho, e ganha figurinhas.
+Jogo educativo em português do Brasil para crianças de 4 a 8 anos, jogado no iPad, com o coelho Léo. São 9 módulos (Alfabetização, Matemática, Animais, Português, Lógica, Astronomia, O mundo, O Brasil e Inglês), 3 faixas de idade (4–5, 6–7 e 8 anos), 216 atividades e 797 rodadas. A criança ouve a instrução, joga tocando, arrastando, ligando, traçando ou programando um caminho, e ganha figurinhas.
 
 Endereço do jogo: `https://guilhermegut.github.io/gutkids/`. No iPad, abra no Safari e use Compartilhar → Adicionar à Tela de Início para instalar como app; depois de aberto uma vez, ele funciona sem internet (a narração é baixada na área dos responsáveis).
 

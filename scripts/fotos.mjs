@@ -84,15 +84,24 @@ for (const item of fontes) {
   const nome = nomeArq(item.chave) + '.webp';
   // refaz só o que mudou em fontes.json (arquivo fixado ou lado do recorte), o que falta, ou tudo com REFAZER
   const antes = creditos[item.chave];
-  const igual = antes && (antes.posicao || '') === (item.posicao || '') && (!item.arquivo || antes.original === item.arquivo.replace(/^File:/i, ''));
+  const igual = antes && (antes.versao || 0) === (item.versao || 0) && (antes.posicao || '') === (item.posicao || '') && (!item.arquivo || antes.original === item.arquivo.replace(/^File:/i, ''));
   if (igual && existsSync(join(RAIZ, 'public/fotos', nome)) && !process.env.REFAZER) continue;
   try {
-    const arquivo = await acharArquivo(item);
-    const f = await ficha(arquivo);
+    // "wikipedia" pode ser uma lista de artigos: vale o primeiro com foto de licença livre que não esteja em "evitar"
+    const tentativas = Array.isArray(item.wikipedia) ? item.wikipedia.map((w) => ({ ...item, wikipedia: w })) : [item];
+    let arquivo = null, f = null; const erros = [];
+    for (const t of tentativas) {
+      try {
+        const a = await acharArquivo(t);
+        if ((item.evitar || []).includes(a)) throw new Error(`"${a}" está na lista a evitar`);
+        f = await ficha(a); arquivo = a; break;
+      } catch (e) { erros.push(e.message); }
+    }
+    if (!f) throw new Error(erros.join(' | '));
     const r = await fetch(f.url, { headers: { 'User-Agent': AGENTE } });
     if (!r.ok) throw new Error(`${r.status} ao baixar ${f.url}`);
     await writeFile(join(RAIZ, 'public/fotos', nome), await recortar(Buffer.from(await r.arrayBuffer()), item.recorte || 'quadro', item.posicao));
-    creditos[item.chave] = { arquivo: nome, titulo: item.titulo, autor: f.autor.slice(0, 160), licenca: f.licenca, fonte: f.fonte, original: arquivo, recorte: item.recorte || 'quadro', ...(item.posicao ? { posicao: item.posicao } : {}) };
+    creditos[item.chave] = { arquivo: nome, titulo: item.titulo, autor: f.autor.slice(0, 160), licenca: f.licenca, fonte: f.fonte, original: arquivo, recorte: item.recorte || 'quadro', ...(item.versao ? { versao: item.versao } : {}), ...(item.posicao ? { posicao: item.posicao } : {}) };
     novas++;
     console.log(`ok   ${item.chave}  <-  ${arquivo}  (${f.licenca})`);
   } catch (e) {
