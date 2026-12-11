@@ -117,6 +117,38 @@ const Som = {
       const b = this.ctx.createBuffer(1, 1, 22050), s = this.ctx.createBufferSource();
       s.buffer = b; s.connect(this.ctx.destination); s.start(0);
     } catch (e) { /* sem áudio: segue sem som */ }
+    this.liberarSilencioso();
+  },
+  /* iPhone e iPad no modo silencioso calam todo som feito pelo WebAudio (efeitos e narração gravada), embora a voz
+     do aparelho continue saindo. Dois remédios, sempre dentro de um toque: pedir a categoria "playback" (iOS 16.4+)
+     e manter um <audio> mudo em laço, que leva o som da página para o canal de mídia nos iOS mais antigos. */
+  mudo: null,
+  ehIOS() { return /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); },
+  liberarSilencioso() {
+    try { if (navigator.audioSession && navigator.audioSession.type !== 'playback') navigator.audioSession.type = 'playback'; } catch (e) { }
+    if (!this.ehIOS()) return;
+    try {
+      if (!this.mudo) {
+        const n = 4410, b = new Uint8Array(44 + n), v = new DataView(b.buffer);
+        const t = (o, x) => { for (let i = 0; i < x.length; i++) b[o + i] = x.charCodeAt(i); };
+        t(0, 'RIFF'); v.setUint32(4, 36 + n, true); t(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+        v.setUint32(24, 22050, true); v.setUint32(28, 22050, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true); t(36, 'data'); v.setUint32(40, n, true);
+        b.fill(128, 44);
+        const a = document.createElement('audio');
+        a.setAttribute('playsinline', ''); a.setAttribute('x-webkit-airplay', 'deny'); a.loop = true; a.preload = 'auto';
+        a.src = URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
+        this.mudo = a;
+      }
+      if (this.mudo.paused && !document.hidden) { const p = this.mudo.play(); if (p && p.catch) p.catch(() => { }); }
+    } catch (e) { }
+  },
+  /* A cada toque: se o sistema suspendeu o áudio (troca de app, ligação, tela bloqueada), acorda de novo. */
+  acordar() {
+    try {
+      if (!this.ctx) return this.destravar();
+      if (this.ctx.state !== 'running') this.ctx.resume();
+      this.liberarSilencioso();
+    } catch (e) { }
   },
   nota(f, ini, dur, tipo, vol) {
     const c = this.ctx, t0 = c.currentTime + ini;
@@ -248,7 +280,9 @@ const Gravacoes = {
     try {
       const ctx = Som.ctx;
       if (!ctx) return false;
-      if (ctx.state === 'suspended') await ctx.resume();
+      /* Fora de um toque o iOS pode não acordar o áudio: espera pouco e, se não acordar, a fala sai na voz do aparelho. */
+      if (ctx.state !== 'running') await comPrazo(ctx.resume(), 1200);
+      if (ctx.state !== 'running') return false;
       const bufs = [];
       for (const sg of segs) bufs.push(await this.buffer(this.chave(sg.t, sg.lang)));
       for (const b of bufs) {
@@ -2529,6 +2563,8 @@ const Sessao = {
   iniciar() {
     this.ultimo = Date.now();
     setInterval(() => this.tick(), 5000);
+    ['touchend', 'click', 'keydown'].forEach(ev => document.addEventListener(ev, () => Som.acordar(), { capture: true, passive: true }));
+    document.addEventListener('visibilitychange', () => { try { if (document.hidden && Som.mudo) Som.mudo.pause(); } catch (e) { } });
     document.addEventListener('visibilitychange', () => {
       this.ultimo = Date.now();
       if (document.hidden) { Voz.parar(); salvar(true); }
