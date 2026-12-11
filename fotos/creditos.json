@@ -239,38 +239,42 @@
  "🐄": {
   "arquivo": "f--1f404.webp",
   "titulo": "Vaca",
-  "autor": "User Robert Merkel on en.wikipedia",
+  "autor": "teliocampos",
   "licenca": "Public domain",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Hereford_bull_large.jpg",
-  "original": "Hereford bull large.jpg",
-  "recorte": "quadro"
+  "fonte": "https://commons.wikimedia.org/wiki/File:Meio-sangue.jpg",
+  "original": "Meio-sangue.jpg",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🐮": {
   "arquivo": "f--1f42e.webp",
   "titulo": "Vaca",
-  "autor": "User Robert Merkel on en.wikipedia",
+  "autor": "teliocampos",
   "licenca": "Public domain",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Hereford_bull_large.jpg",
-  "original": "Hereford bull large.jpg",
-  "recorte": "quadro"
+  "fonte": "https://commons.wikimedia.org/wiki/File:Meio-sangue.jpg",
+  "original": "Meio-sangue.jpg",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🐔": {
   "arquivo": "f--1f414.webp",
   "titulo": "Galinha",
-  "autor": "Andrei Niemimäki from Turku, Finland",
-  "licenca": "CC BY-SA 2.0",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
-  "original": "Male and female chicken sitting together.jpg",
-  "recorte": "quadro"
+  "autor": "Jean Louis Venet",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Poule_et_ses_poussins.jpg",
+  "original": "Poule et ses poussins.jpg",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🐓": {
   "arquivo": "f--1f413.webp",
   "titulo": "Galo",
-  "autor": "Andrei Niemimäki from Turku, Finland",
-  "licenca": "CC BY-SA 2.0",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
-  "original": "Male and female chicken sitting together.jpg",
-  "recorte": "quadro"
+  "autor": "Subramanya C K",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Red_jungle_fowl.png",
+  "original": "Red jungle fowl.png",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🐱": {
   "arquivo": "f--1f431.webp",
@@ -293,11 +297,12 @@
  "🐟": {
   "arquivo": "f--1f41f.webp",
   "titulo": "Peixe",
-  "autor": "Niall Crotty",
-  "licenca": "CC BY-SA 2.5",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Fresh_tilapia.jpg",
-  "original": "Fresh tilapia.jpg",
-  "recorte": "quadro"
+  "autor": "Souravgg8",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Katri.jpg",
+  "original": "Katri.jpg",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🐰": {
   "arquivo": "f--1f430.webp",
@@ -311,11 +316,12 @@
  "🐒": {
   "arquivo": "f--1f412.webp",
   "titulo": "Macaco",
-  "autor": "Sapajus_nigritus_6.jpg : Kenny Ross Sapajus_xanthosternos_3.JPG : Miguelrangeljr S._flavius_SP_Zoo_3.jpg : Miguelrangeljr Macaco-prego_Sapajus_libidinosus_2012_",
+  "autor": "Tiago Falótico",
   "licenca": "CC BY-SA 3.0",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Robust_Tufted_Capuchins.jpg",
-  "original": "Robust Tufted Capuchins.jpg",
-  "recorte": "quadro"
+  "fonte": "https://commons.wikimedia.org/wiki/File:Macaco-prego_Sapajus_libidinosus_2012_28146.jpg",
+  "original": "Macaco-prego Sapajus libidinosus 2012 28146.jpg",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🐻": {
   "arquivo": "f--1f43b.webp",
@@ -392,20 +398,22 @@
  "🐷": {
   "arquivo": "f--1f437.webp",
   "titulo": "Porco",
-  "autor": "XAttlexattle",
-  "licenca": "CC BY-SA 4.0",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Suborder_Suina_8_species.jpg",
-  "original": "Suborder Suina 8 species.jpg",
-  "recorte": "quadro"
+  "autor": "Painter of the burial chamber of Sennedjem",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Sennudem_001.jpg",
+  "original": "Maler der Grabkammer des Sennudem 001.jpg",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🐖": {
   "arquivo": "f--1f416.webp",
   "titulo": "Porco",
-  "autor": "XAttlexattle",
-  "licenca": "CC BY-SA 4.0",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Suborder_Suina_8_species.jpg",
-  "original": "Suborder Suina 8 species.jpg",
-  "recorte": "quadro"
+  "autor": "Painter of the burial chamber of Sennedjem",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Sennudem_001.jpg",
+  "original": "Maler der Grabkammer des Sennudem 001.jpg",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🐬": {
   "arquivo": "f--1f42c.webp",
@@ -500,11 +508,12 @@
  "🐡": {
   "arquivo": "f--1f421.webp",
   "titulo": "Baiacu",
-  "autor": "autor não informado",
-  "licenca": "CC BY-SA 3.0",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Fugu_in_Tank.jpg",
-  "original": "Fugu in Tank.jpg",
-  "recorte": "quadro"
+  "autor": "Jenny (JennyHuang) from Taipei",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Canthigaster_valentini_1.jpg",
+  "original": "Canthigaster valentini 1.jpg",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🐺": {
   "arquivo": "f--1f43a.webp",
@@ -527,11 +536,12 @@
  "🦩": {
   "arquivo": "f--1f9a9.webp",
   "titulo": "Flamingo",
-  "autor": "Aaron Logan",
-  "licenca": "CC BY 1.0",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Lightmatter_flamingo2.jpg",
-  "original": "Lightmatter flamingo2.jpg",
-  "recorte": "quadro"
+  "autor": "Elgollimoh",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Flamant_rose_Salines_de_Thyna.jpg",
+  "original": "Flamant rose Salines de Thyna.jpg",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🦢": {
   "arquivo": "f--1f9a2.webp",
@@ -563,11 +573,12 @@
  "🐫": {
   "arquivo": "f--1f42b.webp",
   "titulo": "Camelo",
-  "autor": "Scanned by User:LA2 in October 2005",
-  "licenca": "Public domain",
-  "fonte": "https://commons.wikimedia.org/wiki/File:LA2-NSRW-1-0370.jpg",
-  "original": "LA2-NSRW-1-0370.jpg",
-  "recorte": "quadro"
+  "autor": "J. Patrick Fischer",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2011_Trampeltier_1528.JPG",
+  "original": "2011 Trampeltier 1528.JPG",
+  "recorte": "quadro",
+  "versao": 2
  },
  "🐍": {
   "arquivo": "f--1f40d.webp",
@@ -577,5 +588,85 @@
   "fonte": "https://commons.wikimedia.org/wiki/File:Boaconstrictor.jpg",
   "original": "Boaconstrictor.jpg",
   "recorte": "quadro"
+ },
+ "🦒": {
+  "arquivo": "f--1f992.webp",
+  "titulo": "Girafa",
+  "autor": "Vasco Roxo",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Girafa_de_Angola.JPG",
+  "original": "Girafa de Angola.JPG",
+  "recorte": "quadro",
+  "versao": 2
+ },
+ "🐠": {
+  "arquivo": "f--1f420.webp",
+  "titulo": "Peixe-palhaço",
+  "autor": "Ritiks",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Clown_fish_in_the_Andaman_Coral_Reef.jpg",
+  "original": "Clown fish in the Andaman Coral Reef.jpg",
+  "recorte": "quadro",
+  "versao": 2
+ },
+ "🐢": {
+  "arquivo": "f--1f422.webp",
+  "titulo": "Tartaruga",
+  "autor": "Bjoertvedt",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Geochelone_carbonaria_IMG_4978.jpg",
+  "original": "Geochelone carbonaria IMG 4978.jpg",
+  "recorte": "quadro",
+  "versao": 2
+ },
+ "🦓": {
+  "arquivo": "f--1f993.webp",
+  "titulo": "Zebra",
+  "autor": "Guest9999 ( talk )",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Zebra_standing_alone_crop.jpg",
+  "original": "Zebra standing alone crop.jpg",
+  "recorte": "quadro",
+  "versao": 2
+ },
+ "🐜": {
+  "arquivo": "f--1f41c.webp",
+  "titulo": "Formiga",
+  "autor": "Sarefo",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Atta.cephalotes.gamut.jpg",
+  "original": "Atta.cephalotes.gamut.jpg",
+  "recorte": "quadro",
+  "versao": 2
+ },
+ "🐸": {
+  "arquivo": "f--1f438.webp",
+  "titulo": "Sapo",
+  "autor": "Carl D. Howe",
+  "licenca": "CC BY-SA 2.5",
+  "fonte": "https://commons.wikimedia.org/wiki/File:North-American-bullfrog1.jpg",
+  "original": "North-American-bullfrog1.jpg",
+  "recorte": "quadro",
+  "versao": 2
+ },
+ "🦋": {
+  "arquivo": "f--1f98b.webp",
+  "titulo": "Borboleta",
+  "autor": "Autor: José Reynaldo da Fonseca",
+  "licenca": "CC BY 2.5",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Borboleta_transparente_REFON.JPG",
+  "original": "Borboleta transparente REFON.JPG",
+  "recorte": "quadro",
+  "versao": 2
+ },
+ "🕷️": {
+  "arquivo": "f--1f577fe0f.webp",
+  "titulo": "Aranha",
+  "autor": "Victor Patel",
+  "licenca": "CC BY-SA 2.5",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Nephila-clavipes-1.jpg",
+  "original": "Nephila-clavipes-1.jpg",
+  "recorte": "quadro",
+  "versao": 2
  }
 }
