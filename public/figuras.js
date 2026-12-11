@@ -144,9 +144,30 @@
     const linhas = texto.includes(' do ') ? [texto.split(' do ')[0], 'do ' + texto.split(' do ')[1]] : [texto];
     return linhas.map((l, k) => `<text x="${x}" y="${n1(y + (k - (linhas.length - 1) / 2) * tam * 1.1)}" font-size="${tam}" fill="${cor}" stroke="${contorno}" stroke-width="${n1(tam * .34)}" stroke-linejoin="round" paint-order="stroke" ${TXT}>${l}</text>`).join('');
   };
+  /* Com a foto de satélite (fotos/fontes.json, chave "mapa:mundo", projeção equirretangular) o mapa-múndi fica real:
+     a foto inteira, com o continente pedido aceso e o resto escurecido. Sem a foto, vale o desenho colorido. */
+  let nMapa = 0;
+  const mundoFoto = (f, dest, nomes) => {
+    const G = GK_GEO.eq, destCont = dest && !dest.startsWith('oc-');
+    const aceso = (id) => dest === id || (dest === 'america' && id.startsWith('america'));
+    const id = 'gk-mapa-' + (++nMapa);
+    const img = `<image href="${f.src}" x="0" y="0" width="200" height="100" preserveAspectRatio="none"/>`;
+    let t = `<clipPath id="${id}"><rect x="0" y="0" width="200" height="100" rx="8"/></clipPath><g clip-path="url(#${id})">${img}`;
+    if (destCont) {
+      const d = CONTINENTES.filter(([c]) => aceso(c)).map(([c]) => G.continentes[c]).join('');
+      t += `<rect x="0" y="0" width="200" height="100" fill="#04122B" opacity=".62"/><clipPath id="${id}c"><path d="${d}"/></clipPath><g clip-path="url(#${id}c)">${img}</g>`
+        + `<path d="${d}" fill="#FFE27A" fill-opacity=".12" stroke="#FFD84D" stroke-width="1.1" stroke-linejoin="round"/>`;
+    }
+    OCEANOS.forEach(([o]) => { if (dest === o) { const [x, y] = G.rotulos[o]; t += `<ellipse cx="${x}" cy="${y}" rx="22" ry="10" fill="#fff" opacity=".16"/><ellipse cx="${x}" cy="${y}" rx="22" ry="10" fill="none" stroke="#FFD84D" stroke-width="1.3"/>`; } });
+    if (nomes) CONTINENTES.forEach(([c, cor, nm]) => { const [x, y] = G.rotulos[c]; t += rotulo(x, y, nm, c === 'europa' || c === 'oceania' ? 5.4 : 6, '#fff', '#0B1B36'); });
+    OCEANOS.forEach(([o, nm]) => { if (nomes || dest === o) { const [x, y] = G.rotulos[o]; t += rotulo(x, y, nm, 5, dest === o ? '#FFE27A' : '#CFE6FF', '#0B2A5C'); } });
+    return `<svg viewBox="0 0 200 100" aria-hidden="true" style="height:100%;width:auto;max-width:100%">${t}</g></svg>`;
+  };
   VISUAIS.mundo = (resto) => {
     const [dest, flag] = (resto || '').split(':');
     const nomes = flag === 'n';
+    const fotoMapa = typeof Fotos !== 'undefined' && GK_GEO.eq && Fotos.de('mapa:mundo');
+    if (fotoMapa) return mundoFoto(fotoMapa, dest, nomes);
     const destCont = dest && !dest.startsWith('oc-');
     const aceso = (id) => !destCont || dest === id || (dest === 'america' && id.startsWith('america'));
     let t = '<rect x="0" y="0" width="200" height="124" rx="10" fill="url(#gk-oceano)"/>';
@@ -175,6 +196,33 @@
       t += `<path d="${GK_GEO.regioes[id]}" fill="${c}" stroke="${c}" stroke-width=".9" stroke-linejoin="round"/>`;
     });
     if (nomes) REGIOES.forEach(([id, cor, nm]) => { const [x, y] = GK_GEO.centros[id]; t += rotulo(x, y, nm, nm.length > 8 ? 5 : 6, '#fff', '#1B2A44'); });
+    return `<svg viewBox="-6 -4 108 108" aria-hidden="true" style="height:100%;width:auto;max-width:100%">${t}</svg>`;
+  };
+
+  /* ---------- Mapa político do Brasil (divisas reais dos 26 estados e do DF) ----------
+     estado:        mapa inteiro, com as siglas          estado:SP      São Paulo em destaque
+     estado:SP:n    destaque com a sigla escrita */
+  const UF_REGIAO = { AC: 'norte', AM: 'norte', AP: 'norte', PA: 'norte', RO: 'norte', RR: 'norte', TO: 'norte',
+    AL: 'nordeste', BA: 'nordeste', CE: 'nordeste', MA: 'nordeste', PB: 'nordeste', PE: 'nordeste', PI: 'nordeste', RN: 'nordeste', SE: 'nordeste',
+    DF: 'centro-oeste', GO: 'centro-oeste', MS: 'centro-oeste', MT: 'centro-oeste', ES: 'sudeste', MG: 'sudeste', RJ: 'sudeste', SP: 'sudeste', PR: 'sul', RS: 'sul', SC: 'sul' };
+  const UF_MIUDOS = ['DF', 'SE', 'AL', 'RN', 'PB', 'ES', 'RJ', 'PE', 'SC', 'AP'];
+  VISUAIS.estado = (resto) => {
+    const [uf0, flag] = (resto || '').split(':'), U = (uf0 || '').toUpperCase();
+    const cor = (k) => (REGIOES.find(([r]) => r === UF_REGIAO[k]) || REGIOES[0])[1];
+    const E = GK_GEO.estados || {}, C = GK_GEO.ufCentros || {};
+    let t = '<rect x="-6" y="-4" width="108" height="108" rx="10" fill="#DCEBFA"/>';
+    Object.keys(E).forEach((k) => { t += `<path d="${E[k]}" fill="#1B3A63" opacity=".2" transform="translate(.8 1.2)"/>`; });
+    Object.keys(E).forEach((k) => {
+      const on = !U || U === k;
+      t += `<path d="${E[k]}" fill="${on ? cor(k) : '#EEF1F5'}" stroke="${U && !on ? '#B7C0CD' : '#fff'}" stroke-width=".55" stroke-linejoin="round"/>`;
+    });
+    if (U && E[U]) {
+      t += `<path d="${E[U]}" fill="${cor(U)}" stroke="#16233F" stroke-width="1.1" stroke-linejoin="round"/>`;
+      if (UF_MIUDOS.includes(U) && C[U]) t += `<circle cx="${C[U][0]}" cy="${C[U][1]}" r="7.5" fill="none" stroke="#E5484D" stroke-width="1.4"/>`;
+      if (flag === 'n' && C[U]) t += rotulo(C[U][0], C[U][1] + (UF_MIUDOS.includes(U) ? -11 : 0), U, 6.4, '#fff', '#16233F');
+    } else {
+      Object.keys(C).forEach((k) => { t += rotulo(C[k][0], C[k][1], k, UF_MIUDOS.includes(k) ? 2.5 : 3.6, '#fff', '#16233F'); });
+    }
     return `<svg viewBox="-6 -4 108 108" aria-hidden="true" style="height:100%;width:auto;max-width:100%">${t}</svg>`;
   };
 

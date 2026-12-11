@@ -126,7 +126,7 @@ const Palco = ({ children, cor }: { children: ReactNode; cor: string }) => (
 );
 /** Posição entre dois pontos com saída e chegada suaves. */
 const entre = (frame: number, de: number, ate: number, a: number, b: number) => interpolate(frame, [de, ate], [a, b], { ...clamp, easing: SUAVE });
-const largoDe = (s: Spec) => /^(balanca|mundo|regioes|sistema|escala):/.test(texto(s));
+const largoDe = (s: Spec) => /^(balanca|mundo|regioes|estado|sistema|escala):/.test(texto(s));
 
 /** tocar e sequência: mostra a fila ou o estímulo, "lê" os itens e toca na resposta certa. */
 const Escolha = ({ exemplo, cor }: { exemplo: Exemplo; cor: string }) => {

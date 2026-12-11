@@ -1,4 +1,4 @@
-import { geoOrthographic, geoNaturalEarth1, geoPath, geoArea } from 'd3-geo';
+import { geoOrthographic, geoNaturalEarth1, geoEquirectangular, geoPath, geoArea } from 'd3-geo';
 import { feature, merge } from 'topojson-client';
 import pc from 'polygon-clipping';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -40,10 +40,13 @@ for (const c of ['america-norte', 'america-sul', 'europa', 'africa', 'asia', 'oc
 // Rússia dividida nos Urais (60° L): a parte oeste fica com a Europa, o resto com a Ásia.
 const rus = feature(topo, russia).geometry;
 const caixa = (a, b) => [[[a, -89], [b, -89], [b, 89], [a, 89], [a, -89]]];
-const coords = rus.type === 'Polygon' ? [rus.coordinates] : rus.coordinates;
+// A Rússia cruza o meridiano de 180°: as longitudes negativas (ponta da Chukotka) passam a contar acima de 180,
+// para o contorno ficar contínuo antes dos cortes; a parte além de 180° é desenhada depois na borda esquerda.
+const coords = (rus.type === 'Polygon' ? [rus.coordinates] : rus.coordinates).map((poli) => poli.map((anel) => anel.map(([lo, la]) => [lo < 0 ? lo + 360 : lo, la])));
+const alem180 = (multi) => multi.map((poli) => poli.map((anel) => anel.map(([lo, la]) => [Math.max(-180, lo - 360), la])));
 const plano = (multi) => multi.map((poli) => poli.map((anel) => 'M' + anel.slice(0, -1).map((p) => proj(p).map((v) => v.toFixed(1)).join(',')).join('L') + 'Z').join('')).join('');
 continentes.europa += plano(pc.intersection(coords, [caixa(0, 60)]));
-continentes.asia += plano(pc.intersection(coords, [caixa(60, 180), caixa(-180, -160)]));
+continentes.asia += plano(pc.intersection(coords, [caixa(60, 180)])) + plano(alem180(pc.intersection(coords, [caixa(180, 200)])));
 // a Groenlândia e a Antártida ficam como estão; a Antártida ganha a faixa de baixo do mapa
 
 // ---------- Regiões do Brasil (estados unidos por região, contorno simplificado) ----------
@@ -82,7 +85,7 @@ function simplificar(pts, tol) { // Douglas-Peucker
   return pts.filter((_, k) => keep[k]);
 }
 const ESC = 100 / 639; // cabe em 96 x 100
-const regioes = {}; const centros = {};
+const regioes = {}; const centros = {}; const estados = {}; const ufCentros = {};
 for (const [r, ufs] of Object.entries(REG)) {
   let d = ''; let sx = 0, sy = 0, sa = 0;
   for (const uf of ufs) for (const anel of aneis(brasil.locations.find((l) => l.id === uf).path)) {
@@ -91,7 +94,13 @@ for (const [r, ufs] of Object.entries(REG)) {
     const area = Math.abs(s.reduce((acc, p, i) => acc + p[0] * s[(i + 1) % s.length][1] - s[(i + 1) % s.length][0] * p[1], 0)) / 2;
     if (area < 25) continue;
     sx += area * s.reduce((a, p) => a + p[0], 0) / s.length; sy += area * s.reduce((a, p) => a + p[1], 0) / s.length; sa += area;
-    d += 'M' + s.slice(0, -1).map((p) => `${+(p[0] * ESC).toFixed(1)} ${+(p[1] * ESC).toFixed(1)}`).join('L') + 'Z';
+    const trecho = 'M' + s.slice(0, -1).map((p) => `${+(p[0] * ESC).toFixed(1)} ${+(p[1] * ESC).toFixed(1)}`).join('L') + 'Z';
+    d += trecho;
+    // cada estado também fica guardado sozinho (mapa político e destaque de um estado)
+    const U = uf.toUpperCase();
+    estados[U] = (estados[U] || '') + trecho;
+    const cx = s.reduce((a, p) => a + p[0], 0) / s.length * ESC, cy = s.reduce((a, p) => a + p[1], 0) / s.length * ESC;
+    if (!ufCentros[U] || area > ufCentros[U][2]) ufCentros[U] = [+cx.toFixed(1), +cy.toFixed(1), area];
   }
   regioes[r] = d; centros[r] = [+(sx / sa * ESC).toFixed(1), +(sy / sa * ESC).toFixed(1)];
 }
@@ -113,7 +122,23 @@ for (const k of Object.keys(continentes)) continentes[k] = enxugar(continentes[k
 const R = (lon, lat) => proj([lon, lat]).map((v) => +v.toFixed(1));
 const rotulos = { 'america-norte': R(-102, 46), 'america-sul': R(-59, -12), europa: R(24, 52), africa: R(20, 6), asia: R(92, 44), oceania: R(134, -25), antartida: R(30, -79),
   'oc-pacifico': R(-140, -8), 'oc-atlantico': R(-30, 14), 'oc-indico': R(78, -28), 'oc-artico': R(-170, 76), 'oc-antartico': R(-110, -60) };
-const saida = { rotulos, terra: terraE, continentes, regioes, centros };
+for (const k of Object.keys(ufCentros)) ufCentros[k] = ufCentros[k].slice(0, 2);
+// ---------- Mundo em projeção equirretangular (200 x 100), para sobrepor à foto de satélite ----------
+const projEq = geoEquirectangular().scale(100 / Math.PI).translate([100, 50]).precision(0.3);
+const caminhoEq = geoPath(projEq).digits(1);
+const planoEq = (multi) => multi.map((poli) => poli.map((anel) => 'M' + anel.slice(0, -1).map((p) => projEq(p).map((v) => v.toFixed(1)).join(',')).join('L') + 'Z').join('')).join('');
+const contEq = {};
+for (const c of ['america-norte', 'america-sul', 'europa', 'africa', 'asia', 'oceania', 'antartida']) {
+  const gs = geos.filter((g) => grupo(g) === c && g !== russia);
+  contEq[c] = arred(caminhoEq(merge(topo, gs)) || '');
+}
+contEq.europa += planoEq(pc.intersection(coords, [caixa(0, 60)]));
+contEq.asia += planoEq(pc.intersection(coords, [caixa(60, 180)])) + planoEq(alem180(pc.intersection(coords, [caixa(180, 200)])));
+for (const k of Object.keys(contEq)) contEq[k] = enxugar(contEq[k], 0.2, 0.3);
+const RE = (lon, lat) => projEq([lon, lat]).map((v) => +v.toFixed(1));
+const rotEq = { 'america-norte': RE(-102, 46), 'america-sul': RE(-59, -12), europa: RE(20, 50), africa: RE(20, 6), asia: RE(92, 44), oceania: RE(134, -25), antartida: RE(30, -80),
+  'oc-pacifico': RE(-140, -8), 'oc-atlantico': RE(-32, 14), 'oc-indico': RE(78, -28), 'oc-artico': RE(-150, 80), 'oc-antartico': RE(-110, -62), brasil: RE(-52, -11) };
+const saida = { rotulos, terra: terraE, continentes, regioes, centros, estados, ufCentros, eq: { continentes: contEq, rotulos: rotEq } };
 writeFileSync('geo.json', JSON.stringify(saida));
 console.log('sem continente:', semCont);
 console.log('terra', terraE.length, Object.fromEntries(Object.entries(continentes).map(([k, v]) => [k, v.length])), Object.fromEntries(Object.entries(regioes).map(([k, v]) => [k, v.length])), centros);

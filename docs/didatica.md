@@ -1,4 +1,4 @@
-# Critérios didáticos do GutKids
+# Critérios didáticos do Aprender brincando
 
 Atualizado em 07/12/2026. Este documento registra os critérios usados na versão 2 e o que ainda não foi revisado. Nenhuma atividade passou por pedagogo; o campo `revisar` de cada atividade diz o que falta validar.
 
@@ -36,7 +36,7 @@ O que foi feito nesta versão:
 
 - Aulinha da mecânica: na primeira vez que a criança encontra cada um dos dez jeitos de jogar (tocar, sequência, arrastar, ligar, memória, programar, contar, montar, traçar e sudoku), o Léo demonstra. Na área dos responsáveis dá para desligar as aulinhas ou mostrar todas de novo.
 - Mapas reais em O mundo e O Brasil, no lugar dos cartões esquemáticos, e planetas refeitos em Astronomia.
-- Conferência automática: 270 atividades e 950 rodadas abrem sem erro; todas as rodadas têm retorno específico, salvo 9; nenhuma instrução para 4–5 anos passa de 110 caracteres; 3 atividades de tocar ou sequência têm menos de 3 rodadas (1 em Astronomia, 2 em O Brasil).
+- Conferência automática: 216 atividades e 797 rodadas abrem sem erro; todas as rodadas têm retorno específico, salvo 9; nenhuma instrução para 4–5 anos passa de 110 caracteres; 3 atividades de tocar ou sequência têm menos de 3 rodadas (1 em Astronomia, 2 em O Brasil).
 
 Leitura rodada a rodada (07/12/2026). As 833 rodadas desses oito módulos foram lidas uma a uma, conferindo resposta marcada, fato, grafia, divisão silábica, rima e clareza da instrução. Contas, contagens, índices de resposta e palavras montadas também foram conferidos por programa, sem nenhuma divergência. Os caminhos de programar foram conferidos à mão. Correções feitas:
 
@@ -56,3 +56,9 @@ Ponto de atenção com as fotos: algumas pistas falam da cor do planeta ("azul-e
 ## Pendências
 
 67 atividades têm nota em `revisar`: as 25 novas de Lógica (por serem novas), convenções de continentes e oceanos, fases da Lua vistas do Hemisfério Sul, divisão silábica com ditongo crescente, pronúncia de sílabas e do inglês, e associações animal–bioma. As notas sobre mapas esquemáticos foram retiradas, porque os mapas agora são reais; o mapa do Brasil usa contornos de `@svg-maps/brazil`, não a malha oficial do IBGE.
+
+## Curadoria de dezembro de 2026
+
+A pedido do responsável, cada módulo passou a ter no máximo 8 atividades por faixa de idade (216 no total, antes 270). Saíram as atividades mais fracas ou repetidas, as de traçar e de caminho fora do tema do módulo e as memórias de pouca substância. Entraram: conta de mais e conta de menos para 4 e 5 anos; leitura de sílabas, de palavras curtas e de frases na Alfabetização; compreensão oral de historinhas em Português; o mapa do Brasil e o Brasil no mundo para os pequenos; e o reconhecimento de estados no mapa político para 6 a 8 anos. As atividades novas levam a marca "rever com pedagogo".
+
+As demonstrações antes de cada jogo passaram a usar as figuras da própria atividade, uma vez por tipo de jogo em cada módulo. Animais, fases da Lua e o mapa-múndi usam fotos reais quando a foto existe em `fotos/`.

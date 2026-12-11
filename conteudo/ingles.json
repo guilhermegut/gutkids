@@ -11,10 +11,82 @@
   "dica": "{Red} é vermelho, {blue} é azul, {yellow} é amarelo e {green} é verde.",
   "revisar": "Inglês americano (voz en-US) e vocabulário de uso comum; confirmar a variante e a pronúncia com o professor de inglês.",
   "rodadas": [
-   {"fala": "Toque na cor {red}.", "opcoes": [{"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "forma:circulo:azul", "nome": "blue"}, {"v": "forma:circulo:amarelo", "nome": "yellow"}], "certa": 0, "reforco": "Isso! {Red} é vermelho!"},
-   {"fala": "Toque na cor {blue}.", "opcoes": [{"v": "forma:circulo:azul", "nome": "blue"}, {"v": "forma:circulo:verde", "nome": "green"}, {"v": "forma:circulo:vermelho", "nome": "red"}], "certa": 0, "reforco": "Isso! {Blue} é azul!"},
-   {"fala": "Toque na cor {yellow}.", "opcoes": [{"v": "forma:circulo:amarelo", "nome": "yellow"}, {"v": "forma:circulo:roxo", "nome": "purple"}, {"v": "forma:circulo:azul", "nome": "blue"}], "certa": 0, "reforco": "Isso! {Yellow} é amarelo!"},
-   {"fala": "Toque na cor {green}.", "opcoes": [{"v": "forma:circulo:verde", "nome": "green"}, {"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "forma:circulo:amarelo", "nome": "yellow"}], "certa": 0, "reforco": "Isso! {Green} é verde!"}
+   {
+    "fala": "Toque na cor {red}.",
+    "opcoes": [
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     {
+      "v": "forma:circulo:azul",
+      "nome": "blue"
+     },
+     {
+      "v": "forma:circulo:amarelo",
+      "nome": "yellow"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Red} é vermelho!"
+   },
+   {
+    "fala": "Toque na cor {blue}.",
+    "opcoes": [
+     {
+      "v": "forma:circulo:azul",
+      "nome": "blue"
+     },
+     {
+      "v": "forma:circulo:verde",
+      "nome": "green"
+     },
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Blue} é azul!"
+   },
+   {
+    "fala": "Toque na cor {yellow}.",
+    "opcoes": [
+     {
+      "v": "forma:circulo:amarelo",
+      "nome": "yellow"
+     },
+     {
+      "v": "forma:circulo:roxo",
+      "nome": "purple"
+     },
+     {
+      "v": "forma:circulo:azul",
+      "nome": "blue"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Yellow} é amarelo!"
+   },
+   {
+    "fala": "Toque na cor {green}.",
+    "opcoes": [
+     {
+      "v": "forma:circulo:verde",
+      "nome": "green"
+     },
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     {
+      "v": "forma:circulo:amarelo",
+      "nome": "yellow"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Green} é verde!"
+   }
   ]
  },
  {
@@ -29,11 +101,101 @@
   "dica": "Toque em cada animal para ouvir o nome em inglês.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Toque no {cat}.", "opcoes": [{"v": "emoji:🐱", "nome": "cat"}, {"v": "emoji:🐶", "nome": "dog"}, {"v": "emoji:🐟", "nome": "fish"}], "certa": 0, "reforco": "Isso! {Cat} é gato!"},
-   {"fala": "Toque no {dog}.", "opcoes": [{"v": "emoji:🐶", "nome": "dog"}, {"v": "emoji:🐦", "nome": "bird"}, {"v": "emoji:🐱", "nome": "cat"}], "certa": 0, "reforco": "Isso! {Dog} é cachorro!"},
-   {"fala": "Toque no {bird}.", "opcoes": [{"v": "emoji:🐦", "nome": "bird"}, {"v": "emoji:🐟", "nome": "fish"}, {"v": "emoji:🐶", "nome": "dog"}], "certa": 0, "reforco": "Isso! {Bird} é passarinho!"},
-   {"fala": "Toque no {fish}.", "opcoes": [{"v": "emoji:🐟", "nome": "fish"}, {"v": "emoji:🐱", "nome": "cat"}, {"v": "emoji:🐦", "nome": "bird"}], "certa": 0, "reforco": "Isso! {Fish} é peixe!"},
-   {"fala": "Toque no {duck}.", "opcoes": [{"v": "emoji:🦆", "nome": "duck"}, {"v": "emoji:🐶", "nome": "dog"}, {"v": "emoji:🐟", "nome": "fish"}], "certa": 0, "reforco": "Isso! {Duck} é pato!"}
+   {
+    "fala": "Toque no {cat}.",
+    "opcoes": [
+     {
+      "v": "emoji:🐱",
+      "nome": "cat"
+     },
+     {
+      "v": "emoji:🐶",
+      "nome": "dog"
+     },
+     {
+      "v": "emoji:🐟",
+      "nome": "fish"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Cat} é gato!"
+   },
+   {
+    "fala": "Toque no {dog}.",
+    "opcoes": [
+     {
+      "v": "emoji:🐶",
+      "nome": "dog"
+     },
+     {
+      "v": "emoji:🐦",
+      "nome": "bird"
+     },
+     {
+      "v": "emoji:🐱",
+      "nome": "cat"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Dog} é cachorro!"
+   },
+   {
+    "fala": "Toque no {bird}.",
+    "opcoes": [
+     {
+      "v": "emoji:🐦",
+      "nome": "bird"
+     },
+     {
+      "v": "emoji:🐟",
+      "nome": "fish"
+     },
+     {
+      "v": "emoji:🐶",
+      "nome": "dog"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Bird} é passarinho!"
+   },
+   {
+    "fala": "Toque no {fish}.",
+    "opcoes": [
+     {
+      "v": "emoji:🐟",
+      "nome": "fish"
+     },
+     {
+      "v": "emoji:🐱",
+      "nome": "cat"
+     },
+     {
+      "v": "emoji:🐦",
+      "nome": "bird"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Fish} é peixe!"
+   },
+   {
+    "fala": "Toque no {duck}.",
+    "opcoes": [
+     {
+      "v": "emoji:🦆",
+      "nome": "duck"
+     },
+     {
+      "v": "emoji:🐶",
+      "nome": "dog"
+     },
+     {
+      "v": "emoji:🐟",
+      "nome": "fish"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Duck} é pato!"
+   }
   ]
  },
  {
@@ -48,10 +210,74 @@
   "dica": "Toque em uma figura de cada vez e escute: {one, two, three}.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Toque em cada {apple} para contar em inglês.", "grupos": [{"v": "emoji:🍎", "nome": "apples", "n": 3}], "opcoes": [2, 3, 4], "certa": 3, "reforco": "Isso! {Three apples}!"},
-   {"fala": "Agora conte os balões: {balloons}!", "grupos": [{"v": "emoji:🎈", "nome": "balloons", "n": 5}], "opcoes": [4, 5, 6], "certa": 5, "reforco": "Isso! {Five balloons}!"},
-   {"fala": "Conte as estrelas: {stars}!", "grupos": [{"v": "emoji:⭐", "nome": "stars", "n": 7}], "opcoes": [6, 7, 8], "certa": 7, "reforco": "Isso! {Seven stars}!"},
-   {"fala": "Conte os peixes: {fish}!", "grupos": [{"v": "emoji:🐟", "nome": "fish", "n": 10}], "opcoes": [8, 9, 10], "certa": 10, "reforco": "Isso! {Ten fish}!"}
+   {
+    "fala": "Toque em cada {apple} para contar em inglês.",
+    "grupos": [
+     {
+      "v": "emoji:🍎",
+      "nome": "apples",
+      "n": 3
+     }
+    ],
+    "opcoes": [
+     2,
+     3,
+     4
+    ],
+    "certa": 3,
+    "reforco": "Isso! {Three apples}!"
+   },
+   {
+    "fala": "Agora conte os balões: {balloons}!",
+    "grupos": [
+     {
+      "v": "emoji:🎈",
+      "nome": "balloons",
+      "n": 5
+     }
+    ],
+    "opcoes": [
+     4,
+     5,
+     6
+    ],
+    "certa": 5,
+    "reforco": "Isso! {Five balloons}!"
+   },
+   {
+    "fala": "Conte as estrelas: {stars}!",
+    "grupos": [
+     {
+      "v": "emoji:⭐",
+      "nome": "stars",
+      "n": 7
+     }
+    ],
+    "opcoes": [
+     6,
+     7,
+     8
+    ],
+    "certa": 7,
+    "reforco": "Isso! {Seven stars}!"
+   },
+   {
+    "fala": "Conte os peixes: {fish}!",
+    "grupos": [
+     {
+      "v": "emoji:🐟",
+      "nome": "fish",
+      "n": 10
+     }
+    ],
+    "opcoes": [
+     8,
+     9,
+     10
+    ],
+    "certa": 10,
+    "reforco": "Isso! {Ten fish}!"
+   }
   ]
  },
  {
@@ -66,8 +292,76 @@
   "dica": "Olhe a cor de cada coisa com calma.",
   "revisar": "",
   "rodadas": [
-   {"pares": [[{"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "emoji:🍎", "nome": "apple"}], [{"v": "forma:circulo:amarelo", "nome": "yellow"}, {"v": "emoji:🍌", "nome": "banana"}], [{"v": "forma:circulo:verde", "nome": "green"}, {"v": "emoji:🐸", "nome": "frog"}]], "reforco": "Muito bem! {Red apple, yellow banana, green frog}!"},
-   {"pares": [[{"v": "forma:circulo:laranja", "nome": "orange"}, {"v": "emoji:🥕", "nome": "carrot"}], [{"v": "forma:circulo:azul", "nome": "blue"}, {"v": "emoji:🐳", "nome": "whale"}], [{"v": "forma:circulo:rosa", "nome": "pink"}, {"v": "emoji:🐷", "nome": "pig"}]], "reforco": "Muito bem! {Orange carrot, blue whale, pink pig}!"}
+   {
+    "pares": [
+     [
+      {
+       "v": "forma:circulo:vermelho",
+       "nome": "red"
+      },
+      {
+       "v": "emoji:🍎",
+       "nome": "apple"
+      }
+     ],
+     [
+      {
+       "v": "forma:circulo:amarelo",
+       "nome": "yellow"
+      },
+      {
+       "v": "emoji:🍌",
+       "nome": "banana"
+      }
+     ],
+     [
+      {
+       "v": "forma:circulo:verde",
+       "nome": "green"
+      },
+      {
+       "v": "emoji:🐸",
+       "nome": "frog"
+      }
+     ]
+    ],
+    "reforco": "Muito bem! {Red apple, yellow banana, green frog}!"
+   },
+   {
+    "pares": [
+     [
+      {
+       "v": "forma:circulo:laranja",
+       "nome": "orange"
+      },
+      {
+       "v": "emoji:🥕",
+       "nome": "carrot"
+      }
+     ],
+     [
+      {
+       "v": "forma:circulo:azul",
+       "nome": "blue"
+      },
+      {
+       "v": "emoji:🐳",
+       "nome": "whale"
+      }
+     ],
+     [
+      {
+       "v": "forma:circulo:rosa",
+       "nome": "pink"
+      },
+      {
+       "v": "emoji:🐷",
+       "nome": "pig"
+      }
+     ]
+    ],
+    "reforco": "Muito bem! {Orange carrot, blue whale, pink pig}!"
+   }
   ]
  },
  {
@@ -82,8 +376,76 @@
   "dica": "Lembre onde você viu cada animal.",
   "revisar": "",
   "rodadas": [
-   {"pares": [[{"v": "emoji:🐱", "nome": "cat"}, {"v": "emoji:🐱", "nome": "cat"}], [{"v": "emoji:🐶", "nome": "dog"}, {"v": "emoji:🐶", "nome": "dog"}], [{"v": "emoji:🐦", "nome": "bird"}, {"v": "emoji:🐦", "nome": "bird"}]], "reforco": "Você achou todos! {Cat, dog, bird}!"},
-   {"pares": [[{"v": "emoji:🐷", "nome": "pig"}, {"v": "emoji:🐷", "nome": "pig"}], [{"v": "emoji:🐮", "nome": "cow"}, {"v": "emoji:🐮", "nome": "cow"}], [{"v": "emoji:🐴", "nome": "horse"}, {"v": "emoji:🐴", "nome": "horse"}]], "reforco": "Você achou todos! {Pig, cow, horse}!"}
+   {
+    "pares": [
+     [
+      {
+       "v": "emoji:🐱",
+       "nome": "cat"
+      },
+      {
+       "v": "emoji:🐱",
+       "nome": "cat"
+      }
+     ],
+     [
+      {
+       "v": "emoji:🐶",
+       "nome": "dog"
+      },
+      {
+       "v": "emoji:🐶",
+       "nome": "dog"
+      }
+     ],
+     [
+      {
+       "v": "emoji:🐦",
+       "nome": "bird"
+      },
+      {
+       "v": "emoji:🐦",
+       "nome": "bird"
+      }
+     ]
+    ],
+    "reforco": "Você achou todos! {Cat, dog, bird}!"
+   },
+   {
+    "pares": [
+     [
+      {
+       "v": "emoji:🐷",
+       "nome": "pig"
+      },
+      {
+       "v": "emoji:🐷",
+       "nome": "pig"
+      }
+     ],
+     [
+      {
+       "v": "emoji:🐮",
+       "nome": "cow"
+      },
+      {
+       "v": "emoji:🐮",
+       "nome": "cow"
+      }
+     ],
+     [
+      {
+       "v": "emoji:🐴",
+       "nome": "horse"
+      },
+      {
+       "v": "emoji:🐴",
+       "nome": "horse"
+      }
+     ]
+    ],
+    "reforco": "Você achou todos! {Pig, cow, horse}!"
+   }
   ]
  },
  {
@@ -98,9 +460,63 @@
   "dica": "{Hello} é oi. {Good morning} é bom dia. {Good night} é boa noite.",
   "revisar": "",
   "rodadas": [
-   {"fala": "{Hello!} quer dizer oi. Toque na mão dando oi.", "opcoes": [{"v": "emoji:👋", "nome": "hello"}, {"v": "emoji:🌙", "nome": "moon"}, {"v": "emoji:🍎", "nome": "apple"}], "certa": 0, "reforco": "Isso! {Hello!}"},
-   {"fala": "{Good morning!} quer dizer bom dia. Toque no sol nascendo.", "opcoes": [{"v": "emoji:🌅", "nome": "sunrise"}, {"v": "emoji:🌙", "nome": "moon"}, {"v": "emoji:🐶", "nome": "dog"}], "certa": 0, "reforco": "Isso! {Good morning!}"},
-   {"fala": "{Good night!} quer dizer boa noite. Toque na lua.", "opcoes": [{"v": "emoji:🌙", "nome": "moon"}, {"v": "emoji:🌅", "nome": "sunrise"}, {"v": "emoji:🍌", "nome": "banana"}], "certa": 0, "reforco": "Isso! {Good night!}"}
+   {
+    "fala": "{Hello!} quer dizer oi. Toque na mão dando oi.",
+    "opcoes": [
+     {
+      "v": "emoji:👋",
+      "nome": "hello"
+     },
+     {
+      "v": "emoji:🌙",
+      "nome": "moon"
+     },
+     {
+      "v": "emoji:🍎",
+      "nome": "apple"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Hello!}"
+   },
+   {
+    "fala": "{Good morning!} quer dizer bom dia. Toque no sol nascendo.",
+    "opcoes": [
+     {
+      "v": "emoji:🌅",
+      "nome": "sunrise"
+     },
+     {
+      "v": "emoji:🌙",
+      "nome": "moon"
+     },
+     {
+      "v": "emoji:🐶",
+      "nome": "dog"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Good morning!}"
+   },
+   {
+    "fala": "{Good night!} quer dizer boa noite. Toque na lua.",
+    "opcoes": [
+     {
+      "v": "emoji:🌙",
+      "nome": "moon"
+     },
+     {
+      "v": "emoji:🌅",
+      "nome": "sunrise"
+     },
+     {
+      "v": "emoji:🍌",
+      "nome": "banana"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Good night!}"
+   }
   ]
  },
  {
@@ -115,9 +531,124 @@
   "dica": "As cores se repetem sempre na mesma ordem.",
   "revisar": "",
   "rodadas": [
-   {"fala": "{Red, blue, red, blue}... e agora?", "itens": [{"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "forma:circulo:azul", "nome": "blue"}, {"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "forma:circulo:azul", "nome": "blue"}, "?"], "opcoes": [{"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "forma:circulo:azul", "nome": "blue"}, {"v": "forma:circulo:amarelo", "nome": "yellow"}], "certa": 0, "reforco": "Isso! {Red}!"},
-   {"fala": "{Yellow, green, yellow, green}... e agora?", "itens": [{"v": "forma:circulo:amarelo", "nome": "yellow"}, {"v": "forma:circulo:verde", "nome": "green"}, {"v": "forma:circulo:amarelo", "nome": "yellow"}, {"v": "forma:circulo:verde", "nome": "green"}, "?"], "opcoes": [{"v": "forma:circulo:amarelo", "nome": "yellow"}, {"v": "forma:circulo:verde", "nome": "green"}, {"v": "forma:circulo:vermelho", "nome": "red"}], "certa": 0, "reforco": "Isso! {Yellow}!"},
-   {"fala": "{Red, red, blue, red, red}... e agora?", "itens": [{"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "forma:circulo:azul", "nome": "blue"}, {"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "forma:circulo:vermelho", "nome": "red"}, "?"], "opcoes": [{"v": "forma:circulo:azul", "nome": "blue"}, {"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "forma:circulo:verde", "nome": "green"}], "certa": 0, "reforco": "Isso! {Blue}!"}
+   {
+    "fala": "{Red, blue, red, blue}... e agora?",
+    "itens": [
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     {
+      "v": "forma:circulo:azul",
+      "nome": "blue"
+     },
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     {
+      "v": "forma:circulo:azul",
+      "nome": "blue"
+     },
+     "?"
+    ],
+    "opcoes": [
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     {
+      "v": "forma:circulo:azul",
+      "nome": "blue"
+     },
+     {
+      "v": "forma:circulo:amarelo",
+      "nome": "yellow"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Red}!"
+   },
+   {
+    "fala": "{Yellow, green, yellow, green}... e agora?",
+    "itens": [
+     {
+      "v": "forma:circulo:amarelo",
+      "nome": "yellow"
+     },
+     {
+      "v": "forma:circulo:verde",
+      "nome": "green"
+     },
+     {
+      "v": "forma:circulo:amarelo",
+      "nome": "yellow"
+     },
+     {
+      "v": "forma:circulo:verde",
+      "nome": "green"
+     },
+     "?"
+    ],
+    "opcoes": [
+     {
+      "v": "forma:circulo:amarelo",
+      "nome": "yellow"
+     },
+     {
+      "v": "forma:circulo:verde",
+      "nome": "green"
+     },
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Yellow}!"
+   },
+   {
+    "fala": "{Red, red, blue, red, red}... e agora?",
+    "itens": [
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     {
+      "v": "forma:circulo:azul",
+      "nome": "blue"
+     },
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     "?"
+    ],
+    "opcoes": [
+     {
+      "v": "forma:circulo:azul",
+      "nome": "blue"
+     },
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     {
+      "v": "forma:circulo:verde",
+      "nome": "green"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Blue}!"
+   }
   ]
  },
  {
@@ -132,42 +663,96 @@
   "dica": "{Red} é vermelho. {Yellow} é amarelo. {Green} é verde. {Blue} é azul.",
   "revisar": "",
   "rodadas": [
-   {"grupos": [{"v": "forma:circulo:vermelho", "nome": "red"}, {"v": "forma:circulo:amarelo", "nome": "yellow"}], "itens": [{"v": "emoji:🍎", "nome": "apple", "g": 0}, {"v": "emoji:🍓", "nome": "strawberry", "g": 0}, {"v": "emoji:🍒", "nome": "cherries", "g": 0}, {"v": "emoji:🍌", "nome": "banana", "g": 1}, {"v": "emoji:🌻", "nome": "sunflower", "g": 1}, {"v": "emoji:🐥", "nome": "chick", "g": 1}], "reforco": "Muito bem! {Red} e {yellow}!"},
-   {"grupos": [{"v": "forma:circulo:verde", "nome": "green"}, {"v": "forma:circulo:azul", "nome": "blue"}], "itens": [{"v": "emoji:🐸", "nome": "frog", "g": 0}, {"v": "emoji:🥦", "nome": "broccoli", "g": 0}, {"v": "emoji:🍀", "nome": "clover", "g": 0}, {"v": "emoji:🐳", "nome": "whale", "g": 1}, {"v": "emoji:💧", "nome": "water drop", "g": 1}, {"v": "emoji:🫐", "nome": "blueberries", "g": 1}], "reforco": "Muito bem! {Green} e {blue}!"}
-  ]
- },
- {
-  "id": "ing-45-09",
-  "categoria": "ingles",
-  "perfil": "4-5",
-  "mecanica": "programar",
-  "titulo": "Dog and bone",
-  "figura": "emoji:🦴",
-  "figuraNome": "do osso",
-  "instrucao": "Toque nas setas para levar o cachorro até o osso. Depois toque no botão verde.",
-  "dica": "Escolha uma seta de cada vez e veja para onde o cachorro vai.",
-  "revisar": "",
-  "rodadas": [
-   {"fala": "Leve o {dog} até o {bone}. Toque nas setas e depois no botão verde.", "grade": [3, 3], "inicio": [0, 0], "objetivo": [2, 0], "personagem": {"v": "emoji:🐶", "nome": "dog"}, "alvo": {"v": "emoji:🦴", "nome": "bone"}, "max": 3, "reforco": "Isso! {Good dog!}"},
-   {"fala": "Agora o {bone} está lá em cima. Mostre o caminho.", "grade": [3, 3], "inicio": [0, 2], "objetivo": [1, 0], "personagem": {"v": "emoji:🐶", "nome": "dog"}, "alvo": {"v": "emoji:🦴", "nome": "bone"}, "max": 3, "reforco": "Isso! {Good job!}"},
-   {"fala": "Cuidado com a pedra! Leve o {dog} até o {bone}.", "grade": [3, 3], "inicio": [2, 2], "objetivo": [0, 1], "obstaculos": [[1, 1]], "personagem": {"v": "emoji:🐶", "nome": "dog"}, "alvo": {"v": "emoji:🦴", "nome": "bone"}, "obstaculo": {"v": "emoji:🪨", "nome": "rock"}, "max": 3, "reforco": "Isso! {Great!}"}
-  ]
- },
- {
-  "id": "ing-45-10",
-  "categoria": "ingles",
-  "perfil": "4-5",
-  "mecanica": "tracar",
-  "titulo": "Numbers",
-  "figura": "emoji:1️⃣",
-  "figuraNome": "do número um",
-  "instrucao": "Trace o número com o dedo e escute como se fala em inglês.",
-  "dica": "Coloque o dedo na bolinha verde e vá devagar pelo caminho de pontinhos.",
-  "revisar": "Ordem e sentido dos traços dos números seguem um modelo comum de letra bastão; validar com a proposta da escola.",
-  "rodadas": [
-   {"fala": "Trace o número um. Em inglês: {one}!", "forma": "1", "imagem": {"v": "grupo:🍎:1", "nome": "one"}, "palavra": "one", "reforco": "Isso! {One}!"},
-   {"fala": "Trace o número dois. Em inglês: {two}!", "forma": "2", "imagem": {"v": "grupo:🍎:2", "nome": "two"}, "palavra": "two", "reforco": "Isso! {Two}!"},
-   {"fala": "Trace o número três. Em inglês: {three}!", "forma": "3", "imagem": {"v": "grupo:🍎:3", "nome": "three"}, "palavra": "three", "reforco": "Isso! {Three}!"}
+   {
+    "grupos": [
+     {
+      "v": "forma:circulo:vermelho",
+      "nome": "red"
+     },
+     {
+      "v": "forma:circulo:amarelo",
+      "nome": "yellow"
+     }
+    ],
+    "itens": [
+     {
+      "v": "emoji:🍎",
+      "nome": "apple",
+      "g": 0
+     },
+     {
+      "v": "emoji:🍓",
+      "nome": "strawberry",
+      "g": 0
+     },
+     {
+      "v": "emoji:🍒",
+      "nome": "cherries",
+      "g": 0
+     },
+     {
+      "v": "emoji:🍌",
+      "nome": "banana",
+      "g": 1
+     },
+     {
+      "v": "emoji:🌻",
+      "nome": "sunflower",
+      "g": 1
+     },
+     {
+      "v": "emoji:🐥",
+      "nome": "chick",
+      "g": 1
+     }
+    ],
+    "reforco": "Muito bem! {Red} e {yellow}!"
+   },
+   {
+    "grupos": [
+     {
+      "v": "forma:circulo:verde",
+      "nome": "green"
+     },
+     {
+      "v": "forma:circulo:azul",
+      "nome": "blue"
+     }
+    ],
+    "itens": [
+     {
+      "v": "emoji:🐸",
+      "nome": "frog",
+      "g": 0
+     },
+     {
+      "v": "emoji:🥦",
+      "nome": "broccoli",
+      "g": 0
+     },
+     {
+      "v": "emoji:🍀",
+      "nome": "clover",
+      "g": 0
+     },
+     {
+      "v": "emoji:🐳",
+      "nome": "whale",
+      "g": 1
+     },
+     {
+      "v": "emoji:💧",
+      "nome": "water drop",
+      "g": 1
+     },
+     {
+      "v": "emoji:🫐",
+      "nome": "blueberries",
+      "g": 1
+     }
+    ],
+    "reforco": "Muito bem! {Green} e {blue}!"
+   }
   ]
  },
  {
@@ -182,11 +767,101 @@
   "dica": "Toque nas frutas para ouvir os nomes em inglês.",
   "revisar": "Inglês americano (voz en-US) e vocabulário de uso comum; confirmar a variante e a pronúncia com o professor de inglês.",
   "rodadas": [
-   {"fala": "Toque em {banana}.", "opcoes": [{"v": "emoji:🍌", "nome": "banana"}, {"v": "emoji:🍎", "nome": "apple"}, {"v": "emoji:🍇", "nome": "grapes"}], "certa": 0, "reforco": "Isso! {Banana}!"},
-   {"fala": "Toque em {apple}.", "opcoes": [{"v": "emoji:🍎", "nome": "apple"}, {"v": "emoji:🍓", "nome": "strawberry"}, {"v": "emoji:🍉", "nome": "watermelon"}], "certa": 0, "reforco": "Isso! {Apple} é maçã!"},
-   {"fala": "Toque em {grapes}.", "opcoes": [{"v": "emoji:🍇", "nome": "grapes"}, {"v": "emoji:🍓", "nome": "strawberry"}, {"v": "emoji:🍉", "nome": "watermelon"}], "certa": 0, "reforco": "Isso! {Grapes} são uvas!"},
-   {"fala": "Toque em {strawberry}.", "opcoes": [{"v": "emoji:🍓", "nome": "strawberry"}, {"v": "emoji:🍌", "nome": "banana"}, {"v": "emoji:🍇", "nome": "grapes"}], "certa": 0, "reforco": "Isso! {Strawberry} é morango!"},
-   {"fala": "Toque em {watermelon}.", "opcoes": [{"v": "emoji:🍉", "nome": "watermelon"}, {"v": "emoji:🍎", "nome": "apple"}, {"v": "emoji:🍓", "nome": "strawberry"}], "certa": 0, "reforco": "Isso! {Watermelon} é melancia!"}
+   {
+    "fala": "Toque em {banana}.",
+    "opcoes": [
+     {
+      "v": "emoji:🍌",
+      "nome": "banana"
+     },
+     {
+      "v": "emoji:🍎",
+      "nome": "apple"
+     },
+     {
+      "v": "emoji:🍇",
+      "nome": "grapes"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Banana}!"
+   },
+   {
+    "fala": "Toque em {apple}.",
+    "opcoes": [
+     {
+      "v": "emoji:🍎",
+      "nome": "apple"
+     },
+     {
+      "v": "emoji:🍓",
+      "nome": "strawberry"
+     },
+     {
+      "v": "emoji:🍉",
+      "nome": "watermelon"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Apple} é maçã!"
+   },
+   {
+    "fala": "Toque em {grapes}.",
+    "opcoes": [
+     {
+      "v": "emoji:🍇",
+      "nome": "grapes"
+     },
+     {
+      "v": "emoji:🍓",
+      "nome": "strawberry"
+     },
+     {
+      "v": "emoji:🍉",
+      "nome": "watermelon"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Grapes} são uvas!"
+   },
+   {
+    "fala": "Toque em {strawberry}.",
+    "opcoes": [
+     {
+      "v": "emoji:🍓",
+      "nome": "strawberry"
+     },
+     {
+      "v": "emoji:🍌",
+      "nome": "banana"
+     },
+     {
+      "v": "emoji:🍇",
+      "nome": "grapes"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Strawberry} é morango!"
+   },
+   {
+    "fala": "Toque em {watermelon}.",
+    "opcoes": [
+     {
+      "v": "emoji:🍉",
+      "nome": "watermelon"
+     },
+     {
+      "v": "emoji:🍎",
+      "nome": "apple"
+     },
+     {
+      "v": "emoji:🍓",
+      "nome": "strawberry"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Watermelon} é melancia!"
+   }
   ]
  },
  {
@@ -201,12 +876,120 @@
   "dica": "Toque nas figuras para ouvir os nomes em inglês.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Toque em {eye}.", "opcoes": [{"v": "emoji:👁️", "nome": "eye"}, {"v": "emoji:👂", "nome": "ear"}, {"v": "emoji:👃", "nome": "nose"}], "certa": 0, "reforco": "Isso! {Eye} é olho!"},
-   {"fala": "Toque em {ear}.", "opcoes": [{"v": "emoji:👂", "nome": "ear"}, {"v": "emoji:👄", "nome": "mouth"}, {"v": "emoji:✋", "nome": "hand"}], "certa": 0, "reforco": "Isso! {Ear} é orelha!"},
-   {"fala": "Toque em {nose}.", "opcoes": [{"v": "emoji:👃", "nome": "nose"}, {"v": "emoji:👁️", "nome": "eye"}, {"v": "emoji:🦶", "nome": "foot"}], "certa": 0, "reforco": "Isso! {Nose} é nariz!"},
-   {"fala": "Toque em {mouth}.", "opcoes": [{"v": "emoji:👄", "nome": "mouth"}, {"v": "emoji:👂", "nome": "ear"}, {"v": "emoji:🦶", "nome": "foot"}], "certa": 0, "reforco": "Isso! {Mouth} é boca!"},
-   {"fala": "Toque em {hand}.", "opcoes": [{"v": "emoji:✋", "nome": "hand"}, {"v": "emoji:🦶", "nome": "foot"}, {"v": "emoji:👃", "nome": "nose"}], "certa": 0, "reforco": "Isso! {Hand} é mão!"},
-   {"fala": "Toque em {foot}.", "opcoes": [{"v": "emoji:🦶", "nome": "foot"}, {"v": "emoji:✋", "nome": "hand"}, {"v": "emoji:👁️", "nome": "eye"}], "certa": 0, "reforco": "Isso! {Foot} é pé!"}
+   {
+    "fala": "Toque em {eye}.",
+    "opcoes": [
+     {
+      "v": "emoji:👁️",
+      "nome": "eye"
+     },
+     {
+      "v": "emoji:👂",
+      "nome": "ear"
+     },
+     {
+      "v": "emoji:👃",
+      "nome": "nose"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Eye} é olho!"
+   },
+   {
+    "fala": "Toque em {ear}.",
+    "opcoes": [
+     {
+      "v": "emoji:👂",
+      "nome": "ear"
+     },
+     {
+      "v": "emoji:👄",
+      "nome": "mouth"
+     },
+     {
+      "v": "emoji:✋",
+      "nome": "hand"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Ear} é orelha!"
+   },
+   {
+    "fala": "Toque em {nose}.",
+    "opcoes": [
+     {
+      "v": "emoji:👃",
+      "nome": "nose"
+     },
+     {
+      "v": "emoji:👁️",
+      "nome": "eye"
+     },
+     {
+      "v": "emoji:🦶",
+      "nome": "foot"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Nose} é nariz!"
+   },
+   {
+    "fala": "Toque em {mouth}.",
+    "opcoes": [
+     {
+      "v": "emoji:👄",
+      "nome": "mouth"
+     },
+     {
+      "v": "emoji:👂",
+      "nome": "ear"
+     },
+     {
+      "v": "emoji:🦶",
+      "nome": "foot"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Mouth} é boca!"
+   },
+   {
+    "fala": "Toque em {hand}.",
+    "opcoes": [
+     {
+      "v": "emoji:✋",
+      "nome": "hand"
+     },
+     {
+      "v": "emoji:🦶",
+      "nome": "foot"
+     },
+     {
+      "v": "emoji:👃",
+      "nome": "nose"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Hand} é mão!"
+   },
+   {
+    "fala": "Toque em {foot}.",
+    "opcoes": [
+     {
+      "v": "emoji:🦶",
+      "nome": "foot"
+     },
+     {
+      "v": "emoji:✋",
+      "nome": "hand"
+     },
+     {
+      "v": "emoji:👁️",
+      "nome": "eye"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Foot} é pé!"
+   }
   ]
  },
  {
@@ -221,12 +1004,120 @@
   "dica": "Preste atenção na palavra mais importante da frase.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Escute: {I like apples.}", "opcoes": [{"v": "emoji:🍎", "nome": "apples"}, {"v": "emoji:🐶", "nome": "dog"}, {"v": "emoji:⚽", "nome": "ball"}], "certa": 0, "reforco": "Isso! {I like apples} quer dizer: eu gosto de maçãs."},
-   {"fala": "Escute: {I have a dog.}", "opcoes": [{"v": "emoji:🐶", "nome": "dog"}, {"v": "emoji:🐱", "nome": "cat"}, {"v": "emoji:🐟", "nome": "fish"}], "certa": 0, "reforco": "Isso! {I have a dog} quer dizer: eu tenho um cachorro."},
-   {"fala": "Escute: {It is raining.}", "opcoes": [{"v": "emoji:🌧️", "nome": "rain"}, {"v": "emoji:☀️", "nome": "sun"}, {"v": "emoji:❄️", "nome": "snow"}], "certa": 0, "reforco": "Isso! {It is raining} quer dizer: está chovendo."},
-   {"fala": "Escute: {The sun is hot.}", "opcoes": [{"v": "emoji:☀️", "nome": "sun"}, {"v": "emoji:🌙", "nome": "moon"}, {"v": "emoji:🌧️", "nome": "rain"}], "certa": 0, "reforco": "Isso! {The sun is hot} quer dizer: o sol está quente."},
-   {"fala": "Escute: {I like to read.}", "opcoes": [{"v": "emoji:📖", "nome": "book"}, {"v": "emoji:⚽", "nome": "ball"}, {"v": "emoji:🚲", "nome": "bike"}], "certa": 0, "reforco": "Isso! {I like to read} quer dizer: eu gosto de ler."},
-   {"fala": "Escute: {I can swim.}", "opcoes": [{"v": "emoji:🏊", "nome": "swim"}, {"v": "emoji:🚲", "nome": "bike"}, {"v": "emoji:📖", "nome": "book"}], "certa": 0, "reforco": "Isso! {I can swim} quer dizer: eu sei nadar."}
+   {
+    "fala": "Escute: {I like apples.}",
+    "opcoes": [
+     {
+      "v": "emoji:🍎",
+      "nome": "apples"
+     },
+     {
+      "v": "emoji:🐶",
+      "nome": "dog"
+     },
+     {
+      "v": "emoji:⚽",
+      "nome": "ball"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {I like apples} quer dizer: eu gosto de maçãs."
+   },
+   {
+    "fala": "Escute: {I have a dog.}",
+    "opcoes": [
+     {
+      "v": "emoji:🐶",
+      "nome": "dog"
+     },
+     {
+      "v": "emoji:🐱",
+      "nome": "cat"
+     },
+     {
+      "v": "emoji:🐟",
+      "nome": "fish"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {I have a dog} quer dizer: eu tenho um cachorro."
+   },
+   {
+    "fala": "Escute: {It is raining.}",
+    "opcoes": [
+     {
+      "v": "emoji:🌧️",
+      "nome": "rain"
+     },
+     {
+      "v": "emoji:☀️",
+      "nome": "sun"
+     },
+     {
+      "v": "emoji:❄️",
+      "nome": "snow"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {It is raining} quer dizer: está chovendo."
+   },
+   {
+    "fala": "Escute: {The sun is hot.}",
+    "opcoes": [
+     {
+      "v": "emoji:☀️",
+      "nome": "sun"
+     },
+     {
+      "v": "emoji:🌙",
+      "nome": "moon"
+     },
+     {
+      "v": "emoji:🌧️",
+      "nome": "rain"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {The sun is hot} quer dizer: o sol está quente."
+   },
+   {
+    "fala": "Escute: {I like to read.}",
+    "opcoes": [
+     {
+      "v": "emoji:📖",
+      "nome": "book"
+     },
+     {
+      "v": "emoji:⚽",
+      "nome": "ball"
+     },
+     {
+      "v": "emoji:🚲",
+      "nome": "bike"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {I like to read} quer dizer: eu gosto de ler."
+   },
+   {
+    "fala": "Escute: {I can swim.}",
+    "opcoes": [
+     {
+      "v": "emoji:🏊",
+      "nome": "swim"
+     },
+     {
+      "v": "emoji:🚲",
+      "nome": "bike"
+     },
+     {
+      "v": "emoji:📖",
+      "nome": "book"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {I can swim} quer dizer: eu sei nadar."
+   }
   ]
  },
  {
@@ -241,8 +1132,76 @@
   "dica": "Com chuva, usamos {umbrella}. Com sol, {sunglasses}. Com frio, {scarf}.",
   "revisar": "",
   "rodadas": [
-   {"pares": [[{"v": "emoji:☀️", "nome": "sunny"}, {"v": "emoji:🕶️", "nome": "sunglasses"}], [{"v": "emoji:🌧️", "nome": "rainy"}, {"v": "emoji:☂️", "nome": "umbrella"}], [{"v": "emoji:❄️", "nome": "snowy"}, {"v": "emoji:🧣", "nome": "scarf"}]], "reforco": "Muito bem! {Sunglasses, umbrella, scarf}!"},
-   {"pares": [[{"v": "emoji:☀️", "nome": "hot"}, {"v": "emoji:🩳", "nome": "shorts"}], [{"v": "emoji:❄️", "nome": "cold"}, {"v": "emoji:🧤", "nome": "gloves"}], [{"v": "emoji:🌊", "nome": "sea"}, {"v": "emoji:🩱", "nome": "swimsuit"}]], "reforco": "Muito bem! {Shorts, gloves, swimsuit}!"}
+   {
+    "pares": [
+     [
+      {
+       "v": "emoji:☀️",
+       "nome": "sunny"
+      },
+      {
+       "v": "emoji:🕶️",
+       "nome": "sunglasses"
+      }
+     ],
+     [
+      {
+       "v": "emoji:🌧️",
+       "nome": "rainy"
+      },
+      {
+       "v": "emoji:☂️",
+       "nome": "umbrella"
+      }
+     ],
+     [
+      {
+       "v": "emoji:❄️",
+       "nome": "snowy"
+      },
+      {
+       "v": "emoji:🧣",
+       "nome": "scarf"
+      }
+     ]
+    ],
+    "reforco": "Muito bem! {Sunglasses, umbrella, scarf}!"
+   },
+   {
+    "pares": [
+     [
+      {
+       "v": "emoji:☀️",
+       "nome": "hot"
+      },
+      {
+       "v": "emoji:🩳",
+       "nome": "shorts"
+      }
+     ],
+     [
+      {
+       "v": "emoji:❄️",
+       "nome": "cold"
+      },
+      {
+       "v": "emoji:🧤",
+       "nome": "gloves"
+      }
+     ],
+     [
+      {
+       "v": "emoji:🌊",
+       "nome": "sea"
+      },
+      {
+       "v": "emoji:🩱",
+       "nome": "swimsuit"
+      }
+     ]
+    ],
+    "reforco": "Muito bem! {Shorts, gloves, swimsuit}!"
+   }
   ]
  },
  {
@@ -257,8 +1216,96 @@
   "dica": "Lembre onde você viu cada roupa.",
   "revisar": "",
   "rodadas": [
-   {"pares": [[{"v": "emoji:👕", "nome": "T-shirt"}, {"v": "emoji:👕", "nome": "T-shirt"}], [{"v": "emoji:👖", "nome": "jeans"}, {"v": "emoji:👖", "nome": "jeans"}], [{"v": "emoji:👗", "nome": "dress"}, {"v": "emoji:👗", "nome": "dress"}], [{"v": "emoji:🧦", "nome": "socks"}, {"v": "emoji:🧦", "nome": "socks"}]], "reforco": "Você achou todas as roupas!"},
-   {"pares": [[{"v": "emoji:🧢", "nome": "cap"}, {"v": "emoji:🧢", "nome": "cap"}], [{"v": "emoji:👟", "nome": "sneakers"}, {"v": "emoji:👟", "nome": "sneakers"}], [{"v": "emoji:🧣", "nome": "scarf"}, {"v": "emoji:🧣", "nome": "scarf"}], [{"v": "emoji:🧤", "nome": "gloves"}, {"v": "emoji:🧤", "nome": "gloves"}]], "reforco": "Você achou todas as roupas!"}
+   {
+    "pares": [
+     [
+      {
+       "v": "emoji:👕",
+       "nome": "T-shirt"
+      },
+      {
+       "v": "emoji:👕",
+       "nome": "T-shirt"
+      }
+     ],
+     [
+      {
+       "v": "emoji:👖",
+       "nome": "jeans"
+      },
+      {
+       "v": "emoji:👖",
+       "nome": "jeans"
+      }
+     ],
+     [
+      {
+       "v": "emoji:👗",
+       "nome": "dress"
+      },
+      {
+       "v": "emoji:👗",
+       "nome": "dress"
+      }
+     ],
+     [
+      {
+       "v": "emoji:🧦",
+       "nome": "socks"
+      },
+      {
+       "v": "emoji:🧦",
+       "nome": "socks"
+      }
+     ]
+    ],
+    "reforco": "Você achou todas as roupas!"
+   },
+   {
+    "pares": [
+     [
+      {
+       "v": "emoji:🧢",
+       "nome": "cap"
+      },
+      {
+       "v": "emoji:🧢",
+       "nome": "cap"
+      }
+     ],
+     [
+      {
+       "v": "emoji:👟",
+       "nome": "sneakers"
+      },
+      {
+       "v": "emoji:👟",
+       "nome": "sneakers"
+      }
+     ],
+     [
+      {
+       "v": "emoji:🧣",
+       "nome": "scarf"
+      },
+      {
+       "v": "emoji:🧣",
+       "nome": "scarf"
+      }
+     ],
+     [
+      {
+       "v": "emoji:🧤",
+       "nome": "gloves"
+      },
+      {
+       "v": "emoji:🧤",
+       "nome": "gloves"
+      }
+     ]
+    ],
+    "reforco": "Você achou todas as roupas!"
+   }
   ]
  },
  {
@@ -273,8 +1320,96 @@
   "dica": "{Fruits} são frutas. {Vegetables} são legumes e verduras.",
   "revisar": "",
   "rodadas": [
-   {"grupos": [{"v": "emoji:🍎", "nome": "fruits"}, {"v": "emoji:🥕", "nome": "vegetables"}], "itens": [{"v": "emoji:🍌", "nome": "banana", "g": 0}, {"v": "emoji:🍇", "nome": "grapes", "g": 0}, {"v": "emoji:🍓", "nome": "strawberry", "g": 0}, {"v": "emoji:🥦", "nome": "broccoli", "g": 1}, {"v": "emoji:🥔", "nome": "potato", "g": 1}, {"v": "emoji:🥬", "nome": "lettuce", "g": 1}], "reforco": "Muito bem! {Fruits} e {vegetables}!"},
-   {"grupos": [{"v": "emoji:🍎", "nome": "fruits"}, {"v": "emoji:🥕", "nome": "vegetables"}], "itens": [{"v": "emoji:🍉", "nome": "watermelon", "g": 0}, {"v": "emoji:🍍", "nome": "pineapple", "g": 0}, {"v": "emoji:🍒", "nome": "cherries", "g": 0}, {"v": "emoji:🥕", "nome": "carrot", "g": 1}, {"v": "emoji:🧅", "nome": "onion", "g": 1}, {"v": "emoji:🧄", "nome": "garlic", "g": 1}], "reforco": "Muito bem!"}
+   {
+    "grupos": [
+     {
+      "v": "emoji:🍎",
+      "nome": "fruits"
+     },
+     {
+      "v": "emoji:🥕",
+      "nome": "vegetables"
+     }
+    ],
+    "itens": [
+     {
+      "v": "emoji:🍌",
+      "nome": "banana",
+      "g": 0
+     },
+     {
+      "v": "emoji:🍇",
+      "nome": "grapes",
+      "g": 0
+     },
+     {
+      "v": "emoji:🍓",
+      "nome": "strawberry",
+      "g": 0
+     },
+     {
+      "v": "emoji:🥦",
+      "nome": "broccoli",
+      "g": 1
+     },
+     {
+      "v": "emoji:🥔",
+      "nome": "potato",
+      "g": 1
+     },
+     {
+      "v": "emoji:🥬",
+      "nome": "lettuce",
+      "g": 1
+     }
+    ],
+    "reforco": "Muito bem! {Fruits} e {vegetables}!"
+   },
+   {
+    "grupos": [
+     {
+      "v": "emoji:🍎",
+      "nome": "fruits"
+     },
+     {
+      "v": "emoji:🥕",
+      "nome": "vegetables"
+     }
+    ],
+    "itens": [
+     {
+      "v": "emoji:🍉",
+      "nome": "watermelon",
+      "g": 0
+     },
+     {
+      "v": "emoji:🍍",
+      "nome": "pineapple",
+      "g": 0
+     },
+     {
+      "v": "emoji:🍒",
+      "nome": "cherries",
+      "g": 0
+     },
+     {
+      "v": "emoji:🥕",
+      "nome": "carrot",
+      "g": 1
+     },
+     {
+      "v": "emoji:🧅",
+      "nome": "onion",
+      "g": 1
+     },
+     {
+      "v": "emoji:🧄",
+      "nome": "garlic",
+      "g": 1
+     }
+    ],
+    "reforco": "Muito bem!"
+   }
   ]
  },
  {
@@ -289,12 +1424,66 @@
   "dica": "Escute bem o final: {thirteen} é 13 e {thirty} é 30.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Toque no número {twelve}.", "opcoes": ["num:12", "num:20", "num:2"], "certa": 0, "reforco": "Isso! {Twelve} é doze!"},
-   {"fala": "Toque no número {thirteen}.", "opcoes": ["num:13", "num:30", "num:3"], "certa": 0, "reforco": "Isso! {Thirteen} é treze!"},
-   {"fala": "Toque no número {fifteen}.", "opcoes": ["num:15", "num:50", "num:5"], "certa": 0, "reforco": "Isso! {Fifteen} é quinze!"},
-   {"fala": "Toque no número {eleven}.", "opcoes": ["num:11", "num:7", "num:17"], "certa": 0, "reforco": "Isso! {Eleven} é onze!"},
-   {"fala": "Toque no número {twenty}.", "opcoes": ["num:20", "num:12", "num:2"], "certa": 0, "reforco": "Isso! {Twenty} é vinte!"},
-   {"fala": "Toque no número {nineteen}.", "opcoes": ["num:19", "num:9", "num:90"], "certa": 0, "reforco": "Isso! {Nineteen} é dezenove!"}
+   {
+    "fala": "Toque no número {twelve}.",
+    "opcoes": [
+     "num:12",
+     "num:20",
+     "num:2"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Twelve} é doze!"
+   },
+   {
+    "fala": "Toque no número {thirteen}.",
+    "opcoes": [
+     "num:13",
+     "num:30",
+     "num:3"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Thirteen} é treze!"
+   },
+   {
+    "fala": "Toque no número {fifteen}.",
+    "opcoes": [
+     "num:15",
+     "num:50",
+     "num:5"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Fifteen} é quinze!"
+   },
+   {
+    "fala": "Toque no número {eleven}.",
+    "opcoes": [
+     "num:11",
+     "num:7",
+     "num:17"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Eleven} é onze!"
+   },
+   {
+    "fala": "Toque no número {twenty}.",
+    "opcoes": [
+     "num:20",
+     "num:12",
+     "num:2"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Twenty} é vinte!"
+   },
+   {
+    "fala": "Toque no número {nineteen}.",
+    "opcoes": [
+     "num:19",
+     "num:9",
+     "num:90"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Nineteen} é dezenove!"
+   }
   ]
  },
  {
@@ -309,45 +1498,101 @@
   "dica": "{Baby} é bebê, {boy} é menino, {girl} é menina, {man} é homem e {woman} é mulher.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Toque em {baby}.", "opcoes": [{"v": "emoji:👶", "nome": "baby"}, {"v": "emoji:👦", "nome": "boy"}, {"v": "emoji:👨", "nome": "man"}], "certa": 0, "reforco": "Isso! {Baby} é bebê!"},
-   {"fala": "Toque em {girl}.", "opcoes": [{"v": "emoji:👧", "nome": "girl"}, {"v": "emoji:👦", "nome": "boy"}, {"v": "emoji:👩", "nome": "woman"}], "certa": 0, "reforco": "Isso! {Girl} é menina!"},
-   {"fala": "Toque em {boy}.", "opcoes": [{"v": "emoji:👦", "nome": "boy"}, {"v": "emoji:👧", "nome": "girl"}, {"v": "emoji:👶", "nome": "baby"}], "certa": 0, "reforco": "Isso! {Boy} é menino!"},
-   {"fala": "Toque em {woman}.", "opcoes": [{"v": "emoji:👩", "nome": "woman"}, {"v": "emoji:👨", "nome": "man"}, {"v": "emoji:👧", "nome": "girl"}], "certa": 0, "reforco": "Isso! {Woman} é mulher!"},
-   {"fala": "Toque em {man}.", "opcoes": [{"v": "emoji:👨", "nome": "man"}, {"v": "emoji:👩", "nome": "woman"}, {"v": "emoji:👶", "nome": "baby"}], "certa": 0, "reforco": "Isso! {Man} é homem!"}
-  ]
- },
- {
-  "id": "ing-67-09",
-  "categoria": "ingles",
-  "perfil": "6-7",
-  "mecanica": "sequencia",
-  "titulo": "Counting in English",
-  "figura": "emoji:🔢",
-  "figuraNome": "dos números",
-  "instrucao": "Escute os números em inglês e toque no que vem depois.",
-  "dica": "Conte em voz alta desde o começo da fila.",
-  "revisar": "",
-  "rodadas": [
-   {"fala": "Escute: {one, two, three}... e depois?", "itens": ["num:1", "num:2", "num:3", "?"], "opcoes": ["num:4", "num:5", "num:2"], "certa": 0, "reforco": "Isso! {Four}!"},
-   {"fala": "Escute: {ten, twenty, thirty}... e depois?", "itens": ["num:10", "num:20", "num:30", "?"], "opcoes": ["num:40", "num:31", "num:13"], "certa": 0, "reforco": "Isso! {Forty}!"},
-   {"fala": "Escute: {two, four, six}... e depois?", "itens": ["num:2", "num:4", "num:6", "?"], "opcoes": ["num:8", "num:7", "num:10"], "certa": 0, "reforco": "Isso! {Eight}!"}
-  ]
- },
- {
-  "id": "ing-67-10",
-  "categoria": "ingles",
-  "perfil": "6-7",
-  "mecanica": "programar",
-  "titulo": "Rabbit and carrot",
-  "figura": "emoji:🐰",
-  "figuraNome": "do coelho",
-  "instrucao": "Toque nas setas para levar o animal até a comida. Depois toque no botão verde.",
-  "dica": "Desvie das pedras e escolha uma seta de cada vez.",
-  "revisar": "",
-  "rodadas": [
-   {"fala": "Leve o {rabbit} até a {carrot}.", "grade": [4, 3], "inicio": [0, 0], "objetivo": [3, 2], "obstaculos": [[1, 1], [2, 1]], "personagem": {"v": "emoji:🐰", "nome": "rabbit"}, "alvo": {"v": "emoji:🥕", "nome": "carrot"}, "obstaculo": {"v": "emoji:🪨", "nome": "rock"}, "max": 5, "reforco": "Isso! {Yummy!}"},
-   {"fala": "Leve o {cat} até o {fish}.", "grade": [4, 3], "inicio": [3, 0], "objetivo": [0, 2], "obstaculos": [[1, 1], [2, 1]], "personagem": {"v": "emoji:🐱", "nome": "cat"}, "alvo": {"v": "emoji:🐟", "nome": "fish"}, "obstaculo": {"v": "emoji:🪨", "nome": "rock"}, "max": 5, "reforco": "Isso! {Good job!}"},
-   {"fala": "Leve o {dog} até a {ball}.", "grade": [4, 3], "inicio": [0, 2], "objetivo": [3, 0], "obstaculos": [[1, 1], [2, 1]], "personagem": {"v": "emoji:🐶", "nome": "dog"}, "alvo": {"v": "emoji:⚽", "nome": "ball"}, "obstaculo": {"v": "emoji:🪨", "nome": "rock"}, "max": 5, "reforco": "Isso! {Great!}"}
+   {
+    "fala": "Toque em {baby}.",
+    "opcoes": [
+     {
+      "v": "emoji:👶",
+      "nome": "baby"
+     },
+     {
+      "v": "emoji:👦",
+      "nome": "boy"
+     },
+     {
+      "v": "emoji:👨",
+      "nome": "man"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Baby} é bebê!"
+   },
+   {
+    "fala": "Toque em {girl}.",
+    "opcoes": [
+     {
+      "v": "emoji:👧",
+      "nome": "girl"
+     },
+     {
+      "v": "emoji:👦",
+      "nome": "boy"
+     },
+     {
+      "v": "emoji:👩",
+      "nome": "woman"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Girl} é menina!"
+   },
+   {
+    "fala": "Toque em {boy}.",
+    "opcoes": [
+     {
+      "v": "emoji:👦",
+      "nome": "boy"
+     },
+     {
+      "v": "emoji:👧",
+      "nome": "girl"
+     },
+     {
+      "v": "emoji:👶",
+      "nome": "baby"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Boy} é menino!"
+   },
+   {
+    "fala": "Toque em {woman}.",
+    "opcoes": [
+     {
+      "v": "emoji:👩",
+      "nome": "woman"
+     },
+     {
+      "v": "emoji:👨",
+      "nome": "man"
+     },
+     {
+      "v": "emoji:👧",
+      "nome": "girl"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Woman} é mulher!"
+   },
+   {
+    "fala": "Toque em {man}.",
+    "opcoes": [
+     {
+      "v": "emoji:👨",
+      "nome": "man"
+     },
+     {
+      "v": "emoji:👩",
+      "nome": "woman"
+     },
+     {
+      "v": "emoji:👶",
+      "nome": "baby"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Man} é homem!"
+   }
   ]
  },
  {
@@ -362,8 +1607,72 @@
   "dica": "Leia devagar, letra por letra, e toque para ouvir.",
   "revisar": "Inglês americano (voz en-US) e vocabulário de uso comum; confirmar a variante e a pronúncia com o professor de inglês.",
   "rodadas": [
-   {"pares": [["txt:CAT", {"v": "emoji:🐱", "nome": "cat"}], ["txt:DOG", {"v": "emoji:🐶", "nome": "dog"}], ["txt:BIRD", {"v": "emoji:🐦", "nome": "bird"}], ["txt:FISH", {"v": "emoji:🐟", "nome": "fish"}]], "reforco": "Muito bem! {Cat, dog, bird, fish}!"},
-   {"pares": [["txt:APPLE", {"v": "emoji:🍎", "nome": "apple"}], ["txt:BANANA", {"v": "emoji:🍌", "nome": "banana"}], ["txt:GRAPES", {"v": "emoji:🍇", "nome": "grapes"}], ["txt:MILK", {"v": "emoji:🥛", "nome": "milk"}]], "reforco": "Muito bem! {Apple, banana, grapes, milk}!"}
+   {
+    "pares": [
+     [
+      "txt:CAT",
+      {
+       "v": "emoji:🐱",
+       "nome": "cat"
+      }
+     ],
+     [
+      "txt:DOG",
+      {
+       "v": "emoji:🐶",
+       "nome": "dog"
+      }
+     ],
+     [
+      "txt:BIRD",
+      {
+       "v": "emoji:🐦",
+       "nome": "bird"
+      }
+     ],
+     [
+      "txt:FISH",
+      {
+       "v": "emoji:🐟",
+       "nome": "fish"
+      }
+     ]
+    ],
+    "reforco": "Muito bem! {Cat, dog, bird, fish}!"
+   },
+   {
+    "pares": [
+     [
+      "txt:APPLE",
+      {
+       "v": "emoji:🍎",
+       "nome": "apple"
+      }
+     ],
+     [
+      "txt:BANANA",
+      {
+       "v": "emoji:🍌",
+       "nome": "banana"
+      }
+     ],
+     [
+      "txt:GRAPES",
+      {
+       "v": "emoji:🍇",
+       "nome": "grapes"
+      }
+     ],
+     [
+      "txt:MILK",
+      {
+       "v": "emoji:🥛",
+       "nome": "milk"
+      }
+     ]
+    ],
+    "reforco": "Muito bem! {Apple, banana, grapes, milk}!"
+   }
   ]
  },
  {
@@ -378,11 +1687,131 @@
   "dica": "Toque na palavra para ouvir e pense no que ela quer dizer.",
   "revisar": "",
   "rodadas": [
-   {"estimulo": ["txt:HOUSE"], "opcoes": [{"v": "emoji:🏠", "nome": "house"}, {"v": "emoji:🚗", "nome": "car"}, {"v": "emoji:🌳", "nome": "tree"}, {"v": "emoji:☀️", "nome": "sun"}], "certa": 0, "reforco": "Isso! {House} é casa!"},
-   {"estimulo": ["txt:CAR"], "opcoes": [{"v": "emoji:🚗", "nome": "car"}, {"v": "emoji:🏠", "nome": "house"}, {"v": "emoji:🚌", "nome": "bus"}, {"v": "emoji:✈️", "nome": "plane"}], "certa": 0, "reforco": "Isso! {Car} é carro!"},
-   {"estimulo": ["txt:TREE"], "opcoes": [{"v": "emoji:🌳", "nome": "tree"}, {"v": "emoji:🌻", "nome": "flower"}, {"v": "emoji:🏠", "nome": "house"}, {"v": "emoji:⭐", "nome": "star"}], "certa": 0, "reforco": "Isso! {Tree} é árvore!"},
-   {"estimulo": ["txt:MOON"], "opcoes": [{"v": "emoji:🌙", "nome": "moon"}, {"v": "emoji:☀️", "nome": "sun"}, {"v": "emoji:⭐", "nome": "star"}, {"v": "emoji:🌧️", "nome": "rain"}], "certa": 0, "reforco": "Isso! {Moon} é lua!"},
-   {"estimulo": ["txt:BOOK"], "opcoes": [{"v": "emoji:📖", "nome": "book"}, {"v": "emoji:✏️", "nome": "pencil"}, {"v": "emoji:✂️", "nome": "scissors"}, {"v": "emoji:🎒", "nome": "backpack"}], "certa": 0, "reforco": "Isso! {Book} é livro!"}
+   {
+    "estimulo": [
+     "txt:HOUSE"
+    ],
+    "opcoes": [
+     {
+      "v": "emoji:🏠",
+      "nome": "house"
+     },
+     {
+      "v": "emoji:🚗",
+      "nome": "car"
+     },
+     {
+      "v": "emoji:🌳",
+      "nome": "tree"
+     },
+     {
+      "v": "emoji:☀️",
+      "nome": "sun"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {House} é casa!"
+   },
+   {
+    "estimulo": [
+     "txt:CAR"
+    ],
+    "opcoes": [
+     {
+      "v": "emoji:🚗",
+      "nome": "car"
+     },
+     {
+      "v": "emoji:🏠",
+      "nome": "house"
+     },
+     {
+      "v": "emoji:🚌",
+      "nome": "bus"
+     },
+     {
+      "v": "emoji:✈️",
+      "nome": "plane"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Car} é carro!"
+   },
+   {
+    "estimulo": [
+     "txt:TREE"
+    ],
+    "opcoes": [
+     {
+      "v": "emoji:🌳",
+      "nome": "tree"
+     },
+     {
+      "v": "emoji:🌻",
+      "nome": "flower"
+     },
+     {
+      "v": "emoji:🏠",
+      "nome": "house"
+     },
+     {
+      "v": "emoji:⭐",
+      "nome": "star"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Tree} é árvore!"
+   },
+   {
+    "estimulo": [
+     "txt:MOON"
+    ],
+    "opcoes": [
+     {
+      "v": "emoji:🌙",
+      "nome": "moon"
+     },
+     {
+      "v": "emoji:☀️",
+      "nome": "sun"
+     },
+     {
+      "v": "emoji:⭐",
+      "nome": "star"
+     },
+     {
+      "v": "emoji:🌧️",
+      "nome": "rain"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Moon} é lua!"
+   },
+   {
+    "estimulo": [
+     "txt:BOOK"
+    ],
+    "opcoes": [
+     {
+      "v": "emoji:📖",
+      "nome": "book"
+     },
+     {
+      "v": "emoji:✏️",
+      "nome": "pencil"
+     },
+     {
+      "v": "emoji:✂️",
+      "nome": "scissors"
+     },
+     {
+      "v": "emoji:🎒",
+      "nome": "backpack"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Book} é livro!"
+   }
   ]
  },
  {
@@ -397,11 +1826,86 @@
   "dica": "Todas começam com a mesma letra: leia a palavra inteira.",
   "revisar": "",
   "rodadas": [
-   {"estimulo": [{"v": "emoji:🐘", "nome": "elephant"}], "opcoes": ["txt:ELEPHANT", "txt:ELEVEN", "txt:EGG", "txt:EAR"], "certa": 0, "reforco": "Isso! {Elephant} é elefante!"},
-   {"estimulo": [{"v": "emoji:🍌", "nome": "banana"}], "opcoes": ["txt:BANANA", "txt:BALL", "txt:BOOK", "txt:BIRD"], "certa": 0, "reforco": "Isso! {Banana}!"},
-   {"estimulo": [{"v": "emoji:🐟", "nome": "fish"}], "opcoes": ["txt:FISH", "txt:FIVE", "txt:FOOT", "txt:FROG"], "certa": 0, "reforco": "Isso! {Fish} é peixe!"},
-   {"estimulo": [{"v": "emoji:🌙", "nome": "moon"}], "opcoes": ["txt:MOON", "txt:MILK", "txt:MOUSE", "txt:MAN"], "certa": 0, "reforco": "Isso! {Moon} é lua!"},
-   {"estimulo": [{"v": "emoji:🐍", "nome": "snake"}], "opcoes": ["txt:SNAKE", "txt:SNOW", "txt:SUN", "txt:SOCKS"], "certa": 0, "reforco": "Isso! {Snake} é cobra!"}
+   {
+    "estimulo": [
+     {
+      "v": "emoji:🐘",
+      "nome": "elephant"
+     }
+    ],
+    "opcoes": [
+     "txt:ELEPHANT",
+     "txt:ELEVEN",
+     "txt:EGG",
+     "txt:EAR"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Elephant} é elefante!"
+   },
+   {
+    "estimulo": [
+     {
+      "v": "emoji:🍌",
+      "nome": "banana"
+     }
+    ],
+    "opcoes": [
+     "txt:BANANA",
+     "txt:BALL",
+     "txt:BOOK",
+     "txt:BIRD"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Banana}!"
+   },
+   {
+    "estimulo": [
+     {
+      "v": "emoji:🐟",
+      "nome": "fish"
+     }
+    ],
+    "opcoes": [
+     "txt:FISH",
+     "txt:FIVE",
+     "txt:FOOT",
+     "txt:FROG"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Fish} é peixe!"
+   },
+   {
+    "estimulo": [
+     {
+      "v": "emoji:🌙",
+      "nome": "moon"
+     }
+    ],
+    "opcoes": [
+     "txt:MOON",
+     "txt:MILK",
+     "txt:MOUSE",
+     "txt:MAN"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Moon} é lua!"
+   },
+   {
+    "estimulo": [
+     {
+      "v": "emoji:🐍",
+      "nome": "snake"
+     }
+    ],
+    "opcoes": [
+     "txt:SNAKE",
+     "txt:SNOW",
+     "txt:SUN",
+     "txt:SOCKS"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Snake} é cobra!"
+   }
   ]
  },
  {
@@ -416,11 +1920,91 @@
   "dica": "Escute a palavra devagar e pense em cada letra.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Monte a palavra {cat}.", "imagem": {"v": "emoji:🐱", "nome": "cat"}, "palavra": "cat", "alvo": ["C", "A", "T"], "extras": ["O"], "reforco": "Isso! {C, A, T. Cat!}"},
-   {"fala": "Monte a palavra {dog}.", "imagem": {"v": "emoji:🐶", "nome": "dog"}, "palavra": "dog", "alvo": ["D", "O", "G"], "extras": ["A"], "reforco": "Isso! {D, O, G. Dog!}"},
-   {"fala": "Monte a palavra {sun}.", "imagem": {"v": "emoji:☀️", "nome": "sun"}, "palavra": "sun", "alvo": ["S", "U", "N"], "extras": ["O"], "reforco": "Isso! {S, U, N. Sun!}"},
-   {"fala": "Monte a palavra {bus}.", "imagem": {"v": "emoji:🚌", "nome": "bus"}, "palavra": "bus", "alvo": ["B", "U", "S"], "extras": ["E"], "reforco": "Isso! {B, U, S. Bus!}"},
-   {"fala": "Monte a palavra {pig}.", "imagem": {"v": "emoji:🐷", "nome": "pig"}, "palavra": "pig", "alvo": ["P", "I", "G"], "extras": ["A"], "reforco": "Isso! {P, I, G. Pig!}"}
+   {
+    "fala": "Monte a palavra {cat}.",
+    "imagem": {
+     "v": "emoji:🐱",
+     "nome": "cat"
+    },
+    "palavra": "cat",
+    "alvo": [
+     "C",
+     "A",
+     "T"
+    ],
+    "extras": [
+     "O"
+    ],
+    "reforco": "Isso! {C, A, T. Cat!}"
+   },
+   {
+    "fala": "Monte a palavra {dog}.",
+    "imagem": {
+     "v": "emoji:🐶",
+     "nome": "dog"
+    },
+    "palavra": "dog",
+    "alvo": [
+     "D",
+     "O",
+     "G"
+    ],
+    "extras": [
+     "A"
+    ],
+    "reforco": "Isso! {D, O, G. Dog!}"
+   },
+   {
+    "fala": "Monte a palavra {sun}.",
+    "imagem": {
+     "v": "emoji:☀️",
+     "nome": "sun"
+    },
+    "palavra": "sun",
+    "alvo": [
+     "S",
+     "U",
+     "N"
+    ],
+    "extras": [
+     "O"
+    ],
+    "reforco": "Isso! {S, U, N. Sun!}"
+   },
+   {
+    "fala": "Monte a palavra {bus}.",
+    "imagem": {
+     "v": "emoji:🚌",
+     "nome": "bus"
+    },
+    "palavra": "bus",
+    "alvo": [
+     "B",
+     "U",
+     "S"
+    ],
+    "extras": [
+     "E"
+    ],
+    "reforco": "Isso! {B, U, S. Bus!}"
+   },
+   {
+    "fala": "Monte a palavra {pig}.",
+    "imagem": {
+     "v": "emoji:🐷",
+     "nome": "pig"
+    },
+    "palavra": "pig",
+    "alvo": [
+     "P",
+     "I",
+     "G"
+    ],
+    "extras": [
+     "A"
+    ],
+    "reforco": "Isso! {P, I, G. Pig!}"
+   }
   ]
  },
  {
@@ -435,25 +2019,118 @@
   "dica": "{On} é em cima, {under} é embaixo, {in} é dentro e {out of} é fora.",
   "revisar": "",
   "rodadas": [
-   {"estimulo": [{"v": "txt:THE BALL IS ON THE TABLE.", "nome": "The ball is on the table."}], "opcoes": [{"v": "pos:cima", "nome": "on the table"}, {"v": "pos:baixo", "nome": "under the table"}, {"v": "pos:dentro", "nome": "in the box"}, {"v": "pos:fora", "nome": "out of the box"}], "certa": 0, "reforco": "Isso! A bola está em cima da mesa."},
-   {"estimulo": [{"v": "txt:THE BALL IS UNDER THE TABLE.", "nome": "The ball is under the table."}], "opcoes": [{"v": "pos:baixo", "nome": "under the table"}, {"v": "pos:cima", "nome": "on the table"}, {"v": "pos:dentro", "nome": "in the box"}, {"v": "pos:fora", "nome": "out of the box"}], "certa": 0, "reforco": "Isso! A bola está embaixo da mesa."},
-   {"estimulo": [{"v": "txt:THE BALL IS IN THE BOX.", "nome": "The ball is in the box."}], "opcoes": [{"v": "pos:dentro", "nome": "in the box"}, {"v": "pos:fora", "nome": "out of the box"}, {"v": "pos:cima", "nome": "on the table"}, {"v": "pos:baixo", "nome": "under the table"}], "certa": 0, "reforco": "Isso! A bola está dentro da caixa."},
-   {"estimulo": [{"v": "txt:THE BALL IS OUT OF THE BOX.", "nome": "The ball is out of the box."}], "opcoes": [{"v": "pos:fora", "nome": "out of the box"}, {"v": "pos:dentro", "nome": "in the box"}, {"v": "pos:baixo", "nome": "under the table"}, {"v": "pos:cima", "nome": "on the table"}], "certa": 0, "reforco": "Isso! A bola está fora da caixa."}
-  ]
- },
- {
-  "id": "ing-8-06",
-  "categoria": "ingles",
-  "perfil": "8",
-  "mecanica": "memoria",
-  "titulo": "Color words",
-  "figura": "emoji:🖌️",
-  "figuraNome": "do pincel",
-  "instrucao": "Vire duas cartas. Encontre a palavra e a sua cor.",
-  "dica": "Leia a palavra e lembre onde estava a cor.",
-  "revisar": "",
-  "rodadas": [
-   {"pares": [["txt:RED", {"v": "forma:circulo:vermelho", "nome": "red"}], ["txt:BLUE", {"v": "forma:circulo:azul", "nome": "blue"}], ["txt:GREEN", {"v": "forma:circulo:verde", "nome": "green"}], ["txt:YELLOW", {"v": "forma:circulo:amarelo", "nome": "yellow"}], ["txt:PINK", {"v": "forma:circulo:rosa", "nome": "pink"}], ["txt:ORANGE", {"v": "forma:circulo:laranja", "nome": "orange"}]], "reforco": "Você achou todas as cores!"}
+   {
+    "estimulo": [
+     {
+      "v": "txt:THE BALL IS ON THE TABLE.",
+      "nome": "The ball is on the table."
+     }
+    ],
+    "opcoes": [
+     {
+      "v": "pos:cima",
+      "nome": "on the table"
+     },
+     {
+      "v": "pos:baixo",
+      "nome": "under the table"
+     },
+     {
+      "v": "pos:dentro",
+      "nome": "in the box"
+     },
+     {
+      "v": "pos:fora",
+      "nome": "out of the box"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! A bola está em cima da mesa."
+   },
+   {
+    "estimulo": [
+     {
+      "v": "txt:THE BALL IS UNDER THE TABLE.",
+      "nome": "The ball is under the table."
+     }
+    ],
+    "opcoes": [
+     {
+      "v": "pos:baixo",
+      "nome": "under the table"
+     },
+     {
+      "v": "pos:cima",
+      "nome": "on the table"
+     },
+     {
+      "v": "pos:dentro",
+      "nome": "in the box"
+     },
+     {
+      "v": "pos:fora",
+      "nome": "out of the box"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! A bola está embaixo da mesa."
+   },
+   {
+    "estimulo": [
+     {
+      "v": "txt:THE BALL IS IN THE BOX.",
+      "nome": "The ball is in the box."
+     }
+    ],
+    "opcoes": [
+     {
+      "v": "pos:dentro",
+      "nome": "in the box"
+     },
+     {
+      "v": "pos:fora",
+      "nome": "out of the box"
+     },
+     {
+      "v": "pos:cima",
+      "nome": "on the table"
+     },
+     {
+      "v": "pos:baixo",
+      "nome": "under the table"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! A bola está dentro da caixa."
+   },
+   {
+    "estimulo": [
+     {
+      "v": "txt:THE BALL IS OUT OF THE BOX.",
+      "nome": "The ball is out of the box."
+     }
+    ],
+    "opcoes": [
+     {
+      "v": "pos:fora",
+      "nome": "out of the box"
+     },
+     {
+      "v": "pos:dentro",
+      "nome": "in the box"
+     },
+     {
+      "v": "pos:baixo",
+      "nome": "under the table"
+     },
+     {
+      "v": "pos:cima",
+      "nome": "on the table"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! A bola está fora da caixa."
+   }
   ]
  },
  {
@@ -468,8 +2145,85 @@
   "dica": "Toque na palavra para ouvir e pense no que ela quer dizer.",
   "revisar": "",
   "rodadas": [
-   {"grupos": ["txt:ANIMALS", "txt:FOOD", "txt:COLORS"], "itens": [{"v": "txt:HORSE", "g": 0}, {"v": "txt:MOUSE", "g": 0}, {"v": "txt:BEAR", "g": 0}, {"v": "txt:BREAD", "g": 1}, {"v": "txt:CHEESE", "g": 1}, {"v": "txt:RICE", "g": 1}, {"v": "txt:PINK", "g": 2}, {"v": "txt:BLACK", "g": 2}, {"v": "txt:WHITE", "g": 2}], "reforco": "Muito bem! {Animals, food and colors}!"},
-   {"grupos": ["txt:BODY", "txt:CLOTHES"], "itens": [{"v": "txt:HAND", "g": 0}, {"v": "txt:EYE", "g": 0}, {"v": "txt:NOSE", "g": 0}, {"v": "txt:SHIRT", "g": 1}, {"v": "txt:SOCKS", "g": 1}, {"v": "txt:DRESS", "g": 1}], "reforco": "Muito bem! {Body and clothes}!"}
+   {
+    "grupos": [
+     "txt:ANIMALS",
+     "txt:FOOD",
+     "txt:COLORS"
+    ],
+    "itens": [
+     {
+      "v": "txt:HORSE",
+      "g": 0
+     },
+     {
+      "v": "txt:MOUSE",
+      "g": 0
+     },
+     {
+      "v": "txt:BEAR",
+      "g": 0
+     },
+     {
+      "v": "txt:BREAD",
+      "g": 1
+     },
+     {
+      "v": "txt:CHEESE",
+      "g": 1
+     },
+     {
+      "v": "txt:RICE",
+      "g": 1
+     },
+     {
+      "v": "txt:PINK",
+      "g": 2
+     },
+     {
+      "v": "txt:BLACK",
+      "g": 2
+     },
+     {
+      "v": "txt:WHITE",
+      "g": 2
+     }
+    ],
+    "reforco": "Muito bem! {Animals, food and colors}!"
+   },
+   {
+    "grupos": [
+     "txt:BODY",
+     "txt:CLOTHES"
+    ],
+    "itens": [
+     {
+      "v": "txt:HAND",
+      "g": 0
+     },
+     {
+      "v": "txt:EYE",
+      "g": 0
+     },
+     {
+      "v": "txt:NOSE",
+      "g": 0
+     },
+     {
+      "v": "txt:SHIRT",
+      "g": 1
+     },
+     {
+      "v": "txt:SOCKS",
+      "g": 1
+     },
+     {
+      "v": "txt:DRESS",
+      "g": 1
+     }
+    ],
+    "reforco": "Muito bem! {Body and clothes}!"
+   }
   ]
  },
  {
@@ -484,10 +2238,66 @@
   "dica": "{One, two, three, four, five, six, seven, eight, nine, ten.}",
   "revisar": "",
   "rodadas": [
-   {"estimulo": [{"v": "grupo:🍪:3", "nome": "three cookies"}], "opcoes": ["txt:THREE", "txt:TWO", "txt:FOUR"], "certa": 0, "reforco": "Isso! {Three cookies}!"},
-   {"estimulo": [{"v": "grupo:🐟:6", "nome": "six fish"}], "opcoes": ["txt:SIX", "txt:SEVEN", "txt:FIVE"], "certa": 0, "reforco": "Isso! {Six fish}!"},
-   {"estimulo": [{"v": "grupo:⭐:8", "nome": "eight stars"}], "opcoes": ["txt:EIGHT", "txt:NINE", "txt:SIX"], "certa": 0, "reforco": "Isso! {Eight stars}!"},
-   {"estimulo": [{"v": "grupo:🎈:10", "nome": "ten balloons"}], "opcoes": ["txt:TEN", "txt:TWELVE", "txt:TWO"], "certa": 0, "reforco": "Isso! {Ten balloons}!"}
+   {
+    "estimulo": [
+     {
+      "v": "grupo:🍪:3",
+      "nome": "three cookies"
+     }
+    ],
+    "opcoes": [
+     "txt:THREE",
+     "txt:TWO",
+     "txt:FOUR"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Three cookies}!"
+   },
+   {
+    "estimulo": [
+     {
+      "v": "grupo:🐟:6",
+      "nome": "six fish"
+     }
+    ],
+    "opcoes": [
+     "txt:SIX",
+     "txt:SEVEN",
+     "txt:FIVE"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Six fish}!"
+   },
+   {
+    "estimulo": [
+     {
+      "v": "grupo:⭐:8",
+      "nome": "eight stars"
+     }
+    ],
+    "opcoes": [
+     "txt:EIGHT",
+     "txt:NINE",
+     "txt:SIX"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Eight stars}!"
+   },
+   {
+    "estimulo": [
+     {
+      "v": "grupo:🎈:10",
+      "nome": "ten balloons"
+     }
+    ],
+    "opcoes": [
+     "txt:TEN",
+     "txt:TWELVE",
+     "txt:TWO"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Ten balloons}!"
+   }
   ]
  },
  {
@@ -502,27 +2312,65 @@
   "dica": "Os dias da semana e os meses do ano sempre seguem a mesma ordem.",
   "revisar": "",
   "rodadas": [
-   {"itens": ["txt:MONDAY", "txt:TUESDAY", "txt:WEDNESDAY", "?"], "opcoes": ["txt:THURSDAY", "txt:FRIDAY", "txt:SUNDAY"], "certa": 0, "reforco": "Isso! Depois de {Wednesday} vem {Thursday}."},
-   {"itens": ["txt:JANUARY", "txt:FEBRUARY", "txt:MARCH", "?"], "opcoes": ["txt:APRIL", "txt:MAY", "txt:JUNE"], "certa": 0, "reforco": "Isso! Depois de {March} vem {April}."},
-   {"itens": ["txt:ONE", "txt:TWO", "txt:THREE", "?"], "opcoes": ["txt:FOUR", "txt:FIVE", "txt:TEN"], "certa": 0, "reforco": "Isso! {Four}!"},
-   {"itens": ["txt:FRIDAY", "txt:SATURDAY", "?"], "opcoes": ["txt:SUNDAY", "txt:MONDAY", "txt:THURSDAY"], "certa": 0, "reforco": "Isso! Depois de {Saturday} vem {Sunday}."}
-  ]
- },
- {
-  "id": "ing-8-10",
-  "categoria": "ingles",
-  "perfil": "8",
-  "mecanica": "programar",
-  "titulo": "Robot path",
-  "figura": "emoji:🏁",
-  "figuraNome": "da bandeira de chegada",
-  "instrucao": "Toque nas setas para levar o robô até o objetivo. Para repetir uma seta, toque no bloco dela. Depois toque no botão verde.",
-  "dica": "Conte quantas casas o robô precisa andar em cada direção e use a repetição.",
-  "revisar": "",
-  "rodadas": [
-   {"fala": "Leve o {robot} até a {star}. Use poucos blocos.", "grade": [5, 4], "inicio": [0, 0], "objetivo": [4, 3], "obstaculos": [[2, 0], [2, 1], [2, 2]], "personagem": {"v": "emoji:🤖", "nome": "robot"}, "alvo": {"v": "emoji:⭐", "nome": "star"}, "obstaculo": {"v": "emoji:🧱", "nome": "wall"}, "max": 5, "repetir": true, "reforco": "Isso! {Great job!}"},
-   {"fala": "Leve o {robot} até a {house}.", "grade": [5, 5], "inicio": [4, 4], "objetivo": [0, 0], "obstaculos": [[1, 1], [2, 1], [3, 1], [1, 3], [2, 3], [3, 3]], "personagem": {"v": "emoji:🤖", "nome": "robot"}, "alvo": {"v": "emoji:🏠", "nome": "house"}, "obstaculo": {"v": "emoji:🧱", "nome": "wall"}, "max": 5, "repetir": true, "reforco": "Isso! {Well done!}"},
-   {"fala": "Um caminho em zigue-zague até a {apple}, com até cinco blocos.", "grade": [5, 5], "inicio": [0, 4], "objetivo": [4, 0], "obstaculos": [[1, 4], [1, 3], [1, 2], [3, 0], [3, 1], [3, 2]], "personagem": {"v": "emoji:🤖", "nome": "robot"}, "alvo": {"v": "emoji:🍎", "nome": "apple"}, "obstaculo": {"v": "emoji:🧱", "nome": "wall"}, "max": 5, "repetir": true, "reforco": "Isso! {Excellent!}"}
+   {
+    "itens": [
+     "txt:MONDAY",
+     "txt:TUESDAY",
+     "txt:WEDNESDAY",
+     "?"
+    ],
+    "opcoes": [
+     "txt:THURSDAY",
+     "txt:FRIDAY",
+     "txt:SUNDAY"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Depois de {Wednesday} vem {Thursday}."
+   },
+   {
+    "itens": [
+     "txt:JANUARY",
+     "txt:FEBRUARY",
+     "txt:MARCH",
+     "?"
+    ],
+    "opcoes": [
+     "txt:APRIL",
+     "txt:MAY",
+     "txt:JUNE"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Depois de {March} vem {April}."
+   },
+   {
+    "itens": [
+     "txt:ONE",
+     "txt:TWO",
+     "txt:THREE",
+     "?"
+    ],
+    "opcoes": [
+     "txt:FOUR",
+     "txt:FIVE",
+     "txt:TEN"
+    ],
+    "certa": 0,
+    "reforco": "Isso! {Four}!"
+   },
+   {
+    "itens": [
+     "txt:FRIDAY",
+     "txt:SATURDAY",
+     "?"
+    ],
+    "opcoes": [
+     "txt:SUNDAY",
+     "txt:MONDAY",
+     "txt:THURSDAY"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Depois de {Saturday} vem {Sunday}."
+   }
   ]
  }
 ]

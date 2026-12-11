@@ -1,25 +1,461 @@
 {
-  "_guia": "Lista das fotos reais do jogo. O script scripts/fotos.mjs (rodado pelo GitHub em 'Baixar fotos') encontra a imagem principal do item no Wikidata (campo wikidata) ou do artigo da Wikipédia em português (campo wikipedia), confere a licença na ficha do Wikimedia Commons, baixa, recorta e grava o crédito em fotos/creditos.json. 'chave' é a figura que a foto substitui: um emoji, 'ilu:nome' ou 'astro:nome'. 'rotulo' é conferido contra o nome do item encontrado, para não baixar a foto de outra coisa. 'arquivo' (opcional) fixa um arquivo do Commons escolhido à mão. recorte: 'disco' (astro em fundo preto) ou 'quadro' (foto quadrada). 'posicao' (opcional, só no quadro) diz que lado da foto manter no recorte: esquerda, direita, cima, baixo ou centro; sem ela, o recorte procura sozinho a parte mais chamativa.",
-  "fotos": [
-    { "chave": "astro:sol", "titulo": "Sol", "wikidata": "Q525", "rotulo": "Sol", "recorte": "disco" },
-    { "chave": "astro:mercurio", "titulo": "Mercúrio", "wikidata": "Q308", "rotulo": "Mercúrio", "recorte": "disco" },
-    { "chave": "astro:venus", "titulo": "Vênus", "wikidata": "Q313", "rotulo": "Vénus", "recorte": "disco" },
-    { "chave": "astro:terra", "titulo": "Terra", "arquivo": "The Earth seen from Apollo 17.jpg", "recorte": "disco" },
-    { "chave": "astro:marte", "titulo": "Marte", "wikidata": "Q111", "rotulo": "Marte", "recorte": "disco" },
-    { "chave": "astro:jupiter", "titulo": "Júpiter", "wikidata": "Q319", "rotulo": "Júpiter", "recorte": "disco" },
-    { "chave": "astro:saturno", "titulo": "Saturno", "wikidata": "Q193", "rotulo": "Saturno", "recorte": "disco" },
-    { "chave": "astro:urano", "titulo": "Urano", "wikidata": "Q324", "rotulo": "Urano", "recorte": "disco" },
-    { "chave": "astro:netuno", "titulo": "Netuno", "wikidata": "Q332", "rotulo": "Neptuno", "recorte": "disco" },
-    { "chave": "astro:plutao", "titulo": "Plutão", "wikidata": "Q339", "rotulo": "Plutão", "recorte": "disco" },
-    { "chave": "ilu:onca", "titulo": "Onça-pintada", "wikipedia": "Onça-pintada", "recorte": "quadro" },
-    { "chave": "ilu:capivara", "titulo": "Capivara", "wikipedia": "Capivara", "recorte": "quadro", "posicao": "esquerda" },
-    { "chave": "ilu:tucano", "titulo": "Tucano", "wikipedia": "Tucano-toco", "recorte": "quadro", "posicao": "direita" },
-    { "chave": "ilu:tamandua", "titulo": "Tamanduá-bandeira", "wikipedia": "Tamanduá-bandeira", "recorte": "quadro" },
-    { "chave": "ilu:arara", "titulo": "Arara-azul", "wikipedia": "Arara-azul-grande", "recorte": "quadro" },
-    { "chave": "ilu:mico", "titulo": "Mico-leão-dourado", "wikipedia": "Mico-leão-dourado", "recorte": "quadro" },
-    { "chave": "ilu:lobo", "titulo": "Lobo-guará", "wikipedia": "Lobo-guará", "recorte": "quadro", "posicao": "direita" },
-    { "chave": "ilu:tuiuiu", "titulo": "Tuiuiú", "wikipedia": "Tuiuiú", "recorte": "quadro" },
-    { "chave": "ilu:boto", "titulo": "Boto-cor-de-rosa", "wikipedia": "Boto-cor-de-rosa", "recorte": "quadro" },
-    { "chave": "ilu:tatu", "titulo": "Tatu-bola", "wikipedia": "Tatu-bola", "recorte": "quadro" }
-  ]
+ "_guia": "Lista das fotos reais do jogo. O script scripts/fotos.mjs (rodado pelo GitHub em 'Baixar fotos') encontra a imagem principal do item no Wikidata (campo wikidata) ou do artigo da Wikipédia em português (campo wikipedia), confere a licença na ficha do Wikimedia Commons, baixa, recorta e grava o crédito em fotos/creditos.json. 'chave' é a figura que a foto substitui: um emoji, 'ilu:nome' ou 'astro:nome'. 'rotulo' é conferido contra o nome do item encontrado, para não baixar a foto de outra coisa. 'arquivo' (opcional) fixa um arquivo do Commons escolhido à mão. recorte: 'disco' (astro em fundo preto) ou 'quadro' (foto quadrada). 'posicao' (opcional, só no quadro) diz que lado da foto manter no recorte: esquerda, direita, cima, baixo ou centro; sem ela, o recorte procura sozinho a parte mais chamativa. Uma chave pode ser o próprio emoji (a foto entra no lugar dele em todo o jogo), \"lua:cheia\" (as fases da Lua usam essa foto) ou \"mapa:mundo\" (mapa-múndi de satélite, recorte \"mapa\").",
+ "fotos": [
+  {
+   "chave": "astro:sol",
+   "titulo": "Sol",
+   "wikidata": "Q525",
+   "rotulo": "Sol",
+   "recorte": "disco"
+  },
+  {
+   "chave": "astro:mercurio",
+   "titulo": "Mercúrio",
+   "wikidata": "Q308",
+   "rotulo": "Mercúrio",
+   "recorte": "disco"
+  },
+  {
+   "chave": "astro:venus",
+   "titulo": "Vênus",
+   "wikidata": "Q313",
+   "rotulo": "Vénus",
+   "recorte": "disco"
+  },
+  {
+   "chave": "astro:terra",
+   "titulo": "Terra",
+   "arquivo": "The Earth seen from Apollo 17.jpg",
+   "recorte": "disco"
+  },
+  {
+   "chave": "astro:marte",
+   "titulo": "Marte",
+   "wikidata": "Q111",
+   "rotulo": "Marte",
+   "recorte": "disco"
+  },
+  {
+   "chave": "astro:jupiter",
+   "titulo": "Júpiter",
+   "wikidata": "Q319",
+   "rotulo": "Júpiter",
+   "recorte": "disco"
+  },
+  {
+   "chave": "astro:saturno",
+   "titulo": "Saturno",
+   "wikidata": "Q193",
+   "rotulo": "Saturno",
+   "recorte": "disco"
+  },
+  {
+   "chave": "astro:urano",
+   "titulo": "Urano",
+   "wikidata": "Q324",
+   "rotulo": "Urano",
+   "recorte": "disco"
+  },
+  {
+   "chave": "astro:netuno",
+   "titulo": "Netuno",
+   "wikidata": "Q332",
+   "rotulo": "Neptuno",
+   "recorte": "disco"
+  },
+  {
+   "chave": "astro:plutao",
+   "titulo": "Plutão",
+   "wikidata": "Q339",
+   "rotulo": "Plutão",
+   "recorte": "disco"
+  },
+  {
+   "chave": "ilu:onca",
+   "titulo": "Onça-pintada",
+   "wikipedia": "Onça-pintada",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "ilu:capivara",
+   "titulo": "Capivara",
+   "wikipedia": "Capivara",
+   "recorte": "quadro",
+   "posicao": "esquerda"
+  },
+  {
+   "chave": "ilu:tucano",
+   "titulo": "Tucano",
+   "wikipedia": "Tucano-toco",
+   "recorte": "quadro",
+   "posicao": "direita"
+  },
+  {
+   "chave": "ilu:tamandua",
+   "titulo": "Tamanduá-bandeira",
+   "wikipedia": "Tamanduá-bandeira",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "ilu:arara",
+   "titulo": "Arara-azul",
+   "wikipedia": "Arara-azul-grande",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "ilu:mico",
+   "titulo": "Mico-leão-dourado",
+   "wikipedia": "Mico-leão-dourado",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "ilu:lobo",
+   "titulo": "Lobo-guará",
+   "wikipedia": "Lobo-guará",
+   "recorte": "quadro",
+   "posicao": "direita"
+  },
+  {
+   "chave": "ilu:tuiuiu",
+   "titulo": "Tuiuiú",
+   "wikipedia": "Tuiuiú",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "ilu:boto",
+   "titulo": "Boto-cor-de-rosa",
+   "wikipedia": "Boto-cor-de-rosa",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "ilu:tatu",
+   "titulo": "Tatu-bola",
+   "wikipedia": "Tatu-bola",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "lua:cheia",
+   "titulo": "Lua cheia",
+   "arquivo": "FullMoon2010.jpg",
+   "recorte": "disco"
+  },
+  {
+   "chave": "mapa:mundo",
+   "titulo": "Mapa-múndi de satélite (NASA Blue Marble)",
+   "arquivo": "Land shallow topo 2048.jpg",
+   "recorte": "mapa"
+  },
+  {
+   "chave": "🐘",
+   "titulo": "Elefante",
+   "wikipedia": "Elefante-africano",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦁",
+   "titulo": "Leão",
+   "wikipedia": "Leão",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐶",
+   "titulo": "Cachorro",
+   "wikipedia": "Cão",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐕",
+   "titulo": "Cachorro",
+   "wikipedia": "Cão",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐄",
+   "titulo": "Vaca",
+   "wikipedia": "Vaca",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐮",
+   "titulo": "Vaca",
+   "wikipedia": "Vaca",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦒",
+   "titulo": "Girafa",
+   "wikipedia": "Girafa",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐔",
+   "titulo": "Galinha",
+   "wikipedia": "Galinha",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐓",
+   "titulo": "Galo",
+   "wikipedia": "Galo",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐥",
+   "titulo": "Pintinho",
+   "wikipedia": "Pinto",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐱",
+   "titulo": "Gato",
+   "wikipedia": "Gato",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐈",
+   "titulo": "Gato",
+   "wikipedia": "Gato",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐟",
+   "titulo": "Peixe",
+   "wikipedia": "Tilápia-do-nilo",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐠",
+   "titulo": "Peixe-palhaço",
+   "wikipedia": "Peixe-palhaço",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐰",
+   "titulo": "Coelho",
+   "wikipedia": "Coelho",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐒",
+   "titulo": "Macaco",
+   "wikipedia": "Macaco-prego",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐢",
+   "titulo": "Tartaruga",
+   "wikipedia": "Tartaruga-verde",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐻",
+   "titulo": "Urso",
+   "wikipedia": "Urso-pardo",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐝",
+   "titulo": "Abelha",
+   "wikipedia": "Abelha-europeia",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦓",
+   "titulo": "Zebra",
+   "wikipedia": "Zebra-da-planície",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦆",
+   "titulo": "Pato",
+   "wikipedia": "Pato-real",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐑",
+   "titulo": "Ovelha",
+   "wikipedia": "Ovelha",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐎",
+   "titulo": "Cavalo",
+   "wikipedia": "Cavalo",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦅",
+   "titulo": "Águia",
+   "wikipedia": "Águia-real",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦉",
+   "titulo": "Coruja",
+   "wikipedia": "Coruja-buraqueira",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐧",
+   "titulo": "Pinguim",
+   "wikipedia": "Pinguim-imperador",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐷",
+   "titulo": "Porco",
+   "wikipedia": "Porco",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐖",
+   "titulo": "Porco",
+   "wikipedia": "Porco",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐬",
+   "titulo": "Golfinho",
+   "wikipedia": "Golfinho-roaz",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐦",
+   "titulo": "Passarinho",
+   "wikipedia": "Pardal-doméstico",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐜",
+   "titulo": "Formiga",
+   "wikipedia": "Formiga",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐸",
+   "titulo": "Sapo",
+   "wikipedia": "Sapo-cururu",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦈",
+   "titulo": "Tubarão",
+   "wikipedia": "Tubarão-branco",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦋",
+   "titulo": "Borboleta",
+   "wikipedia": "Borboleta-monarca",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦇",
+   "titulo": "Morcego",
+   "wikipedia": "Morcego",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐌",
+   "titulo": "Caracol",
+   "wikipedia": "Caracol",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐭",
+   "titulo": "Rato",
+   "wikipedia": "Camundongo",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐅",
+   "titulo": "Tigre",
+   "wikipedia": "Tigre",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦥",
+   "titulo": "Bicho-preguiça",
+   "wikipedia": "Bicho-preguiça",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐙",
+   "titulo": "Polvo",
+   "wikipedia": "Polvo",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐳",
+   "titulo": "Baleia",
+   "wikipedia": "Baleia-jubarte",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐡",
+   "titulo": "Baiacu",
+   "wikipedia": "Baiacu",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐺",
+   "titulo": "Lobo",
+   "wikipedia": "Lobo",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐊",
+   "titulo": "Crocodilo",
+   "wikipedia": "Crocodilo-do-nilo",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦩",
+   "titulo": "Flamingo",
+   "wikipedia": "Flamingo",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦢",
+   "titulo": "Cisne",
+   "wikipedia": "Cisne-branco",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐼",
+   "titulo": "Panda",
+   "wikipedia": "Panda-gigante",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🦘",
+   "titulo": "Canguru",
+   "wikipedia": "Canguru-vermelho",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐨",
+   "titulo": "Coala",
+   "wikipedia": "Coala",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐫",
+   "titulo": "Camelo",
+   "wikipedia": "Camelo",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🕷️",
+   "titulo": "Aranha",
+   "wikipedia": "Caranguejeira",
+   "recorte": "quadro"
+  },
+  {
+   "chave": "🐍",
+   "titulo": "Cobra",
+   "wikipedia": "Jiboia",
+   "recorte": "quadro"
+  }
+ ]
 }

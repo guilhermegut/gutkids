@@ -10,7 +10,7 @@ body, button, input, select{ font-family: var(--fonte-nova); }
 .estimulo .el[data-tipo="blocos"]{width:clamp(150px,30vmin,290px);height:clamp(150px,30vmin,290px)}
 .estimulo .el[data-tipo="monstro"]{width:clamp(110px,20vmin,210px);height:clamp(110px,20vmin,210px)}
 .estimulo .el.largo[data-tipo="balanca"]{height:clamp(150px,32vmin,310px)}
-.estimulo .el.largo[data-tipo="mundo"],.estimulo .el.largo[data-tipo="regioes"]{height:clamp(150px,34vmin,340px)}
+.estimulo .el.largo[data-tipo="mundo"],.estimulo .el.largo[data-tipo="regioes"],.estimulo .el.largo[data-tipo="estado"]{height:clamp(150px,34vmin,340px)}
 .opcao .el[data-tipo="peca"],.opcao .el[data-tipo="sombra"],.opcao .el[data-tipo="metade"],.opcao .el[data-tipo="monstro"],.opcao .el[data-tipo="astro"]{width:84%;height:84%}
 .opcao.largo .el[data-tipo="balanca"]{height:calc(var(--opc)*.86)}
 /* Estímulo com mais de uma figura desenhada: cada figura mantém o seu quadrado */

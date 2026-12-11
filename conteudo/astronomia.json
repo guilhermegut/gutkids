@@ -11,10 +11,62 @@
   "dica": "Escute a pista de novo: ela fala da cor do planeta.",
   "revisar": "Esquema do Sistema Solar fora de escala (tamanhos e distâncias não são reais); a ordem dos planetas é a real.",
   "rodadas": [
-   {"fala": "O primeiro planeta, o mais perto do Sol, é pequeno e cinzento. Toque nele.", "estimulo": ["sistema:1"], "opcoes": ["astro:mercurio", "astro:jupiter", "astro:terra"], "certa": 0, "reforco": "Isso! É Mercúrio, o planeta mais perto do Sol.", "dica": "Procure o planeta pequeno e cinzento."},
-   {"fala": "O segundo planeta é clarinho e coberto de nuvens. Toque nele.", "estimulo": ["sistema:2"], "opcoes": ["astro:marte", "astro:venus", "astro:netuno"], "certa": 1, "reforco": "Isso! É Vênus, o planeta mais quente de todos.", "dica": "Procure o planeta coberto de nuvens claras."},
-   {"fala": "O terceiro planeta é azul e verde. É a nossa casa! Toque nele.", "estimulo": ["sistema:3"], "opcoes": ["astro:saturno", "astro:terra", "astro:marte"], "certa": 1, "reforco": "Isso! É a Terra, o planeta onde nós vivemos.", "dica": "Procure o planeta azul e verde."},
-   {"fala": "O quarto planeta é vermelho. Toque nele.", "estimulo": ["sistema:4"], "opcoes": ["astro:venus", "astro:jupiter", "astro:marte"], "certa": 2, "reforco": "Isso! É Marte, o planeta vermelho.", "dica": "Procure o planeta vermelho."}
+   {
+    "fala": "O primeiro planeta, o mais perto do Sol, é pequeno e cinzento. Toque nele.",
+    "estimulo": [
+     "sistema:1"
+    ],
+    "opcoes": [
+     "astro:mercurio",
+     "astro:jupiter",
+     "astro:terra"
+    ],
+    "certa": 0,
+    "reforco": "Isso! É Mercúrio, o planeta mais perto do Sol.",
+    "dica": "Procure o planeta pequeno e cinzento."
+   },
+   {
+    "fala": "O segundo planeta é clarinho e coberto de nuvens. Toque nele.",
+    "estimulo": [
+     "sistema:2"
+    ],
+    "opcoes": [
+     "astro:marte",
+     "astro:venus",
+     "astro:netuno"
+    ],
+    "certa": 1,
+    "reforco": "Isso! É Vênus, o planeta mais quente de todos.",
+    "dica": "Procure o planeta coberto de nuvens claras."
+   },
+   {
+    "fala": "O terceiro planeta é azul e verde. É a nossa casa! Toque nele.",
+    "estimulo": [
+     "sistema:3"
+    ],
+    "opcoes": [
+     "astro:saturno",
+     "astro:terra",
+     "astro:marte"
+    ],
+    "certa": 1,
+    "reforco": "Isso! É a Terra, o planeta onde nós vivemos.",
+    "dica": "Procure o planeta azul e verde."
+   },
+   {
+    "fala": "O quarto planeta é vermelho. Toque nele.",
+    "estimulo": [
+     "sistema:4"
+    ],
+    "opcoes": [
+     "astro:venus",
+     "astro:jupiter",
+     "astro:marte"
+    ],
+    "certa": 2,
+    "reforco": "Isso! É Marte, o planeta vermelho.",
+    "dica": "Procure o planeta vermelho."
+   }
   ]
  },
  {
@@ -29,10 +81,62 @@
   "dica": "Escute a pista de novo: ela fala do tamanho, da cor ou dos anéis.",
   "revisar": "Esquema do Sistema Solar fora de escala (tamanhos e distâncias não são reais); a ordem dos planetas é a real.",
   "rodadas": [
-   {"fala": "O quinto planeta é o maior de todos. Ele tem listras e uma mancha vermelha. Toque nele.", "estimulo": ["sistema:5"], "opcoes": ["astro:jupiter", "astro:mercurio", "astro:marte"], "certa": 0, "reforco": "Isso! É Júpiter, o maior planeta de todos.", "dica": "Procure o planeta maior, com listras."},
-   {"fala": "O sexto planeta tem anéis bem grandes em volta. Toque nele.", "estimulo": ["sistema:6"], "opcoes": ["astro:netuno", "astro:saturno", "astro:terra"], "certa": 1, "reforco": "Isso! É Saturno, o planeta dos anéis.", "dica": "Procure o planeta com anéis grandes."},
-   {"fala": "O sétimo planeta é azul-clarinho. Toque nele.", "estimulo": ["sistema:7"], "opcoes": ["astro:urano", "astro:marte", "astro:jupiter"], "certa": 0, "reforco": "Isso! É Urano. Ele gira deitado, de lado.", "dica": "Procure o planeta azul-clarinho."},
-   {"fala": "O oitavo planeta é o mais longe do Sol. Ele é azul. Toque nele.", "estimulo": ["sistema:8"], "opcoes": ["astro:venus", "astro:netuno", "astro:saturno"], "certa": 1, "reforco": "Isso! É Netuno, o planeta mais longe do Sol. Você conheceu os oito planetas!", "dica": "Procure o planeta azul."}
+   {
+    "fala": "O quinto planeta é o maior de todos. Ele tem listras e uma mancha vermelha. Toque nele.",
+    "estimulo": [
+     "sistema:5"
+    ],
+    "opcoes": [
+     "astro:jupiter",
+     "astro:mercurio",
+     "astro:marte"
+    ],
+    "certa": 0,
+    "reforco": "Isso! É Júpiter, o maior planeta de todos.",
+    "dica": "Procure o planeta maior, com listras."
+   },
+   {
+    "fala": "O sexto planeta tem anéis bem grandes em volta. Toque nele.",
+    "estimulo": [
+     "sistema:6"
+    ],
+    "opcoes": [
+     "astro:netuno",
+     "astro:saturno",
+     "astro:terra"
+    ],
+    "certa": 1,
+    "reforco": "Isso! É Saturno, o planeta dos anéis.",
+    "dica": "Procure o planeta com anéis grandes."
+   },
+   {
+    "fala": "O sétimo planeta é azul-clarinho. Toque nele.",
+    "estimulo": [
+     "sistema:7"
+    ],
+    "opcoes": [
+     "astro:urano",
+     "astro:marte",
+     "astro:jupiter"
+    ],
+    "certa": 0,
+    "reforco": "Isso! É Urano. Ele gira deitado, de lado.",
+    "dica": "Procure o planeta azul-clarinho."
+   },
+   {
+    "fala": "O oitavo planeta é o mais longe do Sol. Ele é azul. Toque nele.",
+    "estimulo": [
+     "sistema:8"
+    ],
+    "opcoes": [
+     "astro:venus",
+     "astro:netuno",
+     "astro:saturno"
+    ],
+    "certa": 1,
+    "reforco": "Isso! É Netuno, o planeta mais longe do Sol. Você conheceu os oito planetas!",
+    "dica": "Procure o planeta azul."
+   }
   ]
  },
  {
@@ -47,9 +151,45 @@
   "dica": "O Sol é amarelo e brilhante. A Lua é redonda e clarinha. A estrela tem pontas.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Toque no Sol.", "opcoes": ["astro:sol", "lua:cheia", {"v": "emoji:⭐", "nome": "estrela"}], "certa": 0, "reforco": "Isso! O Sol é uma estrela bem grande e quente!"},
-   {"fala": "Toque na Lua.", "opcoes": [{"v": "emoji:⭐", "nome": "estrela"}, "lua:cheia", "astro:sol"], "certa": 1, "reforco": "Isso! A Lua gira em volta da Terra."},
-   {"fala": "Toque na estrela.", "opcoes": ["lua:cheia", "astro:sol", {"v": "emoji:⭐", "nome": "estrela"}], "certa": 2, "reforco": "Isso! À noite, vemos muitas estrelas no céu."}
+   {
+    "fala": "Toque no Sol.",
+    "opcoes": [
+     "astro:sol",
+     "lua:cheia",
+     {
+      "v": "emoji:⭐",
+      "nome": "estrela"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! O Sol é uma estrela bem grande e quente!"
+   },
+   {
+    "fala": "Toque na Lua.",
+    "opcoes": [
+     {
+      "v": "emoji:⭐",
+      "nome": "estrela"
+     },
+     "lua:cheia",
+     "astro:sol"
+    ],
+    "certa": 1,
+    "reforco": "Isso! A Lua gira em volta da Terra."
+   },
+   {
+    "fala": "Toque na estrela.",
+    "opcoes": [
+     "lua:cheia",
+     "astro:sol",
+     {
+      "v": "emoji:⭐",
+      "nome": "estrela"
+     }
+    ],
+    "certa": 2,
+    "reforco": "Isso! À noite, vemos muitas estrelas no céu."
+   }
   ]
  },
  {
@@ -64,27 +204,36 @@
   "dica": "A lua cheia é redonda e clara. A lua nova é escura.",
   "revisar": "Fases desenhadas como vistas do Hemisfério Sul (quarto crescente iluminado à esquerda). Perto da Linha do Equador a Lua aparece mais \"deitada\". Validar com professor de Ciências.",
   "rodadas": [
-   {"fala": "Toque na lua cheia, redondinha e toda iluminada.", "opcoes": ["lua:cheia", "lua:nova", "lua:crescente"], "certa": 0, "reforco": "Isso! Na lua cheia, vemos a Lua inteira iluminada."},
-   {"fala": "Toque na lua nova. Ela fica escura e quase não aparece.", "opcoes": ["lua:crescente", "lua:cheia", "lua:nova"], "certa": 2, "reforco": "Isso! Na lua nova, quase não vemos a Lua no céu."},
-   {"fala": "Às vezes a Lua aparece só pela metade. Toque nela.", "opcoes": ["lua:cheia", "lua:crescente", "lua:nova"], "certa": 1, "reforco": "Isso! A Lua muda de forma um pouquinho a cada noite."}
-  ]
- },
- {
-  "id": "ast-45-05",
-  "categoria": "astronomia",
-  "perfil": "4-5",
-  "mecanica": "contar",
-  "titulo": "Conte os planetas",
-  "figura": "astro:jupiter",
-  "figuraNome": "de Júpiter",
-  "instrucao": "Toque em cada figura para contar. Depois toque no número certo.",
-  "dica": "Toque em uma de cada vez e conte junto comigo.",
-  "revisar": "",
-  "rodadas": [
-   {"fala": "Quantos planetas tem aqui?", "grupos": [{"v": "astro:terra", "n": 1}, {"v": "astro:marte", "n": 1}, {"v": "astro:jupiter", "n": 1}], "opcoes": [2, 3, 4], "certa": 3, "reforco": "Isso! Três planetas!"},
-   {"fala": "Quantos planetas agora?", "grupos": [{"v": "astro:mercurio", "n": 1}, {"v": "astro:venus", "n": 1}, {"v": "astro:terra", "n": 1}, {"v": "astro:marte", "n": 1}], "opcoes": [3, 4, 5], "certa": 4, "reforco": "Isso! Quatro planetas!"},
-   {"fala": "E agora, quantos planetas?", "grupos": [{"v": "astro:jupiter", "n": 1}, {"v": "astro:saturno", "n": 1}, {"v": "astro:urano", "n": 1}, {"v": "astro:netuno", "n": 1}, {"v": "astro:terra", "n": 1}], "opcoes": [4, 5, 6], "certa": 5, "reforco": "Isso! Cinco planetas!"},
-   {"fala": "Estes são todos os planetas do Sistema Solar. Quantos são? Conte bem devagar.", "grupos": [{"v": "astro:mercurio", "n": 1}, {"v": "astro:venus", "n": 1}, {"v": "astro:terra", "n": 1}, {"v": "astro:marte", "n": 1}, {"v": "astro:jupiter", "n": 1}, {"v": "astro:saturno", "n": 1}, {"v": "astro:urano", "n": 1}, {"v": "astro:netuno", "n": 1}], "opcoes": [7, 8, 9], "certa": 8, "reforco": "Isso! O Sistema Solar tem oito planetas!"}
+   {
+    "fala": "Toque na lua cheia, redondinha e toda iluminada.",
+    "opcoes": [
+     "lua:cheia",
+     "lua:nova",
+     "lua:crescente"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Na lua cheia, vemos a Lua inteira iluminada."
+   },
+   {
+    "fala": "Toque na lua nova. Ela fica escura e quase não aparece.",
+    "opcoes": [
+     "lua:crescente",
+     "lua:cheia",
+     "lua:nova"
+    ],
+    "certa": 2,
+    "reforco": "Isso! Na lua nova, quase não vemos a Lua no céu."
+   },
+   {
+    "fala": "Às vezes a Lua aparece só pela metade. Toque nela.",
+    "opcoes": [
+     "lua:cheia",
+     "lua:crescente",
+     "lua:nova"
+    ],
+    "certa": 1,
+    "reforco": "Isso! A Lua muda de forma um pouquinho a cada noite."
+   }
   ]
  },
  {
@@ -99,8 +248,40 @@
   "dica": "Tente lembrar onde estava cada figura.",
   "revisar": "",
   "rodadas": [
-   {"pares": [["astro:sol", "astro:sol"], ["astro:terra", "astro:terra"], ["astro:saturno", "astro:saturno"]], "reforco": "Você achou todos os pares!"},
-   {"pares": [["lua:cheia", "lua:cheia"], ["astro:marte", "astro:marte"], ["astro:jupiter", "astro:jupiter"]], "reforco": "Você achou todos os pares!"}
+   {
+    "pares": [
+     [
+      "astro:sol",
+      "astro:sol"
+     ],
+     [
+      "astro:terra",
+      "astro:terra"
+     ],
+     [
+      "astro:saturno",
+      "astro:saturno"
+     ]
+    ],
+    "reforco": "Você achou todos os pares!"
+   },
+   {
+    "pares": [
+     [
+      "lua:cheia",
+      "lua:cheia"
+     ],
+     [
+      "astro:marte",
+      "astro:marte"
+     ],
+     [
+      "astro:jupiter",
+      "astro:jupiter"
+     ]
+    ],
+    "reforco": "Você achou todos os pares!"
+   }
   ]
  },
  {
@@ -115,7 +296,51 @@
   "dica": "Pense: isso acontece quando o céu está claro ou escuro?",
   "revisar": "",
   "rodadas": [
-   {"grupos": [{"v": "ilu:ceu", "nome": "dia"}, {"v": "ilu:noite", "nome": "noite"}], "itens": [{"v": "astro:sol", "nome": "Sol", "g": 0}, {"v": "emoji:🌅", "nome": "nascer do sol", "g": 0}, {"v": "emoji:🥣", "nome": "café da manhã", "g": 0}, {"v": "emoji:⭐", "nome": "estrelas", "g": 1}, {"v": "emoji:🛌", "nome": "hora de dormir", "g": 1}, {"v": "emoji:🌌", "nome": "céu estrelado", "g": 1}], "reforco": "Muito bem! O Sol aparece de dia e as estrelas, à noite!"}
+   {
+    "grupos": [
+     {
+      "v": "ilu:ceu",
+      "nome": "dia"
+     },
+     {
+      "v": "ilu:noite",
+      "nome": "noite"
+     }
+    ],
+    "itens": [
+     {
+      "v": "astro:sol",
+      "nome": "Sol",
+      "g": 0
+     },
+     {
+      "v": "emoji:🌅",
+      "nome": "nascer do sol",
+      "g": 0
+     },
+     {
+      "v": "emoji:🥣",
+      "nome": "café da manhã",
+      "g": 0
+     },
+     {
+      "v": "emoji:⭐",
+      "nome": "estrelas",
+      "g": 1
+     },
+     {
+      "v": "emoji:🛌",
+      "nome": "hora de dormir",
+      "g": 1
+     },
+     {
+      "v": "emoji:🌌",
+      "nome": "céu estrelado",
+      "g": 1
+     }
+    ],
+    "reforco": "Muito bem! O Sol aparece de dia e as estrelas, à noite!"
+   }
   ]
  },
  {
@@ -130,24 +355,79 @@
   "dica": "Depois do dia vem a noite, e depois da noite vem o dia.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Dia, noite, dia, noite... e depois?", "itens": [{"v": "ilu:ceu", "nome": "dia"}, {"v": "ilu:noite", "nome": "noite"}, {"v": "ilu:ceu", "nome": "dia"}, {"v": "ilu:noite", "nome": "noite"}, "?"], "opcoes": [{"v": "ilu:noite", "nome": "noite"}, {"v": "ilu:ceu", "nome": "dia"}, {"v": "emoji:🌈", "nome": "arco-íris"}], "certa": 1, "reforco": "Isso! Depois da noite vem o dia!"},
-   {"fala": "O Sol nasce, depois é dia, depois o Sol se põe. E depois?", "itens": [{"v": "emoji:🌅", "nome": "nascer do sol"}, {"v": "ilu:ceu", "nome": "dia"}, {"v": "emoji:🌇", "nome": "pôr do sol"}, "?"], "sep": "→", "opcoes": [{"v": "ilu:ceu", "nome": "dia"}, {"v": "emoji:🌅", "nome": "nascer do sol"}, {"v": "ilu:noite", "nome": "noite"}], "certa": 2, "reforco": "Isso! Depois que o Sol se põe, chega a noite!"}
-  ]
- },
- {
-  "id": "ast-45-09",
-  "categoria": "astronomia",
-  "perfil": "4-5",
-  "mecanica": "tracar",
-  "titulo": "Traçar no céu",
-  "figura": "emoji:🌟",
-  "figuraNome": "da estrela brilhante",
-  "instrucao": "Trace o desenho com o dedo. Comece na bolinha verde e siga a setinha.",
-  "dica": "Coloque o dedo na bolinha verde e vá devagar pelo caminho de pontinhos.",
-  "revisar": "",
-  "rodadas": [
-   {"fala": "Trace a estrela. Comece na bolinha verde.", "forma": "ESTRELA", "imagem": {"v": "emoji:⭐", "nome": "estrela"}, "palavra": "estrela", "reforco": "Isso! Você desenhou uma estrela!"},
-   {"fala": "Agora trace o Sol, redondo como um círculo.", "forma": "CIRCULO", "imagem": "astro:sol", "palavra": "Sol", "reforco": "Isso! Você desenhou o Sol!"}
+   {
+    "fala": "Dia, noite, dia, noite... e depois?",
+    "itens": [
+     {
+      "v": "ilu:ceu",
+      "nome": "dia"
+     },
+     {
+      "v": "ilu:noite",
+      "nome": "noite"
+     },
+     {
+      "v": "ilu:ceu",
+      "nome": "dia"
+     },
+     {
+      "v": "ilu:noite",
+      "nome": "noite"
+     },
+     "?"
+    ],
+    "opcoes": [
+     {
+      "v": "ilu:noite",
+      "nome": "noite"
+     },
+     {
+      "v": "ilu:ceu",
+      "nome": "dia"
+     },
+     {
+      "v": "emoji:🌈",
+      "nome": "arco-íris"
+     }
+    ],
+    "certa": 1,
+    "reforco": "Isso! Depois da noite vem o dia!"
+   },
+   {
+    "fala": "O Sol nasce, depois é dia, depois o Sol se põe. E depois?",
+    "itens": [
+     {
+      "v": "emoji:🌅",
+      "nome": "nascer do sol"
+     },
+     {
+      "v": "ilu:ceu",
+      "nome": "dia"
+     },
+     {
+      "v": "emoji:🌇",
+      "nome": "pôr do sol"
+     },
+     "?"
+    ],
+    "sep": "→",
+    "opcoes": [
+     {
+      "v": "ilu:ceu",
+      "nome": "dia"
+     },
+     {
+      "v": "emoji:🌅",
+      "nome": "nascer do sol"
+     },
+     {
+      "v": "ilu:noite",
+      "nome": "noite"
+     }
+    ],
+    "certa": 2,
+    "reforco": "Isso! Depois que o Sol se põe, chega a noite!"
+   }
   ]
  },
  {
@@ -162,9 +442,78 @@
   "dica": "Olhe para onde o foguete precisa ir e escolha uma seta de cada vez.",
   "revisar": "",
   "rodadas": [
-   {"grade": [3, 3], "inicio": [0, 2], "objetivo": [0, 0], "personagem": "emoji:🚀", "alvo": "lua:cheia", "max": 3, "reforco": "Isso! O foguete chegou à Lua!"},
-   {"grade": [3, 3], "inicio": [0, 2], "objetivo": [2, 1], "obstaculos": [[0, 1], [1, 1]], "personagem": "emoji:🚀", "alvo": "lua:cheia", "obstaculo": "emoji:☁️", "max": 3, "reforco": "Isso! Desviou das nuvens!"},
-   {"grade": [3, 3], "inicio": [2, 2], "objetivo": [0, 1], "obstaculos": [[1, 1]], "personagem": "emoji:🚀", "alvo": "lua:cheia", "obstaculo": "emoji:☁️", "max": 3, "reforco": "Isso! Você é um ótimo piloto!"}
+   {
+    "grade": [
+     3,
+     3
+    ],
+    "inicio": [
+     0,
+     2
+    ],
+    "objetivo": [
+     0,
+     0
+    ],
+    "personagem": "emoji:🚀",
+    "alvo": "lua:cheia",
+    "max": 3,
+    "reforco": "Isso! O foguete chegou à Lua!"
+   },
+   {
+    "grade": [
+     3,
+     3
+    ],
+    "inicio": [
+     0,
+     2
+    ],
+    "objetivo": [
+     2,
+     1
+    ],
+    "obstaculos": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "personagem": "emoji:🚀",
+    "alvo": "lua:cheia",
+    "obstaculo": "emoji:☁️",
+    "max": 3,
+    "reforco": "Isso! Desviou das nuvens!"
+   },
+   {
+    "grade": [
+     3,
+     3
+    ],
+    "inicio": [
+     2,
+     2
+    ],
+    "objetivo": [
+     0,
+     1
+    ],
+    "obstaculos": [
+     [
+      1,
+      1
+     ]
+    ],
+    "personagem": "emoji:🚀",
+    "alvo": "lua:cheia",
+    "obstaculo": "emoji:☁️",
+    "max": 3,
+    "reforco": "Isso! Você é um ótimo piloto!"
+   }
   ]
  },
  {
@@ -179,14 +528,190 @@
   "dica": "A ordem é: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno.",
   "revisar": "Esquema do Sistema Solar fora de escala (tamanhos e distâncias não são reais); a ordem dos planetas é a real.",
   "rodadas": [
-   {"fala": "Primeira parada: o planeta mais perto do Sol. Ele é o menor de todos e cheio de crateras. Qual é?", "estimulo": ["sistema:1"], "opcoes": [{"v": "astro:mercurio", "legenda": "Mercúrio"}, {"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:netuno", "legenda": "Netuno"}], "certa": 0, "reforco": "Isso! Mercúrio é o menor planeta e o mais perto do Sol.", "dica": "É o planeta pequeno e cinzento."},
-   {"fala": "Segunda parada: um planeta coberto de nuvens grossas. É o mais quente de todos. Qual é?", "estimulo": ["sistema:2"], "opcoes": [{"v": "astro:terra", "legenda": "Terra"}, {"v": "astro:venus", "legenda": "Vênus"}, {"v": "astro:urano", "legenda": "Urano"}], "certa": 1, "reforco": "Isso! Vênus é ainda mais quente que Mercúrio, porque suas nuvens prendem o calor.", "dica": "É o planeta coberto de nuvens claras."},
-   {"fala": "Terceira parada: o único planeta onde sabemos que existe vida. Qual é?", "estimulo": ["sistema:3"], "opcoes": [{"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:jupiter", "legenda": "Júpiter"}, {"v": "astro:terra", "legenda": "Terra"}], "certa": 2, "reforco": "Isso! A Terra tem água, ar e vida. É a nossa casa.", "dica": "É o planeta azul e verde."},
-   {"fala": "Quarta parada: o planeta vermelho, com poeira cor de ferrugem. Qual é?", "estimulo": ["sistema:4"], "opcoes": [{"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:venus", "legenda": "Vênus"}, {"v": "astro:saturno", "legenda": "Saturno"}], "certa": 0, "reforco": "Isso! Marte é vermelho e já foi visitado por robôs exploradores.", "dica": "É o planeta vermelho."},
-   {"fala": "Quinta parada: o maior planeta do Sistema Solar. Qual é?", "estimulo": ["sistema:5"], "opcoes": [{"v": "astro:saturno", "legenda": "Saturno"}, {"v": "astro:jupiter", "legenda": "Júpiter"}, {"v": "astro:terra", "legenda": "Terra"}], "certa": 1, "reforco": "Isso! Júpiter é tão grande que caberiam mais de mil Terras dentro dele.", "dica": "É o maior, com listras e uma mancha vermelha."},
-   {"fala": "Sexta parada: um planeta gigante com anéis enormes. Qual é?", "estimulo": ["sistema:6"], "opcoes": [{"v": "astro:urano", "legenda": "Urano"}, {"v": "astro:saturno", "legenda": "Saturno"}, {"v": "astro:netuno", "legenda": "Netuno"}], "certa": 1, "reforco": "Isso! Os anéis de Saturno são feitos de pedaços de gelo e de rocha.", "dica": "Procure os anéis grandes e amarelados."},
-   {"fala": "Sétima parada: um planeta azul-claro que gira deitado, de lado. Qual é?", "estimulo": ["sistema:7"], "opcoes": [{"v": "astro:urano", "legenda": "Urano"}, {"v": "astro:mercurio", "legenda": "Mercúrio"}, {"v": "astro:jupiter", "legenda": "Júpiter"}], "certa": 0, "reforco": "Isso! Urano gira deitado, como uma bola rolando.", "dica": "É o planeta azul-clarinho."},
-   {"fala": "Última parada: o planeta mais longe do Sol, azul e cheio de ventos fortes. Qual é?", "estimulo": ["sistema:8"], "opcoes": [{"v": "astro:netuno", "legenda": "Netuno"}, {"v": "astro:terra", "legenda": "Terra"}, {"v": "astro:marte", "legenda": "Marte"}], "certa": 0, "reforco": "Isso! Netuno é o planeta mais longe do Sol. Você conheceu os oito planetas, em ordem!", "dica": "É o planeta todo azul, sem continentes."}
+   {
+    "fala": "Primeira parada: o planeta mais perto do Sol. Ele é o menor de todos e cheio de crateras. Qual é?",
+    "estimulo": [
+     "sistema:1"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio"
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:netuno",
+      "legenda": "Netuno"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! Mercúrio é o menor planeta e o mais perto do Sol.",
+    "dica": "É o planeta pequeno e cinzento."
+   },
+   {
+    "fala": "Segunda parada: um planeta coberto de nuvens grossas. É o mais quente de todos. Qual é?",
+    "estimulo": [
+     "sistema:2"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "astro:venus",
+      "legenda": "Vênus"
+     },
+     {
+      "v": "astro:urano",
+      "legenda": "Urano"
+     }
+    ],
+    "certa": 1,
+    "reforco": "Isso! Vênus é ainda mais quente que Mercúrio, porque suas nuvens prendem o calor.",
+    "dica": "É o planeta coberto de nuvens claras."
+   },
+   {
+    "fala": "Terceira parada: o único planeta onde sabemos que existe vida. Qual é?",
+    "estimulo": [
+     "sistema:3"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     }
+    ],
+    "certa": 2,
+    "reforco": "Isso! A Terra tem água, ar e vida. É a nossa casa.",
+    "dica": "É o planeta azul e verde."
+   },
+   {
+    "fala": "Quarta parada: o planeta vermelho, com poeira cor de ferrugem. Qual é?",
+    "estimulo": [
+     "sistema:4"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:venus",
+      "legenda": "Vênus"
+     },
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! Marte é vermelho e já foi visitado por robôs exploradores.",
+    "dica": "É o planeta vermelho."
+   },
+   {
+    "fala": "Quinta parada: o maior planeta do Sistema Solar. Qual é?",
+    "estimulo": [
+     "sistema:5"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     }
+    ],
+    "certa": 1,
+    "reforco": "Isso! Júpiter é tão grande que caberiam mais de mil Terras dentro dele.",
+    "dica": "É o maior, com listras e uma mancha vermelha."
+   },
+   {
+    "fala": "Sexta parada: um planeta gigante com anéis enormes. Qual é?",
+    "estimulo": [
+     "sistema:6"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:urano",
+      "legenda": "Urano"
+     },
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno"
+     },
+     {
+      "v": "astro:netuno",
+      "legenda": "Netuno"
+     }
+    ],
+    "certa": 1,
+    "reforco": "Isso! Os anéis de Saturno são feitos de pedaços de gelo e de rocha.",
+    "dica": "Procure os anéis grandes e amarelados."
+   },
+   {
+    "fala": "Sétima parada: um planeta azul-claro que gira deitado, de lado. Qual é?",
+    "estimulo": [
+     "sistema:7"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:urano",
+      "legenda": "Urano"
+     },
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! Urano gira deitado, como uma bola rolando.",
+    "dica": "É o planeta azul-clarinho."
+   },
+   {
+    "fala": "Última parada: o planeta mais longe do Sol, azul e cheio de ventos fortes. Qual é?",
+    "estimulo": [
+     "sistema:8"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:netuno",
+      "legenda": "Netuno"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! Netuno é o planeta mais longe do Sol. Você conheceu os oito planetas, em ordem!",
+    "dica": "É o planeta todo azul, sem continentes."
+   }
   ]
  },
  {
@@ -201,10 +726,138 @@
   "dica": "A ordem é: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno.",
   "revisar": "",
   "rodadas": [
-   {"itens": [{"v": "astro:mercurio", "legenda": "Mercúrio"}, {"v": "astro:venus", "legenda": "Vênus"}, {"v": "astro:terra", "legenda": "Terra"}, "?"], "opcoes": [{"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:jupiter", "legenda": "Júpiter"}, {"v": "astro:netuno", "legenda": "Netuno"}], "certa": 0, "reforco": "Isso! Depois da Terra vem Marte!"},
-   {"itens": [{"v": "astro:jupiter", "legenda": "Júpiter"}, {"v": "astro:saturno", "legenda": "Saturno"}, "?", {"v": "astro:netuno", "legenda": "Netuno"}], "opcoes": [{"v": "astro:terra", "legenda": "Terra"}, {"v": "astro:urano", "legenda": "Urano"}, {"v": "astro:marte", "legenda": "Marte"}], "certa": 1, "reforco": "Isso! Entre Saturno e Netuno fica Urano!"},
-   {"itens": [{"v": "astro:terra", "legenda": "Terra"}, {"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:jupiter", "legenda": "Júpiter"}, "?"], "opcoes": [{"v": "astro:mercurio", "legenda": "Mercúrio"}, {"v": "astro:venus", "legenda": "Vênus"}, {"v": "astro:saturno", "legenda": "Saturno"}], "certa": 2, "reforco": "Isso! Depois de Júpiter vem Saturno!"},
-   {"itens": ["?", {"v": "astro:venus", "legenda": "Vênus"}, {"v": "astro:terra", "legenda": "Terra"}, {"v": "astro:marte", "legenda": "Marte"}], "opcoes": [{"v": "astro:mercurio", "legenda": "Mercúrio"}, {"v": "astro:urano", "legenda": "Urano"}, {"v": "astro:jupiter", "legenda": "Júpiter"}], "certa": 0, "reforco": "Isso! Mercúrio é o primeiro, o mais perto do Sol!"}
+   {
+    "itens": [
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio"
+     },
+     {
+      "v": "astro:venus",
+      "legenda": "Vênus"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     "?"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     {
+      "v": "astro:netuno",
+      "legenda": "Netuno"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! Depois da Terra vem Marte!"
+   },
+   {
+    "itens": [
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno"
+     },
+     "?",
+     {
+      "v": "astro:netuno",
+      "legenda": "Netuno"
+     }
+    ],
+    "opcoes": [
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "astro:urano",
+      "legenda": "Urano"
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     }
+    ],
+    "certa": 1,
+    "reforco": "Isso! Entre Saturno e Netuno fica Urano!"
+   },
+   {
+    "itens": [
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     "?"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio"
+     },
+     {
+      "v": "astro:venus",
+      "legenda": "Vênus"
+     },
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno"
+     }
+    ],
+    "certa": 2,
+    "reforco": "Isso! Depois de Júpiter vem Saturno!"
+   },
+   {
+    "itens": [
+     "?",
+     {
+      "v": "astro:venus",
+      "legenda": "Vênus"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     }
+    ],
+    "opcoes": [
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio"
+     },
+     {
+      "v": "astro:urano",
+      "legenda": "Urano"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! Mercúrio é o primeiro, o mais perto do Sol!"
+   }
   ]
  },
  {
@@ -219,11 +872,101 @@
   "dica": "Lembre: Marte é vermelho, Júpiter é o maior, Saturno tem anéis bem visíveis e Mercúrio é o mais perto do Sol.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Qual é o planeta vermelho?", "opcoes": [{"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:netuno", "legenda": "Netuno"}, {"v": "astro:venus", "legenda": "Vênus"}], "certa": 0, "reforco": "Isso! Marte é chamado de planeta vermelho."},
-   {"fala": "Qual é o maior planeta do Sistema Solar?", "opcoes": [{"v": "astro:terra", "legenda": "Terra"}, {"v": "astro:jupiter", "legenda": "Júpiter"}, {"v": "astro:mercurio", "legenda": "Mercúrio"}], "certa": 1, "reforco": "Isso! Júpiter é o maior planeta do Sistema Solar."},
-   {"fala": "Qual planeta é famoso pelos seus anéis?", "opcoes": [{"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:terra", "legenda": "Terra"}, {"v": "astro:saturno", "legenda": "Saturno"}], "certa": 2, "reforco": "Isso! Saturno tem anéis enormes e fáceis de ver."},
-   {"fala": "Em qual planeta nós vivemos?", "opcoes": [{"v": "astro:terra", "legenda": "Terra"}, {"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:urano", "legenda": "Urano"}], "certa": 0, "reforco": "Isso! A Terra é o nosso planeta."},
-   {"fala": "Qual planeta fica mais perto do Sol?", "opcoes": [{"v": "astro:netuno", "legenda": "Netuno"}, {"v": "astro:mercurio", "legenda": "Mercúrio"}, {"v": "astro:terra", "legenda": "Terra"}], "certa": 1, "reforco": "Isso! Mercúrio é o planeta mais perto do Sol."}
+   {
+    "fala": "Qual é o planeta vermelho?",
+    "opcoes": [
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:netuno",
+      "legenda": "Netuno"
+     },
+     {
+      "v": "astro:venus",
+      "legenda": "Vênus"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! Marte é chamado de planeta vermelho."
+   },
+   {
+    "fala": "Qual é o maior planeta do Sistema Solar?",
+    "opcoes": [
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio"
+     }
+    ],
+    "certa": 1,
+    "reforco": "Isso! Júpiter é o maior planeta do Sistema Solar."
+   },
+   {
+    "fala": "Qual planeta é famoso pelos seus anéis?",
+    "opcoes": [
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno"
+     }
+    ],
+    "certa": 2,
+    "reforco": "Isso! Saturno tem anéis enormes e fáceis de ver."
+   },
+   {
+    "fala": "Em qual planeta nós vivemos?",
+    "opcoes": [
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:urano",
+      "legenda": "Urano"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! A Terra é o nosso planeta."
+   },
+   {
+    "fala": "Qual planeta fica mais perto do Sol?",
+    "opcoes": [
+     {
+      "v": "astro:netuno",
+      "legenda": "Netuno"
+     },
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     }
+    ],
+    "certa": 1,
+    "reforco": "Isso! Mercúrio é o planeta mais perto do Sol."
+   }
   ]
  },
  {
@@ -238,8 +981,48 @@
   "dica": "Toque no nome para ouvir. Marte é vermelho e Saturno tem anéis.",
   "revisar": "",
   "rodadas": [
-   {"pares": [["astro:marte", "txt:MARTE"], ["astro:saturno", "txt:SATURNO"], ["astro:terra", "txt:TERRA"], ["astro:jupiter", "txt:JÚPITER"]], "reforco": "Muito bem!"},
-   {"pares": [["astro:mercurio", "txt:MERCÚRIO"], ["astro:venus", "txt:VÊNUS"], ["astro:urano", "txt:URANO"], ["astro:netuno", "txt:NETUNO"]], "reforco": "Muito bem! Você conhece os oito planetas!"}
+   {
+    "pares": [
+     [
+      "astro:marte",
+      "txt:MARTE"
+     ],
+     [
+      "astro:saturno",
+      "txt:SATURNO"
+     ],
+     [
+      "astro:terra",
+      "txt:TERRA"
+     ],
+     [
+      "astro:jupiter",
+      "txt:JÚPITER"
+     ]
+    ],
+    "reforco": "Muito bem!"
+   },
+   {
+    "pares": [
+     [
+      "astro:mercurio",
+      "txt:MERCÚRIO"
+     ],
+     [
+      "astro:venus",
+      "txt:VÊNUS"
+     ],
+     [
+      "astro:urano",
+      "txt:URANO"
+     ],
+     [
+      "astro:netuno",
+      "txt:NETUNO"
+     ]
+    ],
+    "reforco": "Muito bem! Você conhece os oito planetas!"
+   }
   ]
  },
  {
@@ -254,10 +1037,46 @@
   "dica": "Lua nova: não vemos a parte iluminada. Lua cheia: vemos a Lua inteira iluminada. Crescente e minguante: só metade.",
   "revisar": "Fases desenhadas como vistas do Hemisfério Sul (quarto crescente iluminado à esquerda). Perto da Linha do Equador a Lua aparece mais 'deitada'. Validar com professor de Ciências.",
   "rodadas": [
-   {"fala": "Toque na lua cheia.", "opcoes": ["lua:cheia", "lua:nova", "lua:crescente"], "certa": 0, "reforco": "Isso! Na lua cheia vemos a Lua inteira iluminada."},
-   {"fala": "Toque na lua nova.", "opcoes": ["lua:crescente", "lua:nova", "lua:cheia"], "certa": 1, "reforco": "Isso! Na lua nova quase não vemos a Lua."},
-   {"fala": "Toque no quarto crescente.", "opcoes": ["lua:minguante", "lua:cheia", "lua:crescente"], "certa": 2, "reforco": "Isso! No quarto crescente vemos metade da Lua iluminada."},
-   {"fala": "Toque no quarto minguante.", "opcoes": ["lua:minguante", "lua:crescente", "lua:nova"], "certa": 0, "reforco": "Isso! Este é o quarto minguante."}
+   {
+    "fala": "Toque na lua cheia.",
+    "opcoes": [
+     "lua:cheia",
+     "lua:nova",
+     "lua:crescente"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Na lua cheia vemos a Lua inteira iluminada."
+   },
+   {
+    "fala": "Toque na lua nova.",
+    "opcoes": [
+     "lua:crescente",
+     "lua:nova",
+     "lua:cheia"
+    ],
+    "certa": 1,
+    "reforco": "Isso! Na lua nova quase não vemos a Lua."
+   },
+   {
+    "fala": "Toque no quarto crescente.",
+    "opcoes": [
+     "lua:minguante",
+     "lua:cheia",
+     "lua:crescente"
+    ],
+    "certa": 2,
+    "reforco": "Isso! No quarto crescente vemos metade da Lua iluminada."
+   },
+   {
+    "fala": "Toque no quarto minguante.",
+    "opcoes": [
+     "lua:minguante",
+     "lua:crescente",
+     "lua:nova"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Este é o quarto minguante."
+   }
   ]
  },
  {
@@ -272,9 +1091,54 @@
   "dica": "A ordem é: lua nova, quarto crescente, lua cheia, quarto minguante, e começa de novo.",
   "revisar": "Mesma convenção do Hemisfério Sul da atividade Fases da Lua.",
   "rodadas": [
-   {"itens": ["lua:nova", "lua:crescente", "lua:cheia", "?"], "sep": "→", "opcoes": ["lua:minguante", "lua:nova", "lua:crescente"], "certa": 0, "reforco": "Isso! Depois da cheia vem o quarto minguante."},
-   {"itens": ["lua:cheia", "lua:minguante", "?", "lua:crescente"], "sep": "→", "opcoes": ["lua:cheia", "lua:nova", "lua:minguante"], "certa": 1, "reforco": "Isso! Depois do minguante vem a lua nova."},
-   {"itens": ["?", "lua:cheia", "lua:minguante", "lua:nova"], "sep": "→", "opcoes": ["lua:nova", "lua:minguante", "lua:crescente"], "certa": 2, "reforco": "Isso! Antes da cheia vem o quarto crescente."}
+   {
+    "itens": [
+     "lua:nova",
+     "lua:crescente",
+     "lua:cheia",
+     "?"
+    ],
+    "sep": "→",
+    "opcoes": [
+     "lua:minguante",
+     "lua:nova",
+     "lua:crescente"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Depois da cheia vem o quarto minguante."
+   },
+   {
+    "itens": [
+     "lua:cheia",
+     "lua:minguante",
+     "?",
+     "lua:crescente"
+    ],
+    "sep": "→",
+    "opcoes": [
+     "lua:cheia",
+     "lua:nova",
+     "lua:minguante"
+    ],
+    "certa": 1,
+    "reforco": "Isso! Depois do minguante vem a lua nova."
+   },
+   {
+    "itens": [
+     "?",
+     "lua:cheia",
+     "lua:minguante",
+     "lua:nova"
+    ],
+    "sep": "→",
+    "opcoes": [
+     "lua:nova",
+     "lua:minguante",
+     "lua:crescente"
+    ],
+    "certa": 2,
+    "reforco": "Isso! Antes da cheia vem o quarto crescente."
+   }
   ]
  },
  {
@@ -289,43 +1153,62 @@
   "dica": "Os quatro planetas mais perto do Sol são rochosos. Os quatro mais longe são gigantes, feitos principalmente de gases e gelo.",
   "revisar": "",
   "rodadas": [
-   {"grupos": [{"v": "emoji:🪨", "nome": "planetas rochosos", "legenda": "rochosos"}, {"v": "txt:GIGANTES", "nome": "planetas gigantes"}], "itens": [{"v": "astro:mercurio", "legenda": "Mercúrio", "g": 0}, {"v": "astro:venus", "legenda": "Vênus", "g": 0}, {"v": "astro:terra", "legenda": "Terra", "g": 0}, {"v": "astro:marte", "legenda": "Marte", "g": 0}, {"v": "astro:jupiter", "legenda": "Júpiter", "g": 1}, {"v": "astro:saturno", "legenda": "Saturno", "g": 1}, {"v": "astro:urano", "legenda": "Urano", "g": 1}, {"v": "astro:netuno", "legenda": "Netuno", "g": 1}], "reforco": "Muito bem! Quatro rochosos e quatro gigantes!"}
-  ]
- },
- {
-  "id": "ast-67-08",
-  "categoria": "astronomia",
-  "perfil": "6-7",
-  "mecanica": "montar",
-  "titulo": "Nome do planeta",
-  "figura": "emoji:🔭",
-  "figuraNome": "do telescópio",
-  "instrucao": "Toque nas sílabas na ordem certa para escrever o nome do planeta.",
-  "dica": "Bata uma palma em cada sílaba do nome.",
-  "revisar": "",
-  "rodadas": [
-   {"fala": "Escreva Marte.", "imagem": "astro:marte", "palavra": "Marte", "alvo": ["MAR", "TE"], "extras": ["TA"], "reforco": "Isso! Marte!"},
-   {"fala": "Escreva Terra.", "imagem": "astro:terra", "palavra": "Terra", "alvo": ["TER", "RA"], "extras": ["TE"], "reforco": "Isso! Terra!"},
-   {"fala": "Escreva Saturno.", "imagem": "astro:saturno", "palavra": "Saturno", "alvo": ["SA", "TUR", "NO"], "extras": ["SO"], "reforco": "Isso! Saturno!"},
-   {"fala": "Escreva Netuno.", "imagem": "astro:netuno", "palavra": "Netuno", "alvo": ["NE", "TU", "NO"], "extras": ["NA"], "reforco": "Isso! Netuno!"},
-   {"fala": "Escreva Vênus.", "imagem": "astro:venus", "palavra": "Vênus", "alvo": ["VÊ", "NUS"], "extras": ["VE"], "reforco": "Isso! Vênus!"}
-  ]
- },
- {
-  "id": "ast-67-09",
-  "categoria": "astronomia",
-  "perfil": "6-7",
-  "mecanica": "programar",
-  "titulo": "Viagem a Marte",
-  "figura": "astro:netuno",
-  "figuraNome": "de Netuno",
-  "instrucao": "Monte o caminho do foguete até Marte com três a cinco setas, desviando dos cometas. Depois toque no botão verde.",
-  "dica": "Conte quantas casas o foguete precisa andar em cada direção.",
-  "revisar": "",
-  "rodadas": [
-   {"grade": [4, 3], "inicio": [0, 2], "objetivo": [3, 0], "obstaculos": [[1, 1], [2, 2]], "personagem": "emoji:🚀", "alvo": "astro:marte", "obstaculo": "emoji:☄️", "max": 5, "reforco": "Isso! O foguete chegou a Marte!"},
-   {"grade": [4, 3], "inicio": [0, 0], "objetivo": [3, 2], "obstaculos": [[1, 0], [2, 2]], "personagem": "emoji:🚀", "alvo": "astro:marte", "obstaculo": "emoji:☄️", "max": 5, "reforco": "Isso! Desviou dos cometas!"},
-   {"grade": [4, 3], "inicio": [3, 2], "objetivo": [0, 0], "obstaculos": [[2, 1], [1, 0]], "personagem": "emoji:🚀", "alvo": "astro:marte", "obstaculo": "emoji:☄️", "max": 5, "reforco": "Isso! Você pilotou muito bem!"}
+   {
+    "grupos": [
+     {
+      "v": "emoji:🪨",
+      "nome": "planetas rochosos",
+      "legenda": "rochosos"
+     },
+     {
+      "v": "txt:GIGANTES",
+      "nome": "planetas gigantes"
+     }
+    ],
+    "itens": [
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio",
+      "g": 0
+     },
+     {
+      "v": "astro:venus",
+      "legenda": "Vênus",
+      "g": 0
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra",
+      "g": 0
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte",
+      "g": 0
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter",
+      "g": 1
+     },
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno",
+      "g": 1
+     },
+     {
+      "v": "astro:urano",
+      "legenda": "Urano",
+      "g": 1
+     },
+     {
+      "v": "astro:netuno",
+      "legenda": "Netuno",
+      "g": 1
+     }
+    ],
+    "reforco": "Muito bem! Quatro rochosos e quatro gigantes!"
+   }
   ]
  },
  {
@@ -340,10 +1223,61 @@
   "dica": "O Sol é uma estrela. A Terra é um planeta. A Lua é um satélite natural, que gira em volta da Terra.",
   "revisar": "",
   "rodadas": [
-   {"fala": "O Sol é uma estrela, um planeta ou um satélite?", "estimulo": ["astro:sol"], "opcoes": ["txt:ESTRELA", "txt:PLANETA", "txt:SATÉLITE"], "certa": 0, "reforco": "Isso! O Sol é uma estrela."},
-   {"fala": "A Terra é uma estrela, um planeta ou um satélite?", "estimulo": ["astro:terra"], "opcoes": ["txt:ESTRELA", "txt:PLANETA", "txt:SATÉLITE"], "certa": 1, "reforco": "Isso! A Terra é um planeta."},
-   {"fala": "A Lua é uma estrela, um planeta ou um satélite?", "estimulo": [{"v": "lua:cheia", "nome": "Lua"}], "opcoes": ["txt:ESTRELA", "txt:PLANETA", "txt:SATÉLITE"], "certa": 2, "reforco": "Isso! A Lua é o satélite natural da Terra."},
-   {"fala": "Plutão hoje é chamado de planeta, de planeta-anão ou de estrela?", "estimulo": ["astro:plutao"], "opcoes": ["txt:PLANETA", "txt:PLANETA-ANÃO", "txt:ESTRELA"], "certa": 1, "reforco": "Isso! Desde 2006, Plutão é chamado de planeta-anão."}
+   {
+    "fala": "O Sol é uma estrela, um planeta ou um satélite?",
+    "estimulo": [
+     "astro:sol"
+    ],
+    "opcoes": [
+     "txt:ESTRELA",
+     "txt:PLANETA",
+     "txt:SATÉLITE"
+    ],
+    "certa": 0,
+    "reforco": "Isso! O Sol é uma estrela."
+   },
+   {
+    "fala": "A Terra é uma estrela, um planeta ou um satélite?",
+    "estimulo": [
+     "astro:terra"
+    ],
+    "opcoes": [
+     "txt:ESTRELA",
+     "txt:PLANETA",
+     "txt:SATÉLITE"
+    ],
+    "certa": 1,
+    "reforco": "Isso! A Terra é um planeta."
+   },
+   {
+    "fala": "A Lua é uma estrela, um planeta ou um satélite?",
+    "estimulo": [
+     {
+      "v": "lua:cheia",
+      "nome": "Lua"
+     }
+    ],
+    "opcoes": [
+     "txt:ESTRELA",
+     "txt:PLANETA",
+     "txt:SATÉLITE"
+    ],
+    "certa": 2,
+    "reforco": "Isso! A Lua é o satélite natural da Terra."
+   },
+   {
+    "fala": "Plutão hoje é chamado de planeta, de planeta-anão ou de estrela?",
+    "estimulo": [
+     "astro:plutao"
+    ],
+    "opcoes": [
+     "txt:PLANETA",
+     "txt:PLANETA-ANÃO",
+     "txt:ESTRELA"
+    ],
+    "certa": 1,
+    "reforco": "Isso! Desde 2006, Plutão é chamado de planeta-anão."
+   }
   ]
  },
  {
@@ -358,14 +1292,118 @@
   "dica": "A ordem é: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno.",
   "revisar": "Esquema do Sistema Solar fora de escala (tamanhos e distâncias não são reais); a ordem dos planetas é a real.",
   "rodadas": [
-   {"fala": "O primeiro planeta a partir do Sol quase não tem ar. De dia esquenta muito e, à noite, gela. Qual é?", "estimulo": ["sistema:1:v"], "opcoes": ["txt:Mercúrio", "txt:Vênus", "txt:Marte"], "certa": 0, "reforco": "Isso! Mercúrio também é o menor planeta e dá a volta no Sol em apenas 88 dias.", "dica": "É o planeta mais perto do Sol."},
-   {"fala": "O segundo planeta tem nuvens tão grossas que prendem o calor. É o planeta mais quente. Qual é?", "estimulo": ["sistema:2:v"], "opcoes": ["txt:Terra", "txt:Vênus", "txt:Mercúrio"], "certa": 1, "reforco": "Isso! Vênus é tão quente que derreteria chumbo. E ele gira no sentido contrário ao da maioria dos planetas.", "dica": "Vem logo depois de Mercúrio."},
-   {"fala": "O terceiro planeta tem água líquida na superfície e um só satélite natural. Qual é?", "estimulo": ["sistema:3:v"], "opcoes": ["txt:Marte", "txt:Júpiter", "txt:Terra"], "certa": 2, "reforco": "Isso! A Terra é o único planeta onde, até hoje, sabemos que existe vida.", "dica": "É o planeta onde moramos."},
-   {"fala": "O quarto planeta é vermelho por causa do ferro na sua poeira. Qual é?", "estimulo": ["sistema:4:v"], "opcoes": ["txt:Marte", "txt:Saturno", "txt:Vênus"], "certa": 0, "reforco": "Isso! Em Marte fica o Monte Olimpo, o maior vulcão do Sistema Solar.", "dica": "É conhecido como planeta vermelho."},
-   {"fala": "O quinto planeta é o maior de todos, um gigante feito principalmente de gases. Qual é?", "estimulo": ["sistema:5:v"], "opcoes": ["txt:Júpiter", "txt:Urano", "txt:Terra"], "certa": 0, "reforco": "Isso! A Grande Mancha Vermelha de Júpiter é uma tempestade maior que a Terra.", "dica": "É o maior planeta do Sistema Solar."},
-   {"fala": "O sexto planeta tem os anéis mais fáceis de ver. Qual é?", "estimulo": ["sistema:6:v"], "opcoes": ["txt:Netuno", "txt:Saturno", "txt:Júpiter"], "certa": 1, "reforco": "Isso! Os anéis de Saturno são feitos de pedaços de gelo e de rocha, uns pequenos como grãos de areia, outros grandes como casas.", "dica": "É o planeta dos anéis."},
-   {"fala": "O sétimo planeta gira quase deitado, de lado. Qual é?", "estimulo": ["sistema:7:v"], "opcoes": ["txt:Urano", "txt:Marte", "txt:Mercúrio"], "certa": 0, "reforco": "Isso! Urano foi o primeiro planeta descoberto com um telescópio, em 1781.", "dica": "É um gigante azul-claro."},
-   {"fala": "O oitavo planeta é o mais longe do Sol e tem os ventos mais fortes do Sistema Solar. Qual é?", "estimulo": ["sistema:8:v"], "opcoes": ["txt:Netuno", "txt:Saturno", "txt:Plutão"], "certa": 0, "reforco": "Isso! Netuno foi descoberto em 1846 graças a cálculos de matemática. Você percorreu os oito planetas!", "dica": "Lembre: Plutão não é mais chamado de planeta."}
+   {
+    "fala": "O primeiro planeta a partir do Sol quase não tem ar. De dia esquenta muito e, à noite, gela. Qual é?",
+    "estimulo": [
+     "sistema:1:v"
+    ],
+    "opcoes": [
+     "txt:Mercúrio",
+     "txt:Vênus",
+     "txt:Marte"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Mercúrio também é o menor planeta e dá a volta no Sol em apenas 88 dias.",
+    "dica": "É o planeta mais perto do Sol."
+   },
+   {
+    "fala": "O segundo planeta tem nuvens tão grossas que prendem o calor. É o planeta mais quente. Qual é?",
+    "estimulo": [
+     "sistema:2:v"
+    ],
+    "opcoes": [
+     "txt:Terra",
+     "txt:Vênus",
+     "txt:Mercúrio"
+    ],
+    "certa": 1,
+    "reforco": "Isso! Vênus é tão quente que derreteria chumbo. E ele gira no sentido contrário ao da maioria dos planetas.",
+    "dica": "Vem logo depois de Mercúrio."
+   },
+   {
+    "fala": "O terceiro planeta tem água líquida na superfície e um só satélite natural. Qual é?",
+    "estimulo": [
+     "sistema:3:v"
+    ],
+    "opcoes": [
+     "txt:Marte",
+     "txt:Júpiter",
+     "txt:Terra"
+    ],
+    "certa": 2,
+    "reforco": "Isso! A Terra é o único planeta onde, até hoje, sabemos que existe vida.",
+    "dica": "É o planeta onde moramos."
+   },
+   {
+    "fala": "O quarto planeta é vermelho por causa do ferro na sua poeira. Qual é?",
+    "estimulo": [
+     "sistema:4:v"
+    ],
+    "opcoes": [
+     "txt:Marte",
+     "txt:Saturno",
+     "txt:Vênus"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Em Marte fica o Monte Olimpo, o maior vulcão do Sistema Solar.",
+    "dica": "É conhecido como planeta vermelho."
+   },
+   {
+    "fala": "O quinto planeta é o maior de todos, um gigante feito principalmente de gases. Qual é?",
+    "estimulo": [
+     "sistema:5:v"
+    ],
+    "opcoes": [
+     "txt:Júpiter",
+     "txt:Urano",
+     "txt:Terra"
+    ],
+    "certa": 0,
+    "reforco": "Isso! A Grande Mancha Vermelha de Júpiter é uma tempestade maior que a Terra.",
+    "dica": "É o maior planeta do Sistema Solar."
+   },
+   {
+    "fala": "O sexto planeta tem os anéis mais fáceis de ver. Qual é?",
+    "estimulo": [
+     "sistema:6:v"
+    ],
+    "opcoes": [
+     "txt:Netuno",
+     "txt:Saturno",
+     "txt:Júpiter"
+    ],
+    "certa": 1,
+    "reforco": "Isso! Os anéis de Saturno são feitos de pedaços de gelo e de rocha, uns pequenos como grãos de areia, outros grandes como casas.",
+    "dica": "É o planeta dos anéis."
+   },
+   {
+    "fala": "O sétimo planeta gira quase deitado, de lado. Qual é?",
+    "estimulo": [
+     "sistema:7:v"
+    ],
+    "opcoes": [
+     "txt:Urano",
+     "txt:Marte",
+     "txt:Mercúrio"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Urano foi o primeiro planeta descoberto com um telescópio, em 1781.",
+    "dica": "É um gigante azul-claro."
+   },
+   {
+    "fala": "O oitavo planeta é o mais longe do Sol e tem os ventos mais fortes do Sistema Solar. Qual é?",
+    "estimulo": [
+     "sistema:8:v"
+    ],
+    "opcoes": [
+     "txt:Netuno",
+     "txt:Saturno",
+     "txt:Plutão"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Netuno foi descoberto em 1846 graças a cálculos de matemática. Você percorreu os oito planetas!",
+    "dica": "Lembre: Plutão não é mais chamado de planeta."
+   }
   ]
  },
  {
@@ -380,10 +1418,60 @@
   "dica": "Rotação é a Terra girando em torno de si mesma. Translação é a Terra dando a volta ao redor do Sol.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Como se chama o movimento da Terra girando em torno de si mesma?", "estimulo": ["astro:terra"], "opcoes": ["txt:rotação", "txt:translação", "txt:eclipse"], "certa": 0, "reforco": "Isso! É a rotação."},
-   {"fala": "Quanto tempo a Terra leva para dar uma volta completa em torno de si mesma?", "estimulo": ["astro:terra"], "opcoes": ["txt:cerca de 7 dias", "txt:cerca de 24 horas", "txt:cerca de 365 dias"], "certa": 1, "reforco": "Isso! Cerca de 24 horas: um dia."},
-   {"fala": "Como se chama o movimento da Terra ao redor do Sol?", "estimulo": ["astro:sol", "astro:terra"], "opcoes": ["txt:rotação", "txt:eclipse", "txt:translação"], "certa": 2, "reforco": "Isso! É a translação."},
-   {"fala": "Quanto tempo a Terra leva para dar uma volta ao redor do Sol?", "estimulo": ["astro:sol", "astro:terra"], "opcoes": ["txt:cerca de 365 dias", "txt:cerca de 24 horas", "txt:cerca de 30 dias"], "certa": 0, "reforco": "Isso! Cerca de 365 dias: um ano."}
+   {
+    "fala": "Como se chama o movimento da Terra girando em torno de si mesma?",
+    "estimulo": [
+     "astro:terra"
+    ],
+    "opcoes": [
+     "txt:rotação",
+     "txt:translação",
+     "txt:eclipse"
+    ],
+    "certa": 0,
+    "reforco": "Isso! É a rotação."
+   },
+   {
+    "fala": "Quanto tempo a Terra leva para dar uma volta completa em torno de si mesma?",
+    "estimulo": [
+     "astro:terra"
+    ],
+    "opcoes": [
+     "txt:cerca de 7 dias",
+     "txt:cerca de 24 horas",
+     "txt:cerca de 365 dias"
+    ],
+    "certa": 1,
+    "reforco": "Isso! Cerca de 24 horas: um dia."
+   },
+   {
+    "fala": "Como se chama o movimento da Terra ao redor do Sol?",
+    "estimulo": [
+     "astro:sol",
+     "astro:terra"
+    ],
+    "opcoes": [
+     "txt:rotação",
+     "txt:eclipse",
+     "txt:translação"
+    ],
+    "certa": 2,
+    "reforco": "Isso! É a translação."
+   },
+   {
+    "fala": "Quanto tempo a Terra leva para dar uma volta ao redor do Sol?",
+    "estimulo": [
+     "astro:sol",
+     "astro:terra"
+    ],
+    "opcoes": [
+     "txt:cerca de 365 dias",
+     "txt:cerca de 24 horas",
+     "txt:cerca de 30 dias"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Cerca de 365 dias: um ano."
+   }
   ]
  },
  {
@@ -398,25 +1486,46 @@
   "dica": "O dia e a noite vêm da rotação. As estações vêm da inclinação da Terra enquanto ela dá a volta no Sol.",
   "revisar": "",
   "rodadas": [
-   {"fala": "O que causa o dia e a noite?", "opcoes": ["txt:a translação da Terra", "txt:a rotação da Terra", "txt:as nuvens"], "certa": 1, "reforco": "Isso! Enquanto a Terra gira, um lado fica virado para o Sol e o outro fica no escuro."},
-   {"fala": "O que causa as estações do ano?", "opcoes": ["txt:a distância entre a Terra e o Sol", "txt:as fases da Lua", "txt:a inclinação da Terra enquanto ela gira em volta do Sol"], "certa": 2, "reforco": "Isso! É a inclinação do eixo da Terra, e não a distância até o Sol."},
-   {"fala": "Quando é verão no Brasil, que estação é no hemisfério norte?", "opcoes": ["txt:inverno", "txt:verão", "txt:primavera"], "certa": 0, "reforco": "Isso! Os hemisférios têm estações opostas."},
-   {"fala": "Por que existe o ano bissexto, com 366 dias?", "opcoes": ["txt:porque a translação dura cerca de 365 dias e 6 horas", "txt:porque a Terra gira mais devagar", "txt:porque a Lua fica cheia"], "certa": 0, "reforco": "Isso! As horas que sobram viram um dia a mais a cada quatro anos."}
-  ]
- },
- {
-  "id": "ast-8-04",
-  "categoria": "astronomia",
-  "perfil": "8",
-  "mecanica": "ligar",
-  "titulo": "Causa e efeito no céu",
-  "figura": "emoji:⏳",
-  "figuraNome": "da ampulheta",
-  "instrucao": "Leia e ligue cada movimento ao que ele causa.",
-  "dica": "Rotação faz o dia e a noite. Translação faz o ano.",
-  "revisar": "",
-  "rodadas": [
-   {"pares": [["txt:Rotação da Terra", "txt:dia e noite"], ["txt:Translação da Terra", "txt:um ano"], ["txt:Inclinação da Terra", "txt:estações do ano"], ["txt:Lua girando em volta da Terra", "txt:fases da Lua"]], "reforco": "Muito bem! Você entendeu os movimentos!"}
+   {
+    "fala": "O que causa o dia e a noite?",
+    "opcoes": [
+     "txt:a translação da Terra",
+     "txt:a rotação da Terra",
+     "txt:as nuvens"
+    ],
+    "certa": 1,
+    "reforco": "Isso! Enquanto a Terra gira, um lado fica virado para o Sol e o outro fica no escuro."
+   },
+   {
+    "fala": "O que causa as estações do ano?",
+    "opcoes": [
+     "txt:a distância entre a Terra e o Sol",
+     "txt:as fases da Lua",
+     "txt:a inclinação da Terra enquanto ela gira em volta do Sol"
+    ],
+    "certa": 2,
+    "reforco": "Isso! É a inclinação do eixo da Terra, e não a distância até o Sol."
+   },
+   {
+    "fala": "Quando é verão no Brasil, que estação é no hemisfério norte?",
+    "opcoes": [
+     "txt:inverno",
+     "txt:verão",
+     "txt:primavera"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Os hemisférios têm estações opostas."
+   },
+   {
+    "fala": "Por que existe o ano bissexto, com 366 dias?",
+    "opcoes": [
+     "txt:porque a translação dura cerca de 365 dias e 6 horas",
+     "txt:porque a Terra gira mais devagar",
+     "txt:porque a Lua fica cheia"
+    ],
+    "certa": 0,
+    "reforco": "Isso! As horas que sobram viram um dia a mais a cada quatro anos."
+   }
   ]
  },
  {
@@ -431,9 +1540,108 @@
   "dica": "A Lua é menor que a Terra, a Terra é menor que Júpiter, e o Sol é o maior de todos.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Do menor para o maior: Lua, Terra, Júpiter... e depois?", "itens": [{"v": "lua:cheia", "legenda": "Lua"}, {"v": "astro:terra", "legenda": "Terra"}, {"v": "astro:jupiter", "legenda": "Júpiter"}, "?"], "opcoes": [{"v": "astro:sol", "legenda": "Sol"}, {"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:mercurio", "legenda": "Mercúrio"}], "certa": 0, "reforco": "Isso! O Sol é o maior de todos."},
-   {"fala": "Do menor para o maior: Mercúrio, Marte, Terra... qual é maior que a Terra?", "itens": [{"v": "astro:mercurio", "legenda": "Mercúrio"}, {"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:terra", "legenda": "Terra"}, "?"], "opcoes": [{"v": "astro:venus", "legenda": "Vênus"}, {"v": "astro:netuno", "legenda": "Netuno"}, {"v": "lua:cheia", "legenda": "Lua"}], "certa": 1, "reforco": "Isso! Netuno é um planeta gigante, bem maior que a Terra."},
-   {"fala": "Agora do maior para o menor: Sol, Júpiter, Saturno... qual é menor que Saturno?", "itens": [{"v": "astro:sol", "legenda": "Sol"}, {"v": "astro:jupiter", "legenda": "Júpiter"}, {"v": "astro:saturno", "legenda": "Saturno"}, "?"], "opcoes": [{"v": "astro:sol", "legenda": "Sol"}, {"v": "astro:jupiter", "legenda": "Júpiter"}, {"v": "astro:terra", "legenda": "Terra"}], "certa": 2, "reforco": "Isso! A Terra é bem menor que Saturno."}
+   {
+    "fala": "Do menor para o maior: Lua, Terra, Júpiter... e depois?",
+    "itens": [
+     {
+      "v": "lua:cheia",
+      "legenda": "Lua"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     "?"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:sol",
+      "legenda": "Sol"
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! O Sol é o maior de todos."
+   },
+   {
+    "fala": "Do menor para o maior: Mercúrio, Marte, Terra... qual é maior que a Terra?",
+    "itens": [
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio"
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     "?"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:venus",
+      "legenda": "Vênus"
+     },
+     {
+      "v": "astro:netuno",
+      "legenda": "Netuno"
+     },
+     {
+      "v": "lua:cheia",
+      "legenda": "Lua"
+     }
+    ],
+    "certa": 1,
+    "reforco": "Isso! Netuno é um planeta gigante, bem maior que a Terra."
+   },
+   {
+    "fala": "Agora do maior para o menor: Sol, Júpiter, Saturno... qual é menor que Saturno?",
+    "itens": [
+     {
+      "v": "astro:sol",
+      "legenda": "Sol"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno"
+     },
+     "?"
+    ],
+    "opcoes": [
+     {
+      "v": "astro:sol",
+      "legenda": "Sol"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     }
+    ],
+    "certa": 2,
+    "reforco": "Isso! A Terra é bem menor que Saturno."
+   }
   ]
  },
  {
@@ -448,9 +1656,45 @@
   "dica": "Compare o tamanho dos círculos no desenho.",
   "revisar": "Valores aproximados de diâmetro: Lua cerca de 27% da Terra; Júpiter cerca de 11 vezes a Terra; Sol cerca de 109 vezes a Terra. Conferir a redação.",
   "rodadas": [
-   {"fala": "A Lua tem cerca de que tamanho, comparada com a Terra?", "estimulo": ["escala:terra-lua"], "opcoes": ["txt:cerca de um quarto da Terra", "txt:o mesmo tamanho da Terra", "txt:o dobro da Terra"], "certa": 0, "reforco": "Isso! O diâmetro da Lua é cerca de um quarto do diâmetro da Terra."},
-   {"fala": "Cerca de quantas Terras, uma ao lado da outra, cabem na largura de Júpiter?", "estimulo": ["escala:jupiter-terra"], "opcoes": ["num:2", "num:11", "num:100"], "certa": 1, "reforco": "Isso! Cerca de onze Terras."},
-   {"fala": "Cerca de quantas Terras, uma ao lado da outra, cabem na largura do Sol?", "estimulo": ["escala:sol-terra"], "opcoes": ["num:10", "num:2", "num:109"], "certa": 2, "reforco": "Isso! Cerca de cento e nove Terras!"}
+   {
+    "fala": "A Lua tem cerca de que tamanho, comparada com a Terra?",
+    "estimulo": [
+     "escala:terra-lua"
+    ],
+    "opcoes": [
+     "txt:cerca de um quarto da Terra",
+     "txt:o mesmo tamanho da Terra",
+     "txt:o dobro da Terra"
+    ],
+    "certa": 0,
+    "reforco": "Isso! O diâmetro da Lua é cerca de um quarto do diâmetro da Terra."
+   },
+   {
+    "fala": "Cerca de quantas Terras, uma ao lado da outra, cabem na largura de Júpiter?",
+    "estimulo": [
+     "escala:jupiter-terra"
+    ],
+    "opcoes": [
+     "num:2",
+     "num:11",
+     "num:100"
+    ],
+    "certa": 1,
+    "reforco": "Isso! Cerca de onze Terras."
+   },
+   {
+    "fala": "Cerca de quantas Terras, uma ao lado da outra, cabem na largura do Sol?",
+    "estimulo": [
+     "escala:sol-terra"
+    ],
+    "opcoes": [
+     "num:10",
+     "num:2",
+     "num:109"
+    ],
+    "certa": 2,
+    "reforco": "Isso! Cerca de cento e nove Terras!"
+   }
   ]
  },
  {
@@ -465,10 +1709,86 @@
   "dica": "Lembre: o Sol é o maior; entre os planetas, Júpiter é o maior e Mercúrio é o menor.",
   "revisar": "",
   "rodadas": [
-   {"fala": "Qual é maior: a Terra ou a Lua?", "opcoes": [{"v": "astro:terra", "legenda": "Terra"}, {"v": "lua:cheia", "legenda": "Lua"}], "certa": 0, "reforco": "Isso! A Terra é maior que a Lua."},
-   {"fala": "Qual é o maior planeta do Sistema Solar?", "opcoes": [{"v": "astro:saturno", "legenda": "Saturno"}, {"v": "astro:terra", "legenda": "Terra"}, {"v": "astro:jupiter", "legenda": "Júpiter"}, {"v": "astro:netuno", "legenda": "Netuno"}], "certa": 2, "reforco": "Isso! Júpiter é o maior planeta."},
-   {"fala": "Qual é o menor planeta do Sistema Solar?", "opcoes": [{"v": "astro:mercurio", "legenda": "Mercúrio"}, {"v": "astro:marte", "legenda": "Marte"}, {"v": "astro:venus", "legenda": "Vênus"}, {"v": "astro:terra", "legenda": "Terra"}], "certa": 0, "reforco": "Isso! Mercúrio é o menor planeta."},
-   {"fala": "Qual destes é o maior de todos?", "opcoes": [{"v": "astro:jupiter", "legenda": "Júpiter"}, {"v": "astro:sol", "legenda": "Sol"}, {"v": "astro:saturno", "legenda": "Saturno"}], "certa": 1, "reforco": "Isso! O Sol é muito maior que todos os planetas."}
+   {
+    "fala": "Qual é maior: a Terra ou a Lua?",
+    "opcoes": [
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "lua:cheia",
+      "legenda": "Lua"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! A Terra é maior que a Lua."
+   },
+   {
+    "fala": "Qual é o maior planeta do Sistema Solar?",
+    "opcoes": [
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     },
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     {
+      "v": "astro:netuno",
+      "legenda": "Netuno"
+     }
+    ],
+    "certa": 2,
+    "reforco": "Isso! Júpiter é o maior planeta."
+   },
+   {
+    "fala": "Qual é o menor planeta do Sistema Solar?",
+    "opcoes": [
+     {
+      "v": "astro:mercurio",
+      "legenda": "Mercúrio"
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte"
+     },
+     {
+      "v": "astro:venus",
+      "legenda": "Vênus"
+     },
+     {
+      "v": "astro:terra",
+      "legenda": "Terra"
+     }
+    ],
+    "certa": 0,
+    "reforco": "Isso! Mercúrio é o menor planeta."
+   },
+   {
+    "fala": "Qual destes é o maior de todos?",
+    "opcoes": [
+     {
+      "v": "astro:jupiter",
+      "legenda": "Júpiter"
+     },
+     {
+      "v": "astro:sol",
+      "legenda": "Sol"
+     },
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno"
+     }
+    ],
+    "certa": 1,
+    "reforco": "Isso! O Sol é muito maior que todos os planetas."
+   }
   ]
  },
  {
@@ -483,23 +1803,58 @@
   "dica": "O Sol é uma estrela, a Lua é um satélite, o cometa é um corpo de gelo e poeira e Plutão é um planeta-anão.",
   "revisar": "",
   "rodadas": [
-   {"grupos": [{"v": "txt:PLANETAS", "nome": "planetas"}, {"v": "txt:NÃO É PLANETA", "nome": "não é planeta"}], "itens": [{"v": "astro:terra", "legenda": "Terra", "g": 0}, {"v": "astro:marte", "legenda": "Marte", "g": 0}, {"v": "astro:saturno", "legenda": "Saturno", "g": 0}, {"v": "astro:sol", "legenda": "Sol", "g": 1}, {"v": "lua:cheia", "nome": "Lua", "legenda": "Lua", "g": 1}, {"v": "astro:plutao", "legenda": "Plutão", "g": 1}, {"v": "emoji:☄️", "nome": "cometa", "legenda": "cometa", "g": 1}], "reforco": "Muito bem! Plutão é um planeta-anão desde 2006."}
-  ]
- },
- {
-  "id": "ast-8-09",
-  "categoria": "astronomia",
-  "perfil": "8",
-  "mecanica": "programar",
-  "titulo": "Rumo a Saturno",
-  "figura": "emoji:🌠",
-  "figuraNome": "da estrela cadente",
-  "instrucao": "Programe o foguete com poucos blocos. Toque num bloco para ele repetir o passo. Depois toque no botão verde.",
-  "dica": "Coloque uma seta só e toque nela para o foguete andar mais casas na mesma direção.",
-  "revisar": "",
-  "rodadas": [
-   {"grade": [6, 3], "inicio": [0, 2], "objetivo": [5, 0], "obstaculos": [[0, 0], [1, 0], [2, 0]], "personagem": "emoji:🚀", "alvo": "astro:saturno", "obstaculo": "emoji:☄️", "max": 3, "repetir": true, "reforco": "Isso! Chegou a Saturno!"},
-   {"grade": [5, 5], "inicio": [0, 4], "objetivo": [4, 0], "obstaculos": [[0, 3], [1, 3], [2, 3], [3, 3], [1, 1], [2, 1], [3, 1], [4, 1]], "personagem": "emoji:🚀", "alvo": "astro:saturno", "obstaculo": "emoji:☄️", "max": 5, "repetir": true, "reforco": "Isso! Que viagem!"}
+   {
+    "grupos": [
+     {
+      "v": "txt:PLANETAS",
+      "nome": "planetas"
+     },
+     {
+      "v": "txt:NÃO É PLANETA",
+      "nome": "não é planeta"
+     }
+    ],
+    "itens": [
+     {
+      "v": "astro:terra",
+      "legenda": "Terra",
+      "g": 0
+     },
+     {
+      "v": "astro:marte",
+      "legenda": "Marte",
+      "g": 0
+     },
+     {
+      "v": "astro:saturno",
+      "legenda": "Saturno",
+      "g": 0
+     },
+     {
+      "v": "astro:sol",
+      "legenda": "Sol",
+      "g": 1
+     },
+     {
+      "v": "lua:cheia",
+      "nome": "Lua",
+      "legenda": "Lua",
+      "g": 1
+     },
+     {
+      "v": "astro:plutao",
+      "legenda": "Plutão",
+      "g": 1
+     },
+     {
+      "v": "emoji:☄️",
+      "nome": "cometa",
+      "legenda": "cometa",
+      "g": 1
+     }
+    ],
+    "reforco": "Muito bem! Plutão é um planeta-anão desde 2006."
+   }
   ]
  },
  {
@@ -514,12 +1869,75 @@
   "dica": "A ordem é: lua nova, quarto crescente, lua cheia, quarto minguante. A Lua só reflete a luz do Sol.",
   "revisar": "Fases desenhadas como vistas do Hemisfério Sul (quarto crescente iluminado à esquerda). Perto da Linha do Equador a Lua aparece mais \"deitada\". Validar com professor de Ciências.",
   "rodadas": [
-   {"fala": "Que fase da Lua é esta?", "estimulo": ["lua:cheia"], "opcoes": ["txt:lua cheia", "txt:lua nova", "txt:quarto minguante"], "certa": 0, "reforco": "Isso! Na lua cheia, vemos inteira a metade da Lua que o Sol ilumina."},
-   {"fala": "Que fase é esta? Ela vem logo depois da lua nova.", "estimulo": ["lua:crescente"], "opcoes": ["txt:quarto crescente", "txt:quarto minguante", "txt:lua cheia"], "certa": 0, "reforco": "Isso! É o quarto crescente: a parte iluminada vai aumentando a cada noite."},
-   {"fala": "Que fase é esta? Ela vem logo depois da lua cheia.", "estimulo": ["lua:minguante"], "opcoes": ["txt:lua nova", "txt:quarto crescente", "txt:quarto minguante"], "certa": 2, "reforco": "Isso! É o quarto minguante: a parte iluminada vai diminuindo até a lua nova."},
-   {"fala": "A Lua tem luz própria?", "opcoes": ["txt:sim, ela brilha como o Sol", "txt:não, ela reflete a luz do Sol", "txt:só na lua cheia"], "certa": 1, "reforco": "Isso! A Lua não tem luz própria: ela reflete a luz do Sol."},
-   {"fala": "Por que vemos a Lua com formas diferentes?", "opcoes": ["txt:porque a sombra da Terra cobre a Lua todo mês", "txt:porque a Lua gira em volta da Terra e vemos partes diferentes do seu lado iluminado", "txt:porque as nuvens tapam a Lua"], "certa": 1, "reforco": "Isso! A sombra da Terra só cobre a Lua num eclipse. As fases mudam porque a Lua se move em volta da Terra."},
-   {"fala": "Quanto tempo leva para as fases da Lua se repetirem?", "opcoes": ["txt:cerca de 7 dias", "txt:cerca de 29 dias e meio", "txt:cerca de 365 dias"], "certa": 1, "reforco": "Isso! De uma lua nova até a outra passam cerca de 29 dias e meio."}
+   {
+    "fala": "Que fase da Lua é esta?",
+    "estimulo": [
+     "lua:cheia"
+    ],
+    "opcoes": [
+     "txt:lua cheia",
+     "txt:lua nova",
+     "txt:quarto minguante"
+    ],
+    "certa": 0,
+    "reforco": "Isso! Na lua cheia, vemos inteira a metade da Lua que o Sol ilumina."
+   },
+   {
+    "fala": "Que fase é esta? Ela vem logo depois da lua nova.",
+    "estimulo": [
+     "lua:crescente"
+    ],
+    "opcoes": [
+     "txt:quarto crescente",
+     "txt:quarto minguante",
+     "txt:lua cheia"
+    ],
+    "certa": 0,
+    "reforco": "Isso! É o quarto crescente: a parte iluminada vai aumentando a cada noite."
+   },
+   {
+    "fala": "Que fase é esta? Ela vem logo depois da lua cheia.",
+    "estimulo": [
+     "lua:minguante"
+    ],
+    "opcoes": [
+     "txt:lua nova",
+     "txt:quarto crescente",
+     "txt:quarto minguante"
+    ],
+    "certa": 2,
+    "reforco": "Isso! É o quarto minguante: a parte iluminada vai diminuindo até a lua nova."
+   },
+   {
+    "fala": "A Lua tem luz própria?",
+    "opcoes": [
+     "txt:sim, ela brilha como o Sol",
+     "txt:não, ela reflete a luz do Sol",
+     "txt:só na lua cheia"
+    ],
+    "certa": 1,
+    "reforco": "Isso! A Lua não tem luz própria: ela reflete a luz do Sol."
+   },
+   {
+    "fala": "Por que vemos a Lua com formas diferentes?",
+    "opcoes": [
+     "txt:porque a sombra da Terra cobre a Lua todo mês",
+     "txt:porque a Lua gira em volta da Terra e vemos partes diferentes do seu lado iluminado",
+     "txt:porque as nuvens tapam a Lua"
+    ],
+    "certa": 1,
+    "reforco": "Isso! A sombra da Terra só cobre a Lua num eclipse. As fases mudam porque a Lua se move em volta da Terra."
+   },
+   {
+    "fala": "Quanto tempo leva para as fases da Lua se repetirem?",
+    "opcoes": [
+     "txt:cerca de 7 dias",
+     "txt:cerca de 29 dias e meio",
+     "txt:cerca de 365 dias"
+    ],
+    "certa": 1,
+    "reforco": "Isso! De uma lua nova até a outra passam cerca de 29 dias e meio."
+   }
   ]
  }
 ]

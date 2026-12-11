@@ -145,7 +145,7 @@ h1,h2,h3,p{margin:0}
 .el-foto:not(.recorte):not(.ilu-foto){width:1.35em;height:1.35em}
 .el-foto.recorte{background-size:contain;border-radius:0;box-shadow:none}
 /* Esquemas do mundo e das regiões: maiores quando são o estímulo principal */
-.estimulo .el.largo[data-tipo="mundo"],.estimulo .el.largo[data-tipo="regioes"]{height:clamp(120px,27vmin,280px)}
+.estimulo .el.largo[data-tipo="mundo"],.estimulo .el.largo[data-tipo="regioes"],.estimulo .el.largo[data-tipo="estado"]{height:clamp(120px,27vmin,280px)}
 .estimulo .el.largo[data-tipo="sistema"]{height:clamp(110px,25vmin,250px)}
 .el-foto.ilu-foto{width:100%;height:100%;font-size:inherit}
 .el-texto{font-weight:800;line-height:1.05;white-space:nowrap;letter-spacing:.01em;color:var(--tinta)}
@@ -237,8 +237,8 @@ h1,h2,h3,p{margin:0}
 .cesto .cab .el{width:clamp(48px,9vmin,92px);height:clamp(48px,9vmin,92px)}
 .cesto .cab .el[data-tipo="txt"],.cesto .cab .el[data-tipo="num"]{width:auto;height:auto;min-width:48px;padding:4px}
 .cesto .cab .el[data-tipo="mundo"]{width:clamp(120px,22vmin,220px);height:auto;aspect-ratio:200/124}
-.cesto .cab .el[data-tipo="regioes"]{width:clamp(90px,15vmin,150px);height:auto;aspect-ratio:120/118}
-.cesto .cab .el[data-tipo="mundo"] svg,.cesto .cab .el[data-tipo="regioes"] svg{width:100%!important;height:100%!important}
+.cesto .cab .el[data-tipo="regioes"],.cesto .cab .el[data-tipo="estado"]{width:clamp(90px,15vmin,150px);height:auto;aspect-ratio:120/118}
+.cesto .cab .el[data-tipo="mundo"] svg,.cesto .cab .el[data-tipo="regioes"] svg,.cesto .cab .el[data-tipo="estado"] svg{width:100%!important;height:100%!important}
 .cesto .cab .el-emoji{font-size:clamp(40px,7.4vmin,80px)}
 .cesto .cab .el-texto{font-size:clamp(17px,3vmin,30px);white-space:normal;text-align:center}
 .cesto .cab .el-texto.t1,.cesto .cab .el-texto.t2{font-size:clamp(36px,7vmin,72px)}

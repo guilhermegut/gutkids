@@ -647,14 +647,14 @@ function nomeDe(x) {
     case 'dezena': { const [d, u] = resto.split(':'); return String(+d * 10 + +u); }
     default: {
       /* Nos esquemas, ":n" só liga os nomes no desenho; o nome falado é o do lugar destacado. */
-      const k = tipo === 'sistema' ? '' : (tipo === 'mundo' || tipo === 'regioes') ? resto.split(':')[0] : resto;
+      const k = tipo === 'sistema' ? '' : (tipo === 'mundo' || tipo === 'regioes' || tipo === 'estado') ? resto.split(':')[0] : resto;
       return (typeof NOMES_VISUAIS !== 'undefined' && NOMES_VISUAIS[tipo] && NOMES_VISUAIS[tipo][k]) || '';
     }
   }
 }
 function largoSpec(x) {
   const [tipo, resto] = partesSpec(specDe(x).v);
-  return ((tipo === 'txt' || tipo === 'num') && [...resto].length > 3) || tipo === 'dinheiro' || tipo === 'dezena' || tipo === 'escala' || tipo === 'mundo' || tipo === 'regioes' || tipo === 'sistema' || tipo === 'balanca';
+  return ((tipo === 'txt' || tipo === 'num') && [...resto].length > 3) || tipo === 'dinheiro' || tipo === 'dezena' || tipo === 'escala' || tipo === 'mundo' || tipo === 'regioes' || tipo === 'estado' || tipo === 'sistema' || tipo === 'balanca';
 }
 
 /* Grupo de objetos iguais em SVG: sempre cabe na caixa, em arranjo fácil de contar (como num dado). */
@@ -704,7 +704,7 @@ function El(x) {
     case 'dinheiro': el.classList.add('largo'); el.appendChild(deSvg(svgDinheiro(resto.split(',')))); break;
     case 'dezena': { el.classList.add('largo'); const [d, u] = resto.split(':'); el.appendChild(deSvg(svgDezena(d, u))); break; }
     default:
-      if (VISUAIS[tipo]) { if (['escala', 'mundo', 'regioes', 'sistema', 'balanca'].includes(tipo)) el.classList.add('largo'); el.appendChild(deSvg(VISUAIS[tipo](resto))); break; }
+      if (VISUAIS[tipo]) { if (['escala', 'mundo', 'regioes', 'estado', 'sistema', 'balanca'].includes(tipo)) el.classList.add('largo'); el.appendChild(deSvg(VISUAIS[tipo](resto))); break; }
       el.appendChild(h('span', { class: 'el-texto t3' }, resto));
   }
   if (s.legenda) { el.classList.add('com-leg'); el.appendChild(h('span', { class: 'legenda' }, s.legenda)); }
@@ -749,6 +749,7 @@ ILU_NOMES.noite = 'noite';
 NOMES_VISUAIS.mundo = { '': 'mapa dos continentes e oceanos', africa: 'África', asia: 'Ásia', europa: 'Europa', oceania: 'Oceania', antartida: 'Antártida',
   'america-norte': 'América do Norte', 'america-sul': 'América do Sul', america: 'América',
   'oc-pacifico': 'Oceano Pacífico', 'oc-atlantico': 'Oceano Atlântico', 'oc-indico': 'Oceano Índico', 'oc-artico': 'Oceano Ártico', 'oc-antartico': 'Oceano Antártico' };
+NOMES_VISUAIS.estado = { '': 'o mapa do Brasil com os estados', AC: 'Acre', AL: 'Alagoas', AP: 'Amapá', AM: 'Amazonas', BA: 'Bahia', CE: 'Ceará', DF: 'Distrito Federal', ES: 'Espírito Santo', GO: 'Goiás', MA: 'Maranhão', MT: 'Mato Grosso', MS: 'Mato Grosso do Sul', MG: 'Minas Gerais', PA: 'Pará', PB: 'Paraíba', PR: 'Paraná', PE: 'Pernambuco', PI: 'Piauí', RJ: 'Rio de Janeiro', RN: 'Rio Grande do Norte', RS: 'Rio Grande do Sul', RO: 'Rondônia', RR: 'Roraima', SC: 'Santa Catarina', SP: 'São Paulo', SE: 'Sergipe', TO: 'Tocantins' };
 NOMES_VISUAIS.regioes = { '': 'as cinco regiões do Brasil', norte: 'Região Norte', nordeste: 'Região Nordeste', 'centro-oeste': 'Região Centro-Oeste', sudeste: 'Região Sudeste', sul: 'Região Sul' };
 
 const ESQ_TXT = 'font-family="ui-rounded,system-ui,sans-serif" font-weight="800" text-anchor="middle" dominant-baseline="central"';
@@ -879,6 +880,7 @@ const DEFS_ARTE = `
 <radialGradient id="r-coroa" cx="50%" cy="50%" r="50%"><stop offset=".55" stop-color="#FFC93C" stop-opacity=".55"/><stop offset=".8" stop-color="#FFB21E" stop-opacity=".18"/><stop offset="1" stop-color="#FFB21E" stop-opacity="0"/></radialGradient>
 <linearGradient id="r-term-dir" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#262B3B" stop-opacity="0"/><stop offset=".14" stop-color="#262B3B" stop-opacity=".9"/><stop offset="1" stop-color="#262B3B" stop-opacity=".96"/></linearGradient>
 <linearGradient id="r-term-esq" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#262B3B" stop-opacity="0"/><stop offset=".14" stop-color="#262B3B" stop-opacity=".9"/><stop offset="1" stop-color="#262B3B" stop-opacity=".96"/></linearGradient>
+<clipPath id="c-lua-foto"><circle cx="50" cy="50" r="40"/></clipPath>
 <radialGradient id="r-brilho-lua" cx="50%" cy="50%" r="50%"><stop offset=".7" stop-color="#FFF4C8" stop-opacity=".45"/><stop offset="1" stop-color="#FFF4C8" stop-opacity="0"/></radialGradient>
 <radialGradient id="r-estrela" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".3" stop-color="#FFF3C4" stop-opacity=".8"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></radialGradient>
 <radialGradient id="r-bola" cx="36%" cy="30%" r="72%"><stop offset="0" stop-color="#FF8A8A"/><stop offset=".45" stop-color="#E5484D"/><stop offset="1" stop-color="#A9232A"/></radialGradient>
@@ -1244,6 +1246,20 @@ const LUA_SUP = `<circle cx="50" cy="50" r="40" fill="#E9E6DA"/>` +
   `<circle cx="50" cy="50" r="40" fill="url(#r-esfera)" opacity=".55"/>`;
 VISUAIS.lua = k => {
   const escuro = '#262B3B';
+  /* Com a foto real da Lua cheia (chave "lua:cheia" em fotos/fontes.json), as fases usam a própria foto, girada
+     como a vemos do Hemisfério Sul, com a sombra por cima. */
+  const fl = typeof Fotos !== 'undefined' && Fotos.de('lua:cheia');
+  const LUA_FOTO = fl ? `<circle cx="50" cy="50" r="40" fill="#000"/><g clip-path="url(#c-lua-foto)"><image href="${fl.src}" x="9" y="9" width="82" height="82" preserveAspectRatio="xMidYMid meet" transform="rotate(180 50 50)"/></g>` : '';
+  if (fl) {
+    const borda = '<circle cx="50" cy="50" r="40" fill="none" stroke="#5A6380" stroke-width="1"/>';
+    const reais = {
+      nova: LUA_FOTO + `<circle cx="50" cy="50" r="40.4" fill="#0B0E18" opacity=".93"/>` + borda,
+      crescente: LUA_FOTO + `<path d="M46 10.2 A40.2 40.2 0 1 1 46 89.8 Q50 50 46 10.2Z" fill="#070A12" opacity=".94"/>` + borda,
+      cheia: `<circle cx="50" cy="50" r="46" fill="url(#r-brilho-lua)"/>` + LUA_FOTO,
+      minguante: LUA_FOTO + `<path d="M54 10.2 A40.2 40.2 0 1 0 54 89.8 Q50 50 54 10.2Z" fill="#070A12" opacity=".94"/>` + borda
+    };
+    return `<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="1" y="1" width="98" height="98" rx="17" fill="#000"/>${reais[k] || reais.cheia}</svg>`;
+  }
   const partes = {
     nova: `<circle cx="50" cy="50" r="40" fill="${escuro}"/><circle cx="50" cy="50" r="40" fill="url(#r-esfera)" opacity=".5"/><circle cx="50" cy="50" r="40" fill="none" stroke="#5A6380" stroke-width="1.6"/>`,
     /* Borda entre luz e sombra suave (como na Lua de verdade), com a parte escura levemente visível. */
@@ -2360,11 +2376,11 @@ const AULAS_MEC = {
     exemplo: { pares: [['emoji:🐝', 'emoji:🌸'], ['emoji:🐭', 'emoji:🧀']] } },
   memoria: { fala: 'Toque numa carta para virar. Depois toque em outra. Se formarem um par, você achou!',
     exemplo: { pares: [['emoji:🍎', 'emoji:🍎'], ['emoji:⭐', 'emoji:⭐']] } },
-  contar: { fala: 'Toque em cada figura para contar: um, dois, três. Depois toque no número que você contou.',
+  contar: { fala: 'Toque em cada figura para contar. Depois toque no número que você contou.',
     exemplo: { grupos: [{ v: 'emoji:🍎', n: 3 }], opcoes: ['num:2', 'num:3', 'num:4'] } },
-  montar: { fala: 'Toque nas peças na ordem certa para montar a palavra. Olha: bo, la. Bola!',
+  montar: { fala: 'Toque nas peças na ordem certa para montar a palavra.',
     exemplo: { estimulo: ['emoji:⚽'], alvo: ['BO', 'LA'], extras: ['PA'] } },
-  grade: { fala: 'Em cada linha e em cada coluna, nada pode repetir. Aqui já tem banana na linha e na coluna. Então falta a maçã!',
+  grade: { fala: 'Em cada linha e em cada coluna, nada pode repetir. Descubra o que falta em cada casa.',
     exemplo: { quadro: [['emoji:🍎', 'emoji:🍌'], ['emoji:🍌', '']], opcoes: ['emoji:🍌', 'emoji:🍎'], certa: 1 } },
   tracar: { fala: 'Coloque o dedo na bolinha verde e siga o caminho de pontinhos, devagar, sem tirar o dedo da tela.',
     exemplo: { forma: 'A' } },
@@ -2372,10 +2388,54 @@ const AULAS_MEC = {
     exemplo: { grade: [3, 1], inicio: [0, 0], objetivo: [2, 0], personagem: 'emoji:🐰', alvo: 'emoji:🥕', max: 2 } }
 };
 const Aula = {
+  /* O exemplo da demonstração sai da própria atividade (as mesmas figuras que a criança vai ver em seguida),
+     para não mostrar bichos numa atividade de planetas. Se a rodada não servir, vale o exemplo genérico. */
+  exemploDaAtividade(atv) {
+    const v = (x) => x == null ? x : typeof x === 'number' ? 'num:' + x : typeof x === 'string' ? x : x.v;
+    const R = atv.rodadas || [], r = R[0];
+    if (!r) return null;
+    try {
+      switch (atv.mecanica) {
+        case 'tocar': {
+          let ops = (r.opcoes || []).map(v), certa = r.certa;
+          if (ops.length < 2 || typeof certa !== 'number') return null;
+          if (ops.length > 3) { const outras = ops.filter((_, i) => i !== certa).slice(0, 2); ops = [outras[0], ops[certa], outras[1]].filter(Boolean); certa = 1; }
+          return { estimulo: (r.estimulo || []).slice(0, 1).map(v), opcoes: ops, certa };
+        }
+        case 'sequencia': {
+          const ops = (r.opcoes || []).map(v);
+          if (!r.itens || ops.length < 2 || typeof r.certa !== 'number') return null;
+          return { itens: r.itens.slice(-5).map(v), opcoes: ops.slice(0, 3), certa: r.certa < 3 ? r.certa : 0 };
+        }
+        case 'classificar': {
+          if (!r.grupos || r.grupos.length < 2) return null;
+          const itens = [0, 1].map(g => (r.itens || []).find(i => i.g === g)).filter(Boolean).map(i => ({ v: v(i), g: i.g }));
+          return itens.length === 2 ? { grupos: r.grupos.slice(0, 2).map(v), itens } : null;
+        }
+        case 'ligar': case 'memoria':
+          return r.pares && r.pares.length >= 2 ? { pares: r.pares.slice(0, 2).map(p => p.map(v)) } : null;
+        case 'contar': {
+          /* a rodada mais curta, para a contagem caber na demonstração */
+          const total = (x) => (x.grupos || []).reduce((a, g) => a + (g.n || 0), 0);
+          const simples = R.filter(x => x.grupos && x.grupos.length === 1 && !x.grupos[0].saem && total(x) <= 5).sort((a, b) => total(a) - total(b))[0];
+          return simples ? { grupos: simples.grupos.map(g => ({ v: v(g), n: g.n })), opcoes: (simples.opcoes || []).map(v) } : null;
+        }
+        case 'montar': return r.alvo ? { estimulo: r.imagem ? [v(r.imagem)] : [], alvo: r.alvo, extras: (r.extras || []).slice(0, 1) } : null;
+        case 'grade': {
+          const ops = (r.opcoes || []).map(v).filter(Boolean);
+          return ops.length >= 2 ? { quadro: [[ops[0], ops[1]], [ops[1], '']], opcoes: [ops[1], ops[0]], certa: 1 } : null;
+        }
+        case 'tracar': return r.forma ? { forma: r.forma } : null;
+        case 'programar': return r.personagem && r.alvo ? { grade: [3, 1], inicio: [0, 0], objetivo: [2, 0], personagem: v(r.personagem), alvo: v(r.alvo), max: 2 } : null;
+      }
+    } catch (e) { }
+    return null;
+  },
   dados(atv) {
     if (atv.aula && atv.aula.fala && atv.aula.exemplo) return { chave: atv.id, fala: atv.aula.fala, exemplo: atv.aula.exemplo };
     const g = AULAS_MEC[atv.mecanica];
-    return g ? { chave: 'mec:' + atv.mecanica, fala: g.fala, exemplo: g.exemplo } : null;
+    /* uma demonstração por tipo de jogo em cada módulo, sempre com as figuras daquele módulo */
+    return g ? { chave: 'mec:' + atv.mecanica + ':' + atv.categoria, fala: g.fala, exemplo: this.exemploDaAtividade(atv) || g.exemplo } : null;
   },
   async talvez(atv) {
     const A = window.GutAnim, d = this.dados(atv), c = criancaAtiva();
@@ -3378,7 +3438,7 @@ function roteiroGravacao() {
   };
   /* Frases com trechos em inglês entre chaves viram um item por trecho, cada um no seu idioma. */
   const porFala = (texto, lang, tipo, onde) => { if (texto != null) segmentosFala(texto, lang).forEach(sg => por(sg.t, sg.lang, tipo, onde)); };
-  const PREFIXOS = /^(emoji|txt|num|ilu|forma|grupo|relogio|dinheiro|dezena|astro|lua|escala|pos|mundo|regioes|sistema|peca|sombra|metade|matriz|balanca|blocos|monstro|dado):/;
+  const PREFIXOS = /^(emoji|txt|num|ilu|forma|grupo|relogio|dinheiro|dezena|astro|lua|escala|pos|mundo|regioes|estado|sistema|peca|sombra|metade|matriz|balanca|blocos|monstro|dado):/;
   const nomes = (x, lang, onde) => {
     if (x == null) return;
     if (typeof x === 'string') { if (PREFIXOS.test(x)) por(nomeDe(x), lang, 'nome', onde); return; }

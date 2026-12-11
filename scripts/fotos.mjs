@@ -69,6 +69,8 @@ async function recortar(bytes, modo, posicao) {
     img = sharp(cortada.data).resize(lado, lado, { fit: 'contain', background: '#000000' });
     return img.resize(512, 512).webp({ quality: 84 }).toBuffer();
   }
+  // mapa-múndi em projeção equirretangular: mantém as proporções 2 por 1 da foto inteira
+  if (modo === 'mapa') return img.resize(1024, 512, { fit: 'fill' }).webp({ quality: 80 }).toBuffer();
   return img.resize(512, 512, { fit: 'cover', position: POSICOES[posicao] || 'attention' }).webp({ quality: 82 }).toBuffer();
 }
 
