@@ -9,7 +9,7 @@
 //
 // Cada fala vira narracao/clips/<nome>.mp3; narracao/manifesto.json guarda o texto, a voz e o pacote de cada uma.
 // O build (scripts/dados.mjs) junta os clipes nos pacotes que o jogo baixa aos poucos (audio/log-45.mp3 etc.).
-import { mkdir, readFile, readdir, unlink, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, rename, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { RAIZ, pacotesDaFala } from './dados.mjs';
@@ -36,10 +36,28 @@ const roteiro = await lerRoteiro();
 const noRoteiro = new Map(roteiro.map((f) => [f.arquivo, f]));
 const gravados = new Set((await readdir(pasta)).filter((f) => f.endsWith('.mp3')).map((f) => f.slice(0, -4)));
 
-/* Falas que saíram do jogo (texto mudou ou atividade removida): o clipe antigo é apagado. */
-let apagadas = 0;
-for (const k of gravados) if (!noRoteiro.has(k)) { await unlink(join(pasta, k + '.mp3')); gravados.delete(k); delete manifesto.falas[k]; apagadas++; }
-for (const k of Object.keys(manifesto.falas)) if (!noRoteiro.has(k)) delete manifesto.falas[k];
+/* Falas que saíram do jogo (texto mudou ou atividade removida) não são apagadas: vão para narracao/arquivo, fora do
+   site, e voltam sozinhas, sem gastar créditos, se a mesma frase reaparecer. Só estimar não mexe em nenhum arquivo. */
+const guardado = join(RAIZ, 'narracao/arquivo');
+manifesto.arquivadas = manifesto.arquivadas || {};
+const noArquivo = new Set(existsSync(guardado) ? (await readdir(guardado)).filter((f) => f.endsWith('.mp3')).map((f) => f.slice(0, -4)) : []);
+let apagadas = 0, voltaram = 0;
+for (const f of roteiro) {
+  const k = f.arquivo;
+  if (gravados.has(k) || !noArquivo.has(k) || !manifesto.arquivadas[k]) continue;
+  if (!ESTIMAR) { await rename(join(guardado, k + '.mp3'), join(pasta, k + '.mp3')); manifesto.falas[k] = manifesto.arquivadas[k]; delete manifesto.arquivadas[k]; }
+  else manifesto.falas[k] = manifesto.arquivadas[k];
+  gravados.add(k); voltaram++;
+}
+for (const k of [...gravados]) if (!noRoteiro.has(k)) {
+  apagadas++;
+  if (ESTIMAR) continue;
+  await mkdir(guardado, { recursive: true });
+  await rename(join(pasta, k + '.mp3'), join(guardado, k + '.mp3'));
+  if (manifesto.falas[k]) manifesto.arquivadas[k] = manifesto.falas[k];
+  gravados.delete(k); delete manifesto.falas[k];
+}
+if (!ESTIMAR) for (const k of Object.keys(manifesto.falas)) if (!noRoteiro.has(k)) delete manifesto.falas[k];
 
 /* O pacote de cada fala acompanha o roteiro atual, mesmo sem regravar. */
 for (const f of roteiro) if (manifesto.falas[f.arquivo]) manifesto.falas[f.arquivo].p = pacotesDaFala(f);
@@ -49,9 +67,10 @@ const noFiltro = (f) => !FILTROS.length || f.ondes.some((o) => FILTROS.some((p) 
 const faltam = roteiro.filter((f) => noFiltro(f) && (!gravados.has(f.arquivo) || (manifesto.falas[f.arquivo] || {}).voz !== assinatura));
 const agora = faltam.slice(0, LIMITE);
 const letras = (l) => l.reduce((n, f) => n + f.texto.length, 0);
-console.log(`Roteiro: ${roteiro.length} falas. Já gravadas nesta voz: ${roteiro.length - roteiro.filter((f) => !gravados.has(f.arquivo) || (manifesto.falas[f.arquivo] || {}).voz !== assinatura).length}. Apagadas por não existirem mais: ${apagadas}.`);
+console.log(`Roteiro: ${roteiro.length} falas. Já gravadas nesta voz: ${roteiro.length - roteiro.filter((f) => !gravados.has(f.arquivo) || (manifesto.falas[f.arquivo] || {}).voz !== assinatura).length}. Fora de uso, guardadas no arquivo: ${apagadas}. Recuperadas do arquivo: ${voltaram}.`);
 console.log(`A gravar agora: ${agora.length} falas, ${letras(agora)} caracteres${faltam.length > agora.length ? ` (ficam ${faltam.length - agora.length} para a próxima rodada)` : ''}.`);
-if (ESTIMAR || !agora.length) { await writeFile(arqManifesto, JSON.stringify(manifesto, null, 0) + '\n'); process.exit(0); }
+if (ESTIMAR) process.exit(0);
+if (!agora.length) { await writeFile(arqManifesto, JSON.stringify(manifesto, null, 0) + '\n'); process.exit(0); }
 if (!CHAVE) { console.error('Falta a chave: defina ELEVENLABS_API_KEY.'); process.exit(1); }
 
 /* Só para a voz: o nome do jogo é dito "Gúti kids", como no motor. */
