@@ -244,7 +244,8 @@
   "fonte": "https://commons.wikimedia.org/wiki/File:Meio-sangue.jpg",
   "original": "Meio-sangue.jpg",
   "recorte": "quadro",
-  "versao": 2
+  "versao": 3,
+  "posicao": "direita"
  },
  "🐮": {
   "arquivo": "f--1f42e.webp",
@@ -254,7 +255,8 @@
   "fonte": "https://commons.wikimedia.org/wiki/File:Meio-sangue.jpg",
   "original": "Meio-sangue.jpg",
   "recorte": "quadro",
-  "versao": 2
+  "versao": 3,
+  "posicao": "direita"
  },
  "🐔": {
   "arquivo": "f--1f414.webp",
@@ -398,22 +400,22 @@
  "🐷": {
   "arquivo": "f--1f437.webp",
   "titulo": "Porco",
-  "autor": "Painter of the burial chamber of Sennedjem",
+  "autor": "Scott Bauer, USDA",
   "licenca": "Public domain",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Sennudem_001.jpg",
-  "original": "Maler der Grabkammer des Sennudem 001.jpg",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Sow_with_piglet.jpg",
+  "original": "Sow with piglet.jpg",
   "recorte": "quadro",
-  "versao": 2
+  "versao": 3
  },
  "🐖": {
   "arquivo": "f--1f416.webp",
   "titulo": "Porco",
-  "autor": "Painter of the burial chamber of Sennedjem",
+  "autor": "Scott Bauer, USDA",
   "licenca": "Public domain",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Sennudem_001.jpg",
-  "original": "Maler der Grabkammer des Sennudem 001.jpg",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Sow_with_piglet.jpg",
+  "original": "Sow with piglet.jpg",
   "recorte": "quadro",
-  "versao": 2
+  "versao": 3
  },
  "🐬": {
   "arquivo": "f--1f42c.webp",
@@ -578,7 +580,8 @@
   "fonte": "https://commons.wikimedia.org/wiki/File:2011_Trampeltier_1528.JPG",
   "original": "2011 Trampeltier 1528.JPG",
   "recorte": "quadro",
-  "versao": 2
+  "versao": 3,
+  "posicao": "esquerda"
  },
  "🐍": {
   "arquivo": "f--1f40d.webp",
@@ -632,12 +635,12 @@
  "🐜": {
   "arquivo": "f--1f41c.webp",
   "titulo": "Formiga",
-  "autor": "Sarefo",
+  "autor": "Didier Descouens",
   "licenca": "CC BY-SA 3.0",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Atta.cephalotes.gamut.jpg",
-  "original": "Atta.cephalotes.gamut.jpg",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Camponotus_fellah_MHNT.jpg",
+  "original": "Camponotus fellah MHNT.jpg",
   "recorte": "quadro",
-  "versao": 2
+  "versao": 3
  },
  "🐸": {
   "arquivo": "f--1f438.webp",
@@ -668,5 +671,25 @@
   "original": "Nephila-clavipes-1.jpg",
   "recorte": "quadro",
   "versao": 2
+ },
+ "🐥": {
+  "arquivo": "f--1f425.webp",
+  "titulo": "Pintinho",
+  "autor": "Harsha K R",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Budgerigars_and_Cockatiel.jpg",
+  "original": "Budgerigars and Cockatiel.jpg",
+  "recorte": "quadro",
+  "versao": 3
+ },
+ "🦘": {
+  "arquivo": "f--1f998.webp",
+  "titulo": "Canguru",
+  "autor": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Macropus_giganteus_-_Brunkerville.jpg",
+  "original": "Macropus giganteus - Brunkerville.jpg",
+  "recorte": "quadro",
+  "versao": 3
  }
 }
